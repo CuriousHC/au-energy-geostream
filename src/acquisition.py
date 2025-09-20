@@ -70,7 +70,7 @@ def fetch_nger():
             with open(output_file, 'wb') as f:
                 f.write(response.content)
 
-            print(f"Dataset {dataset_id} for year {end_year} saved to {output_file}")
+            print(f"Saved dataset {dataset_id} for year {end_year}.")
         except requests.exceptions.RequestException as e:
             print(f"An error occurred while fetching dataset {dataset_id}: {e}")
         except Exception as e:
@@ -153,8 +153,28 @@ def fetch_nger_api_id():
 
 
 def fetch_renewables():
-    # TODO: implement
-    return pd.DataFrame()
+    """
+    Fetch renewable power stations data using Selenium for dynamically loaded content.
+    """
+
+    renewables_data_folder = os.path.join(os.path.dirname(__file__), '../data/raw/renewables')
+    os.makedirs(renewables_data_folder, exist_ok=True)
+
+    # Direct CSV downloads for committed, approved, and probable power stations
+    base_url = "https://cer.gov.au" # found through inspection of the webpage
+    files = {
+        "committed_power_stations.csv": "/document/power-stations-and-projects-committed",
+        "approved_power_stations.csv": "/document/power-stations-and-projects-accredited",
+        "probable_power_stations.csv": "/document/power-stations-and-projects-probable"
+    }
+  
+    for filename, path in files.items():
+        url = base_url + path
+        resp = requests.get(url)
+        resp.raise_for_status()
+        with open(os.path.join(renewables_data_folder, filename), "wb") as f:
+            f.write(resp.content)
+        print(f"Saved {filename}")
 
 def fetch_abs(dataset="population and people"):
     """
@@ -201,6 +221,6 @@ def fetch_all():
     }
 
 if __name__ == "__main__":
-    fetch_nger()
-    # fetch_renewables()
+    # fetch_nger()
+    fetch_renewables()
     # fetch_abs()
