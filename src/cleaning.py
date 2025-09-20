@@ -22,7 +22,7 @@ import json
 import pandas as pd
 import numpy as np
 
-def to_pd(data, file_type='csv'):
+def to_pd(data, file_type='csv', sheets=None):
     """
     Convert raw data (file path or URL) to a pandas DataFrame.
     Supports 'csv' and 'excel' file types.
@@ -30,9 +30,7 @@ def to_pd(data, file_type='csv'):
     if file_type == 'csv':
         return pd.read_csv(data)
     elif file_type == 'excel':
-        all_sheets = pd.read_excel(data, sheet_name = None, header = 6)
-        # Remove the 'Content' sheet if it exists
-        all_sheets.pop('Contents', None)
+        all_sheets = pd.read_excel(data, sheet_name=sheets, header=6)
         return all_sheets
     else:
         raise ValueError("Unsupported file type. Use 'csv' or 'excel'.")
@@ -229,29 +227,64 @@ def clean_nger():
 
     return df
 
-def clean_abs_population(abs_sheets):
+def clean_abs_population(abs_sheet):
     """
-    Apply cleaning to ABS dataset sheets.
-    Example:
-    - Standardize column names
+    Apply cleaning to ABS dataset Table 1.
+
+    Includes:
+    - Filter to only States and Territories
+    - Rename columns for clarity
+    - Standardize state names to abbreviations
+    - Convert data types appropriately
     - Handle missing values
+    - Save cleaned data to CSV
+    - Return cleaned DataFrame
     """
-    cleaned_sheets = {}
-    for name, df in abs_sheets.items():
-        
-        df_cleaned = df.copy()
+    abs_cleaned = abs_sheet.copy()
 
-        # Changed the default value "-" to pd.NA
-        df_cleaned.replace("-", pd.NA, inplace=True)
+    # Only retain relevant rows - States and Territories
+    code_to_keep = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+    abs_cleaned = abs_cleaned[abs_cleaned['Code'].isin(code_to_keep)]
 
-        # Standardize types 
-        for col in df.columns:
-            if "(no.)" in col or "(years)" in col:
-                df[col] = pd.to_numeric(df[col], errors='coerce').astype('Int64')
-            else:
-                df[col] = pd.to_numeric(df[col], errors='coerce').astype(float)
+    # Change "Label" column to "States"
+    abs_cleaned.rename(columns={"Label": "States"}, inplace=True)
 
-    return cleaned_sheets
+    # Change naming convention to abbreviation
+    abbr = {
+        "New South Wales": "NSW",
+        "Victoria": "VIC",
+        "Queensland": "QLD",
+        "South Australia": "SA",
+        "Western Australia": "WA",
+        "Tasmania": "TAS",
+        "Northern Territory": "NT",
+        "Australian Capital Territory": "ACT",
+        "Other Territories": "Other"
+    }
+    abs_cleaned['States'] = abs_cleaned['States'].replace(abbr)
+
+    # Changed the default value "-" to pd.NA
+    abs_cleaned.replace("-", pd.NA, inplace=True)
+
+    # Standardize types 
+    for col in abs_cleaned.columns:
+        if col == "States" or col == "Code":
+            continue
+        elif col == "Year" or "(no.)" in col:
+            abs_cleaned[col] = pd.to_numeric(abs_cleaned[col], errors='coerce').astype('Int64')
+        else:
+            abs_cleaned[col] = pd.to_numeric(abs_cleaned[col], errors='coerce').astype(float)
+    
+    # Standardize column names
+    abs_cleaned.columns = [col.lower().replace(" - ", "_").replace(" ", "_").replace("(", "").\
+                           replace(")", "").replace(".", "").replace(",", "").replace("/", "_per_").\
+                            replace("%", "percent").replace("_no", "_count") for col in abs_cleaned.columns]
+
+    # Save cleaned ABS data to CSV
+    abs_cleaned.to_csv('../data/cleaned/abs/abs_population_cleaned.csv', index=False)
+    print("Cleaned ABS Population data saved to '../data/cleaned/abs/abs_population_cleaned.csv'")
+
+    return abs_cleaned
 
 def clean_datasets(raw: dict):
     """
@@ -273,10 +306,10 @@ def integrate(cleaned: dict):
     # TODO: implement integration logic
     return pd.DataFrame()
 
-# # Example usage:
+# # Example usage - abs:
 # abs = to_pd('../data/raw/abs/abs_data.xlsx', file_type='excel')
-# print(abs.keys())  # List sheet names
-
+cleaned_abs = clean_abs_population(abs['Table 1'])
+# print(cleaned_abs.head(3))
 
 # NGER - Example usage:
 # combined_nger = clean_nger()
