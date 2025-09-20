@@ -1,0 +1,82 @@
+[
+    {
+        "id": "ID0243",
+        "displayName": "Greenhouse and energy information by designated generation facility 2023\u201324",
+        "description": "2023-24 Greenhouse and energy information by designated generation facility. ",
+        "restricted": false,
+        "start_year": 2023,
+        "end_year": 2024
+    },
+    {
+        "id": "ID0083",
+        "displayName": "Greenhouse and energy information by designated generation facility 2022-23",
+        "description": "2022-23 Greenhouse and energy information by designated generation facility. ",
+        "restricted": false,
+        "start_year": 2022,
+        "end_year": 2023
+    },
+    {
+        "id": "ID0082",
+        "displayName": "Greenhouse and energy information by designated generation facility 2021-22",
+        "description": "2021-22 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2021,
+        "end_year": 2022
+    },
+    {
+        "id": "ID0081",
+        "displayName": "Greenhouse and energy information by designated generation facility 2020-21",
+        "description": "2020-21 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2020,
+        "end_year": 2021
+    },
+    {
+        "id": "ID0080",
+        "displayName": "Greenhouse and energy information by designated generation facility 2019-20",
+        "description": "2019-20 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2019,
+        "end_year": 2020
+    },
+    {
+        "id": "ID0079",
+        "displayName": "Greenhouse and energy information by designated generation facility 2018-19",
+        "description": "2018-19 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2018,
+        "end_year": 2019
+    },
+    {
+        "id": "ID0078",
+        "displayName": "Greenhouse and energy information by designated generation facility 2017-18",
+        "description": "2017-18 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2017,
+        "end_year": 2018
+    },
+    {
+        "id": "ID0077",
+        "displayName": "Greenhouse and energy information by designated generation facility 2016-17",
+        "description": "2016-17 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2016,
+        "end_year": 2017
+    },
+    {
+        "id": "ID0076",
+        "displayName": "Greenhouse and energy information by designated generation facility 2015-16",
+        "description": "2015-16 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2015,
+        "end_year": 2016
+    },
+    {
+        "id": "ID0075",
+        "displayName": "Greenhouse and energy information by designated generation facility 2014-15",
+        "description": "2014-15 Greenhouse and energy information by designated generation facility.",
+        "restricted": false,
+        "start_year": 2014,
+        "end_year": 2015
+    }
+]
