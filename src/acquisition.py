@@ -178,12 +178,11 @@ def fetch_renewables():
 
 def fetch_abs(dataset="population and people"):
     """
-    Downloads and loads an ABS Data by Regions Excel dataset as a dictionary of pandas DataFrames.
+    Downloads an ABS Data by Regions Excel dataset to the local data directory.
 
     This function scrapes the ABS Data by Regions methodology webpage to find the download link for the specified dataset
     (e.g., "population and people" or "economy and industry") by searching for the dataset name in the aria-label attribute
-    of anchor tags. It then downloads the corresponding .xlsx file, reads all sheets (except the 'Contents' sheet), and returns
-    them as a dictionary of DataFrames, with sheet names as keys.
+    of anchor tags. It then downloads the corresponding .xlsx file and saves it to '../data/raw/abs/abs_data.xlsx'.
 
     Parameters
     ----------
@@ -192,9 +191,8 @@ def fetch_abs(dataset="population and people"):
 
     Returns
     -------
-    dict or None
-        A dictionary where each key is a sheet name and each value is a pandas DataFrame containing the sheet's data.
-        Returns None if the dataset is not found.
+    bool
+        True if the file was downloaded and saved successfully, False if the dataset was not found.
     """
     webpage_source = requests.get("https://www.abs.gov.au/methodologies/data-region-methodology/2011-24#data-downloads").text
     content = BeautifulSoup(webpage_source, 'html5lib')
@@ -206,12 +204,20 @@ def fetch_abs(dataset="population and people"):
             data_url = link['href']
             if data_url.startswith('/'):
                 data_url = "https://www.abs.gov.au" + data_url
-                abs_df = pd.read_excel(data_url, sheet_name = None, header = 6)
-                abs_df.pop('Contents', None)
-                return abs_df
+            download_response = requests.get(data_url)
+            
+            # Download the file to disk in ../data/raw/abs/
+            data_dir = os.path.join(os.path.dirname(__file__), '..', 'data', 'raw', 'abs')
+            os.makedirs(data_dir, exist_ok=True)
+            local_filename = os.path.join(data_dir, "abs_data.xlsx")
+            with open(local_filename, "wb") as f:
+                f.write(download_response.content)
+            print("Downloaded ABS dataset and saved to:", local_filename)
+            return True
 
+    # None found
     print("Dataset not found, please check the name.")
-    return None
+    return False
 
 def fetch_all():
     return {
