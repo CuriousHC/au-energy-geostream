@@ -19,6 +19,8 @@ Functions:
 - fetch_all(): wrapper to return all raw dataframes
 """
 
+import requests
+from bs4 import BeautifulSoup
 import pandas as pd
 
 def fetch_nger():
@@ -29,9 +31,42 @@ def fetch_renewables():
     # TODO: implement
     return pd.DataFrame()
 
-def fetch_abs(dataset="population"):
-    # TODO: implement; allow choice of ABS dataset
-    return pd.DataFrame()
+def fetch_abs(dataset="population and people"):
+    """
+    Downloads and loads an ABS Data by Regions Excel dataset as a dictionary of pandas DataFrames.
+
+    This function scrapes the ABS Data by Regions methodology webpage to find the download link for the specified dataset
+    (e.g., "population and people" or "economy and industry") by searching for the dataset name in the aria-label attribute
+    of anchor tags. It then downloads the corresponding .xlsx file, reads all sheets (except the 'Contents' sheet), and returns
+    them as a dictionary of DataFrames, with sheet names as keys.
+
+    Parameters
+    ----------
+    dataset : str, optional
+        The dataset name to search for in the aria-label attribute (default is "population and people").
+
+    Returns
+    -------
+    dict or None
+        A dictionary where each key is a sheet name and each value is a pandas DataFrame containing the sheet's data.
+        Returns None if the dataset is not found.
+    """
+    webpage_source = requests.get("https://www.abs.gov.au/methodologies/data-region-methodology/2011-24#data-downloads").text
+    content = BeautifulSoup(webpage_source, 'html5lib')
+
+    # Get the URL for the chosen dataset
+    for link in content.find_all('a', href=True):
+        aria_label = link.get('aria-label', '')
+        if (dataset.lower() in aria_label.lower()) and (link['href'].endswith('.xlsx')):
+            data_url = link['href']
+            if data_url.startswith('/'):
+                data_url = "https://www.abs.gov.au" + data_url
+                abs_df = pd.read_excel(data_url, sheet_name = None, header = 6)
+                abs_df.pop('Contents', None)
+                return abs_df
+
+    print("Dataset not found, please check the name.")
+    return None
 
 def fetch_all():
     return {

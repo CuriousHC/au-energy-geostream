@@ -11,3 +11,4 @@ matplotlib==3.9.2
 seaborn==0.13.2
 python-dotenv==1.0.1
 jupyter==1.1.1
+openpyxl
