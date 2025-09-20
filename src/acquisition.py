@@ -30,7 +30,7 @@ from datetime import datetime
 
 def fetch_nger():
     """
-    Fetch datasets using IDs from `nger_api_id.json` and save each as a CSV file.
+    Fetch NGER datasets (recent 10 years) using IDs from `nger_api_id.json` and save each as a CSV file.
     """
 
     # Define the output folder and file path
@@ -70,7 +70,7 @@ def fetch_nger():
             with open(output_file, 'wb') as f:
                 f.write(response.content)
 
-            print(f"Saved dataset {dataset_id} for year {end_year}.")
+            print(f"[NGER] Saved dataset {dataset_id} for year {end_year}.")
         except requests.exceptions.RequestException as e:
             print(f"An error occurred while fetching dataset {dataset_id}: {e}")
         except Exception as e:
@@ -96,9 +96,9 @@ def fetch_nger_api_id():
     response.raise_for_status()
     schemes = response.json()
 
-    # Debug: Print the fetched schemes
-    print("Fetched Schemes:")
-    print(json.dumps(schemes, indent=4))
+    # # Debug: Print the fetched schemes
+    # print("Fetched Schemes:")
+    # print(json.dumps(schemes, indent=4))
 
     filter_name = "Greenhouse and energy information by designated generation facility"
 
@@ -149,7 +149,7 @@ def fetch_nger_api_id():
     with open(output_file, 'w') as f:
         json.dump(nger_dataset_id, f, indent=4)
 
-    print(f"Extracted NGER Schemes with Year Ranges saved to {output_file}")
+    print(f"Extracted NGER Schemes with Year Ranges and saved to {output_file}")
 
 
 def fetch_renewables():
@@ -174,7 +174,8 @@ def fetch_renewables():
         resp.raise_for_status()
         with open(os.path.join(renewables_data_folder, filename), "wb") as f:
             f.write(resp.content)
-        print(f"Saved {filename}")
+        print(f"[Renewables] Saved {filename}")
+
 
 def fetch_abs(dataset="population and people"):
     """
@@ -212,21 +213,20 @@ def fetch_abs(dataset="population and people"):
             local_filename = os.path.join(data_dir, "abs_data.xlsx")
             with open(local_filename, "wb") as f:
                 f.write(download_response.content)
-            print("Downloaded ABS dataset and saved to:", local_filename)
+            print("[ABS] Saved abs_data.xlsx")
             return True
 
     # None found
-    print("Dataset not found, please check the name.")
+    print("[ABS] Dataset not found, please check the name.")
     return False
 
 def fetch_all():
-    return {
-        "nger": fetch_nger(),
-        "renewables": fetch_renewables(),
-        "abs": fetch_abs()
-    }
+    """
+    Wrapper function to fetch all datasets.
+    """
+    fetch_nger(),
+    fetch_renewables(),
+    fetch_abs()
 
 if __name__ == "__main__":
-    # fetch_nger()
-    fetch_renewables()
-    # fetch_abs()
+    fetch_all()
