@@ -44,13 +44,22 @@ brew install postgresql@17 postgis
 brew services start postgresql@17
 ```
 
-Then inside psql
+Then inside psql (Mac for example)
 
 ```bash
-CREATE DATABASE comp5339;
-\c comp5339
+/Library/PostgreSQL/17/bin/psql -h localhost -p 5433 -U postgres -d postgres
+
+# Create Database
+CREATE DATABASE energy_db;
+# Connect Database
+\c energy_db
+# Enable PostGIS in Database:
 CREATE EXTENSION postgis;
+# Verify PostGIS Installation:
+SELECT postgis_version();
 ```
+
+If PostGIS is installed correctly, this will return the version number (e.g., 3.3.0) then you are ready to go.
 
 ### 5. Environment Variables
 
