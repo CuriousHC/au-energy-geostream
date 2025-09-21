@@ -31,20 +31,58 @@ def geocode_facilities(data):
     headers = {"User-Agent": user_agent}
     base_url = "https://nominatim.openstreetmap.org/search"
 
+    # from shapely.geometry import Point
+    # Ensure geometry column exists
+    # data["geometry"] = None
+    data["lat"] = None
+    data["lon"] = None
+
     for idx, row in data.iterrows():
-        query = row.get("address") or row.get("name")
-        if not query:
+        # Build a detailed query string from available fields
+        parts = [
+            str(row.get("power_station_name_clean", "")),
+            str(row.get("state", "")),
+            str(row.get("postcode", "")),
+            str(row.get("country", "Australia"))  # Default to Australia if not present
+        ]
+        # Join non-empty parts with commas
+        query = ", ".join([p for p in parts if p and p.lower() != "nan"])
+        if not query.strip(", "):
             continue
 
         params = {"q": query, "format": "json", "limit": 1}
         response = requests.get(base_url, headers=headers, params=params)
 
         if response.status_code == 200:
+            print(f"Geocoding '{query}'")
             result = response.json()
             if result:
-                data.at[idx, "lat"] = result[0]["lat"]
-                data.at[idx, "lon"] = result[0]["lon"]
+                try:
+                    lat = float(result[0]["lat"])
+                    lon = float(result[0]["lon"])
+                    data.at[idx, "lat"] = lat
+                    data.at[idx, "lon"] = lon
+                except Exception:
+                    pass
 
         time.sleep(1)  # Nominatim: max 1 request/sec
 
     return data
+
+# Example use case:
+# use data/cleaned/cer/cer_renewable_registry_cleaned.csv as input
+
+if __name__ == "__main__":
+    import pandas as pd
+
+    # Load cleaned CER renewable registry data
+    input_file = "data/cleaned/renewables/renewables_approved_cleaned.csv"
+    df = pd.read_csv(input_file)
+
+    # Geocode facilities
+    df_geocoded = geocode_facilities(df)
+
+    # Save the augmented dataset
+    output_file = "data/cleaned/renewables/renewables_approved_cleaned_geocoded.csv"
+    df_geocoded.to_csv(output_file, index=False)
+    print(f"Geocoded data saved to {output_file}")
