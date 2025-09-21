@@ -15,12 +15,12 @@ Functions:
 - clean_datasets(): apply dataset-specific fixes (types, missing values, renaming)
 - integrate(): merge NGER + Renewable + ABS data into a unified structure
 """
-import re
 import os
-import glob
+import re
 import json
 import pandas as pd
 import numpy as np
+from rapidfuzz import process
 
 def to_pd(data, file_type='csv', sheets=None):
     """
@@ -34,6 +34,40 @@ def to_pd(data, file_type='csv', sheets=None):
         return all_sheets
     else:
         raise ValueError("Unsupported file type. Use 'csv' or 'excel'.")
+    
+def normalize_entity(name: str) -> str:
+    if pd.isna(name):
+        return name
+    name = name.strip()
+    # remove dots
+    name = name.replace(".", "")
+    # collapse multiple spaces
+    name = " ".join(name.split())
+    # fix single-letter spacing (e.g. "C S ENERGY" -> "CS ENERGY")
+    name = re.sub(r"\b([A-Z])\s+([A-Z])\b", r"\1\2", name, flags=re.IGNORECASE)
+    # standardize suffixes
+    name = name.replace(" LIMITED", " LTD")
+    name = name.replace(" PROPRIETARY LIMITED", " PTY LTD")
+    name = name.replace(" PTY LIMITED", " PTY LTD")
+    # collapse spaces again (after substitutions)
+    name = " ".join(name.split())
+    return name.upper()
+
+def normalize_facility(name: str) -> str:
+    if pd.isna(name):
+        return name
+    name = name.strip()
+    # Remove Pty Ltd, Proprietary Limited, Limited
+    name = re.sub(r"\bPTY\.?\s*LTD\.?\b", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"\bPROPRIETARY LIMITED\b", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"\bLIMITED\b", "", name, flags=re.IGNORECASE)
+    # Remove punctuation (except - & ())
+    name = re.sub(r"[^\w\s&\-\(\)]", "", name)
+    # Collapse multiple spaces
+    name = re.sub(r"\s+", " ", name)
+    # Title case
+    name = name.title()
+    return name.strip()
 
 def combine_nger_csvs():
     """
@@ -140,7 +174,6 @@ def combine_nger_csvs():
         "Primary Fuel",
         "Important Notes"
     ]
-    
     combined_df = pd.DataFrame()
 
     for f in files:
@@ -160,11 +193,11 @@ def combine_nger_csvs():
         
         # Add reporting year from JSON mapping
         if file_id in id_to_year:
-            df["ReportingYearStart"] = id_to_year[file_id][0]
-            df["ReportingYearEnd"] = id_to_year[file_id][1]
+            df["Reporting_Year_Start"] = id_to_year[file_id][0]
+            df["Reporting_Year_End"] = id_to_year[file_id][1]
         else:
-            df["ReportingYearStart"] = None
-            df["ReportingYearEnd"] = None
+            df["Reporting_Year_Start"] = None
+            df["Reporting_Year_End"] = None
             print(f"Warning: File ID {file_id} not found in id_to_year mapping.")
 
         # Drop columns that are entirely NaN before concatenation
@@ -173,8 +206,8 @@ def combine_nger_csvs():
         # Append to the combined DataFrame
         combined_df = pd.concat([combined_df, df], ignore_index=True)
 
-        combined_df.to_csv("data/cleaned/nger_emissions_generation_all.csv", index=False)
-        print("Combined NGER data saved to 'data/cleaned/nger_emissions_generation_all.csv'")
+        combined_df.to_csv("data/cleaned/nger/nger_emissions_generation_all.csv", index=False)
+        print(f"Combined {id_to_year[file_id][1]} NGER data saved to 'data/cleaned/nger/nger_emissions_generation_all.csv'")
 
 
     return combined_df
@@ -187,6 +220,8 @@ def clean_nger():
     - handle missing values
     - add validation checks (GJ vs MWh, Scope totals)
     """
+    # Ensure cleaned directory exists
+    os.makedirs("data/cleaned/nger", exist_ok=True)
     # Combine NGER data
     df = combine_nger_csvs()
 
@@ -196,6 +231,62 @@ def clean_nger():
 
     # Drop grand total rows
     df = df[~df["Reporting entity"].isin(["Grand Total", "Grid connected Total"])]
+
+    # Duplicate CHECK
+    # dupes = df[df.duplicated(subset=["reporting_year_end", "facility_name_clean"], keep=False)]
+
+    # Drop rows for duplicate facilities (Joint ventures reported twice based on important notes and duplicate checks)
+    df = df[~(
+        (
+            (df["Reporting entity"].str.lower().isin([
+                "ozgen holdings australia pty ltd",
+                "genuity pty ltd"
+            ])) &
+            (df["Facility Name"].str.contains("Callide C Power Station", case=False))
+        ) |
+        (
+            (df["Reporting entity"].str.lower().isin([
+                "apt pipelines limited",
+                "apa infrastructure limited"
+            ])) &
+            (df["Facility Name"].str.contains("Daandine Power Station", case=False))
+        ) | (
+            (df["Reporting entity"].str.lower().isin([
+                "oakey 1 asset company pty ltd"
+            ])) &
+            (df["Facility Name"].str.contains("Oakey 1 Solar Farm", case=False)) # Oakey 1 Solar Farm reported by two entities same amount
+        )
+    )]
+
+    # Drop rows with emission not available
+    df = df[~(df["Important Notes"].str.contains("electricity production data is unavailable", case=False, na=False))]
+
+    # Drop columns important notes
+    df = df.drop(columns=["Important Notes"])
+
+    # Standardize Reporting Entity names
+    df["Reporting entity"] = df["Reporting entity"].apply(normalize_entity)
+
+    # Standardize Facility names
+    # Step 1: Normalize
+    df["Facility Name Clean"] = df["Facility Name"].apply(normalize_facility)
+
+    # Step 2: Canonical list
+    canonical = list(df["Facility Name Clean"].unique())
+
+    # Step 3: Fuzzy mapping
+    mapping = {}
+    for name in df["Facility Name Clean"].unique():
+        match, score, _ = process.extractOne(name, canonical, score_cutoff=90)
+        mapping[name] = match if match else name
+        if score < 90:
+            print(f"Warning: Low match score for '{name}': {score}")
+
+    df["Facility Name Clean"] = df["Facility Name Clean"].replace(mapping)
+
+    # Reorder so it's the first column
+    cols = ["Facility Name Clean"] + [c for c in df.columns if c != "Facility Name Clean"]
+    df = df[cols]
 
     # Unify dtypes
     numeric_cols = [
@@ -210,20 +301,43 @@ def clean_nger():
         if col in df.columns:
             df[col] = pd.to_numeric(df[col], errors="coerce").astype("float64")
 
-    # Handle categorical values
+    # Case 1: Fill Scope 1 = 0 if missing AND Total matches Scope 2
+    mask = (
+        df["Total scope 1 emissions t CO2e"].isna() &
+        (df["Total emissions t CO2e"].fillna(0) == df["Total scope 2 emissions t CO2e"].fillna(0))
+    )
+    df.loc[mask, "Total scope 1 emissions t CO2e"] = 0
+
+    # Fill Emission intensity NaN -> 0
+    df["Emission intensity t CO2e MWh"] = df["Emission intensity t CO2e MWh"].fillna(0)
+
+    # Handle text-based/categorical values
     replace_missing = ["Type", "State", "Grid Connected", "Grid", "Primary Fuel", "Important Notes"]
     for col in replace_missing:
         if col in df.columns:
             df[col] = df[col].replace("-", np.nan)
 
-    # Standardize Grid Connected → On/Off/Unknown
-    if "Grid Connected" in df.columns:
-        df["Grid Connected"] = df["Grid Connected"].map(
-            {"On": "On", "Off": "Off"}
-        ).fillna("Unknown").astype("category")
+    # Case 2: Scope 2 missing but Total == Scope 1 → Scope 2 = 0
+    mask2 = (
+        df["Total scope 2 emissions t CO2e"].isna() &
+        (df["Total emissions t CO2e"].fillna(0) == df["Total scope 1 emissions t CO2e"].fillna(0))
+    )
+    df.loc[mask2, "Total scope 2 emissions t CO2e"] = 0
 
-    df.to_csv("data/cleaned/nger_emissions_generation_cleaned.csv", index=False)
-    print("Combined NGER data saved to 'data/cleaned/nger_emissions_generation_cleaned.csv'")
+    # Case 3: Emission intensity NaN → 0
+    df["Emission intensity t CO2e MWh"] = df["Emission intensity t CO2e MWh"].fillna(0)
+
+    # Normalize categorical values
+    categorical_cols = ["Type", "State", "Grid Connected", "Grid", "Primary Fuel"]
+    for col in categorical_cols:
+        if col in df.columns:
+            df[col] = df[col].astype("category")
+
+    # Rename Columns to snake_case
+    df.columns = [col.lower().replace(" - ", "_").replace(" ", "_")for col in df.columns]
+
+    df.to_csv("data/cleaned/nger/nger_emissions_generation_cleaned.csv", index=False)
+    print("Cleaned NGER data saved to 'data/cleaned/nger/nger_emissions_generation_cleaned.csv'")
 
     return df
 
@@ -277,12 +391,12 @@ def clean_abs_population(abs_sheet):
     
     # Standardize column names
     abs_cleaned.columns = [col.lower().replace(" - ", "_").replace(" ", "_").replace("(", "").\
-                           replace(")", "").replace(".", "").replace(",", "").replace("/", "_per_").\
-                            replace("%", "percent").replace("_no", "_count") for col in abs_cleaned.columns]
+                        replace(")", "").replace(".", "").replace(",", "").replace("/", "_per_").\
+                        replace("%", "percent").replace("_no", "_count") for col in abs_cleaned.columns]
 
     # Save cleaned ABS data to CSV
-    abs_cleaned.to_csv('../data/cleaned/abs/abs_population_cleaned.csv', index=False)
-    print("Cleaned ABS Population data saved to '../data/cleaned/abs/abs_population_cleaned.csv'")
+    abs_cleaned.to_csv('data/cleaned/abs/abs_population_cleaned.csv', index=False)
+    print("Cleaned ABS Population data saved to 'data/cleaned/abs/abs_population_cleaned.csv'")
 
     return abs_cleaned
 
@@ -307,22 +421,30 @@ def integrate(cleaned: dict):
     return pd.DataFrame()
 
 # # Example usage - abs:
-# abs = to_pd('../data/raw/abs/abs_data.xlsx', file_type='excel')
-cleaned_abs = clean_abs_population(abs['Table 1'])
+# abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
+# cleaned_abs = clean_abs_population(abs['Table 1'])
 # print(cleaned_abs.head(3))
 
 # NGER - Example usage:
-# combined_nger = clean_nger()
+combined_nger = clean_nger()
 # summary = pd.DataFrame({
 #     "dtype": combined_nger.dtypes,
 #     "unique_count": combined_nger.nunique(),
-#     "sample_values": combined_nger.apply(lambda x: x.dropna().unique()[:5])
+#     "missing_count": combined_nger.isna().sum(),
+#     "example_values": combined_nger.apply(lambda x: x.dropna().unique()[:3] if x.dropna().nunique() > 0 else [])
 # })
 # print(summary)
-# print(combined_nger.head())
+
+# print(combined_nger.isna().sum())
+# # print(combined_nger.head())
 
 # for col in combined_nger.columns:
 #     print(f"\n--- {col} ---")
 #     print("dtype:", combined_nger[col].dtype)
 #     print("unique values:", combined_nger[col].nunique())
 #     print(combined_nger[col].value_counts().head(10))  # show top 10
+
+# NGER Duplicate CHECK
+dupes = combined_nger[combined_nger.duplicated(subset=["reporting_year_end", "facility_name_clean"], keep=False)]
+dupes = dupes.sort_values(by=["facility_name_clean", "reporting_year_end"]) # sort for easier inspection
+dupes.to_csv('data/cleaned/nger/nger_duplicates.csv', index=False)

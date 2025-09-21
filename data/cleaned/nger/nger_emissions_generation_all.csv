@@ -1,4 +1,4 @@
-Reporting entity,Facility Name,Type,State,Electricity Production GJ,Electricity Production MWh,Total scope 1 emissions t CO2e,Total scope 2 emissions t CO2e,Total emissions t CO2e,Emission intensity t CO2e MWh,Grid Connected,Grid,Primary Fuel,Important Notes,ReportingYearStart,ReportingYearEnd
+Reporting entity,Facility Name,Type,State,Electricity Production GJ,Electricity Production MWh,Total scope 1 emissions t CO2e,Total scope 2 emissions t CO2e,Total emissions t CO2e,Emission intensity t CO2e MWh,Grid Connected,Grid,Primary Fuel,Important Notes,Reporting_Year_Start,Reporting_Year_End
 ACCIONA ENERGY OCEANIA PTY LTD,Gunning Wind Farm,F,NSW,567719.0,157700.0,19.0,293.0,312,0.0,On,NEM,Wind,,2014,2015
 ACCIONA ENERGY OCEANIA PTY LTD,Royalla Solar Farm,F,ACT,213115.0,59199.0,0.0,15.0,15,0.0,On,NEM,Solar,,2014,2015
 ACCIONA ENERGY OCEANIA PTY LTD,Waubra Wind Farm,F,VIC,2461803.0,683834.0,77.0,1144.0,1221,0.0,On,NEM,Wind,,2014,2015
