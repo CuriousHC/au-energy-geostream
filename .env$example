@@ -1,0 +1,10 @@
+# Database config
+DB_NAME=comp5339
+DB_USER=postgres
+DB_PASSWORD=your_password
+DB_HOST=localhost
+DB_PORT=5432
+
+# API config
+NOMINATIM_USER_AGENT=comp5339-assignment
+GOOGLE_MAPS_API_KEY=your_google_key

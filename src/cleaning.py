@@ -451,40 +451,38 @@ def clean_renew_approved():
     # Zero-fill postcodes to 4 digits
     df["Postcode"] = df["Postcode"].astype(str).str.zfill(4)
 
+    # Normalize categorical values
+    categorical_cols = ["State", "Fuel Source (s)"]
+    for col in categorical_cols:
+        if col in df.columns:
+            df[col] = df[col].astype("category")
+
     # Rename Columns to snake_case
-    df.columns = [col.lower().replace(" ", "_")for col in df.columns]
+    df.columns = [col.lower().replace(" ", "_").replace(" (s)", "_").replace("(", "").replace(")", "") for col in df.columns]
 
     df.to_csv('data/cleaned/renewables/renewables_approved_cleaned.csv', index=False)
     print("Cleaned Renewables Approved data saved to 'data/cleaned/renewables/renewables_approved_cleaned.csv'")
     return df
 
-def clean_committed(df):
-    # 1. Standardize column names
-    df = df.rename(columns={
-        "Project code": "project_code",
-        "Power station name": "power_station_name",
-        "State": "state",
-        "Postcode": "postcode",
-        "Committed capacity (MW)": "committed_capacity_mw",
-        "Fuel Source(s)": "fuel_source",
-        "Expected online date": "expected_online_date",
-        "Approval date": "approval_date"
-    })
+def clean_renew_committed():
 
-    # 2. Strip whitespace
-    for col in ["power_station_name", "state", "fuel_source"]:
+    df = pd.read_csv('data/raw/renewables/committed_power_stations.csv')
+
+    # Strip whitespace in text columns
+    for col in ["Project Name", "State ", "Fuel Source"]:
         df[col] = df[col].astype(str).str.strip()
 
-    # 3. Normalize state abbreviations (upper-case only)
-    df["state"] = df["state"].str.upper()
+    # Parse dates
+    df["Committed Date (Month/Year)"] = pd.to_datetime(df["Committed Date (Month/Year)"], errors="coerce", format="%m/%Y")
 
-    # 4. Parse dates
-    df["expected_online_date"] = pd.to_datetime(df["expected_online_date"], errors="coerce")
-    df["approval_date"] = pd.to_datetime(df["approval_date"], errors="coerce")
+    # Normalize categorical values
+    categorical_cols = ["State", "Fuel Source (s)"]
+    for col in categorical_cols:
+        if col in df.columns:
+            df[col] = df[col].astype("category")
 
-    # 5. Handle "w SGU" / "wSGU"
-    df["with_sgu"] = df["fuel_source"].str.contains("w ?SGU", case=False, na=False)
-    df["fuel_source"] = df["fuel_source"].str.replace(r"-?\s*w\s*SGU", "", regex=True).str.strip()
+    # Rename Columns to snake_case
+    df.columns = [col.lower().replace(" ", "_").replace("(", "").replace(")", "") for col in df.columns]
 
     return df
 
@@ -517,14 +515,6 @@ def clean_probable(df):
     df["fuel_source"] = df["fuel_source"].str.replace(r"-?\s*w\s*SGU", "", regex=True).str.strip()
 
     return df
-
-def clean_renewables():
-    """
-    Apply cleaning to Renewable Power Stations datasets.
-    """
-    clean_approved()
-    # clean_committed()
-    # clean_probable()
 
 def clean_datasets():
     """
@@ -584,7 +574,7 @@ def integrate(cleaned: dict):
 # dupes.to_csv('data/cleaned/nger/nger_duplicates.csv', index=False)
 
 # Renewables - Example usage:
-# rnew_approved = clean_approved()
+# rnew_approved = clean_renew_approved()
 # rnew_approved_summary = pd.DataFrame({
 #     "dtype": rnew_approved.dtypes,
 #     "unique_count": rnew_approved.nunique(),
@@ -592,3 +582,12 @@ def integrate(cleaned: dict):
 #     "example_values": rnew_approved.apply(lambda x: x.dropna().unique()[:3] if x.dropna().nunique() > 0 else [])
 # })
 # print(rnew_approved_summary)
+
+# renew_committed = clean_renew_committed()
+# renew_committed_summary = pd.DataFrame({
+#     "dtype": renew_committed.dtypes,
+#     "unique_count": renew_committed.nunique(),
+#     "missing_count": renew_committed.isna().sum(),
+#     "example_values": renew_committed.apply(lambda x: x.dropna().unique()[:3] if x.dropna().nunique() > 0 else [])
+# })
+# print(renew_committed_summary)
