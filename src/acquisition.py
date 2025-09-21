@@ -34,13 +34,11 @@ def fetch_nger():
     """
 
     # Define the output folder and file path
-    nger_data_folder = os.path.join(os.path.dirname(__file__), '../data/raw/nger')
-    os.makedirs(nger_data_folder, exist_ok=True)
-    api_id_file = os.path.join(nger_data_folder, 'nger_api_id.json')
+    nger_data_folder = "data/raw/nger"
+    api_id_file = "data/raw/nger/nger_api_id.json"
 
-    # Check if the JSON file exists
+    # If the JSON file doesn't exist, fetch and create it
     if not os.path.exists(api_id_file):
-        print("API ID file not found. Running `fetch_nger_api_id`...")
         fetch_nger_api_id()
 
     # Load the JSON file
@@ -82,11 +80,7 @@ def fetch_nger_api_id():
     Fetch data from the NGER API and save the extracted schemes with year ranges into a JSON file.
     Official docs: https://data.cer.gov.au/apis
     """
-
-    # Define the output folder and file path
-    raw_data_folder = os.path.join(os.path.dirname(__file__), '../data/raw/nger')
-    os.makedirs(raw_data_folder, exist_ok=True)
-    output_file = os.path.join(raw_data_folder, 'nger_api_id.json')
+    output_file = "data/raw/nger/nger_api_id.json"
 
     # Base URL
     base_url = "https://api.cer.gov.au/datahub-public/v1/api/Schemes"
@@ -102,7 +96,7 @@ def fetch_nger_api_id():
 
     filter_name = "Greenhouse and energy information by designated generation facility"
 
-    nger_scheme_id = []
+    nger_dataset_id = []
     for scheme in schemes:
         # Check if the scheme has a datasetCatalog
         dataset_catalog = scheme.get("datasetCatalog", {})
@@ -156,11 +150,8 @@ def fetch_renewables():
     """
     Fetch renewable power stations data using Selenium for dynamically loaded content.
     """
-
-    renewables_data_folder = os.path.join(os.path.dirname(__file__), '../data/raw/renewables')
-    os.makedirs(renewables_data_folder, exist_ok=True)
-
     # Direct CSV downloads for committed, approved, and probable power stations
+    renewables_data_folder= "data/raw/renewables"
     base_url = "https://cer.gov.au" # found through inspection of the webpage
     files = {
         "committed_power_stations.csv": "/document/power-stations-and-projects-committed",
@@ -224,6 +215,12 @@ def fetch_all():
     """
     Wrapper function to fetch all datasets.
     """
+    # Ensure raw directories exist
+    os.makedirs("data/raw/abs", exist_ok=True)
+    os.makedirs("data/raw/nger", exist_ok=True)
+    os.makedirs("data/raw/renewables", exist_ok=True)
+
+    print("Fetching all datasets...")
     fetch_nger(),
     fetch_renewables(),
     fetch_abs()

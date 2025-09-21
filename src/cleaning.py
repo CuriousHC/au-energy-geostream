@@ -220,8 +220,6 @@ def clean_nger():
     - handle missing values
     - add validation checks (GJ vs MWh, Scope totals)
     """
-    # Ensure cleaned directory exists
-    os.makedirs("data/cleaned/nger", exist_ok=True)
     # Combine NGER data
     df = combine_nger_csvs()
 
@@ -400,15 +398,21 @@ def clean_abs_population(abs_sheet):
 
     return abs_cleaned
 
-def clean_datasets(raw: dict):
+def clean_datasets():
     """
     Apply cleaning to each dataset (missing values, type conversion, column renaming).
     """
-    cleaned = {}
-    for name, df in raw.items():
-        # TODO: implement cleaning rules per dataset
-        cleaned[name] = df
-    return cleaned
+    # Ensure cleaned directories exist
+    os.makedirs("data/cleaned/abs", exist_ok=True)
+    os.makedirs("data/cleaned/nger", exist_ok=True)
+    os.makedirs("data/cleaned/renewables", exist_ok=True)
+
+    print("Cleaning datasets...")
+    abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
+    cleaned_abs = clean_abs_population(abs['Table 1'])
+    combined_nger = clean_nger()
+    return cleaned_abs, combined_nger
+    
 
 def integrate(cleaned: dict):
     """
@@ -420,13 +424,15 @@ def integrate(cleaned: dict):
     # TODO: implement integration logic
     return pd.DataFrame()
 
+
+
 # # Example usage - abs:
 # abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
 # cleaned_abs = clean_abs_population(abs['Table 1'])
 # print(cleaned_abs.head(3))
 
 # NGER - Example usage:
-combined_nger = clean_nger()
+# combined_nger = clean_nger()
 # summary = pd.DataFrame({
 #     "dtype": combined_nger.dtypes,
 #     "unique_count": combined_nger.nunique(),
@@ -445,6 +451,6 @@ combined_nger = clean_nger()
 #     print(combined_nger[col].value_counts().head(10))  # show top 10
 
 # NGER Duplicate CHECK
-dupes = combined_nger[combined_nger.duplicated(subset=["reporting_year_end", "facility_name_clean"], keep=False)]
-dupes = dupes.sort_values(by=["facility_name_clean", "reporting_year_end"]) # sort for easier inspection
-dupes.to_csv('data/cleaned/nger/nger_duplicates.csv', index=False)
+# dupes = combined_nger[combined_nger.duplicated(subset=["reporting_year_end", "facility_name_clean"], keep=False)]
+# dupes = dupes.sort_values(by=["facility_name_clean", "reporting_year_end"]) # sort for easier inspection
+# dupes.to_csv('data/cleaned/nger/nger_duplicates.csv', index=False)

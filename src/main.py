@@ -29,13 +29,13 @@ from augment import geocode_facilities
 from db import init_db, load_data
 
 def run_pipeline():
-    raw = fetch_all()
-    cleaned = clean_datasets(raw)
-    integrated = integrate(cleaned)
-    transformed = transform_for_schema(integrated)
-    augmented = geocode_facilities(transformed)
-    init_db()
-    load_data(augmented)
+    fetch_all()
+    cleaned_abs, combined_nger = clean_datasets()
+    # integrated = integrate(cleaned)
+    # transformed = transform_for_schema(integrated)
+    # augmented = geocode_facilities(transformed)
+    # init_db()
+    # load_data(augmented)
 
 if __name__ == "__main__":
     run_pipeline()
