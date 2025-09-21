@@ -69,6 +69,7 @@ def normalize_facility(name: str) -> str:
     name = name.title()
     return name.strip()
 
+# ========== NGER Specific Cleaning ==========
 def combine_nger_csvs():
     """
     Combine all NGER CSV files in a folder into a single DataFrame.
@@ -339,6 +340,8 @@ def clean_nger():
 
     return df
 
+# ========== ABS Specific Cleaning ==========
+
 def clean_abs_population(abs_sheet):
     """
     Apply cleaning to ABS dataset Table 1.
@@ -398,6 +401,131 @@ def clean_abs_population(abs_sheet):
 
     return abs_cleaned
 
+# ========== Renewables Specific Cleaning ==========
+
+def clean_renew_approved():
+
+    df = pd.read_csv('data/raw/renewables/approved_power_stations.csv')
+
+    # Strip whitespace in text columns
+    for col in ["Accreditation code", "Power station name", "State", "Fuel Source (s)"]:
+        df[col] = df[col].astype(str).str.strip()
+
+    # Parse dates
+    df["Accreditation start date"] = pd.to_datetime(df["Accreditation start date"], errors="coerce", format="%d/%m/%Y")
+    df["Approval date"] = pd.to_datetime(df["Approval date"], errors="coerce", format="%d/%m/%Y")
+    
+    # Clean station names
+    # Remove trailing/leading whitespace
+    df["Power station name clean"] = df["Power station name"].str.strip()
+
+    # Reorder so it's the first column
+    cols = ["Power station name clean"] + [c for c in df.columns if c != "Power station name clean"]
+    df = df[cols]
+
+    # # Normalize case (Title Case)
+    # df["Power station name"] = df["Power station name"].str.title()
+    # Replace bad dash encoding with a normal hyphen
+    df["Power station name clean"] = (
+        df["Power station name clean"]
+        .str.replace('"', "'", regex=False)
+        .str.replace("‚Äì", "-", regex=False)
+        .str.replace("–", "-", regex=False)   # en-dash
+        .str.replace("—", "-", regex=False)   # em-dash
+        .str.strip()
+    )
+    # Handle "w SGU" / "wSGU"
+    df["with_sgu"] = df["Power station name clean"].str.contains("w SGU|wSGU|W SGU|SGU|W-SGU", case=False, na=False)
+    df["Power station name clean"] = df["Power station name clean"].str.replace(r"-?\s*w\s*SGU|SGU|wSGU|WSGU|- W-SGU|- Solar W|Solar W|-W-", "", regex=True).str.strip()
+
+    # Remove state suffixes like
+    VALID_STATES = ["NSW", "QLD", "SA", "WA", "VIC", "TAS", "ACT", "NT"]
+    state_pattern = r"\s*-\s*(" + "|".join(VALID_STATES) + r")$"
+    df["Power station name clean"] = df["Power station name clean"].str.replace(state_pattern, "", regex=True, case=False).str.strip()
+
+    # Remove any valid fuel source suffixes
+    VALID_FUEL_SOURCE = ["Solar", "Wind"]
+    fuel_source_pattern = r"(\s*-\s*)?(" + "|".join(VALID_FUEL_SOURCE) + r")$"
+    df["Power station name clean"] = df["Power station name clean"].str.replace(fuel_source_pattern, "", regex=True, case=False)  # remove fuel
+
+    # Zero-fill postcodes to 4 digits
+    df["Postcode"] = df["Postcode"].astype(str).str.zfill(4)
+
+    # Rename Columns to snake_case
+    df.columns = [col.lower().replace(" ", "_")for col in df.columns]
+
+    df.to_csv('data/cleaned/renewables/renewables_approved_cleaned.csv', index=False)
+    print("Cleaned Renewables Approved data saved to 'data/cleaned/renewables/renewables_approved_cleaned.csv'")
+    return df
+
+def clean_committed(df):
+    # 1. Standardize column names
+    df = df.rename(columns={
+        "Project code": "project_code",
+        "Power station name": "power_station_name",
+        "State": "state",
+        "Postcode": "postcode",
+        "Committed capacity (MW)": "committed_capacity_mw",
+        "Fuel Source(s)": "fuel_source",
+        "Expected online date": "expected_online_date",
+        "Approval date": "approval_date"
+    })
+
+    # 2. Strip whitespace
+    for col in ["power_station_name", "state", "fuel_source"]:
+        df[col] = df[col].astype(str).str.strip()
+
+    # 3. Normalize state abbreviations (upper-case only)
+    df["state"] = df["state"].str.upper()
+
+    # 4. Parse dates
+    df["expected_online_date"] = pd.to_datetime(df["expected_online_date"], errors="coerce")
+    df["approval_date"] = pd.to_datetime(df["approval_date"], errors="coerce")
+
+    # 5. Handle "w SGU" / "wSGU"
+    df["with_sgu"] = df["fuel_source"].str.contains("w ?SGU", case=False, na=False)
+    df["fuel_source"] = df["fuel_source"].str.replace(r"-?\s*w\s*SGU", "", regex=True).str.strip()
+
+    return df
+
+def clean_probable(df):
+    # 1. Standardize column names
+    df = df.rename(columns={
+        "Project code": "project_code",
+        "Power station name": "power_station_name",
+        "State": "state",
+        "Postcode": "postcode",
+        "Probable capacity (MW)": "probable_capacity_mw",
+        "Fuel Source(s)": "fuel_source",
+        "Expected online date": "expected_online_date",
+        "Approval date": "approval_date"
+    })
+
+    # 2. Strip whitespace
+    for col in ["power_station_name", "state", "fuel_source"]:
+        df[col] = df[col].astype(str).str.strip()
+
+    # 3. Normalize state abbreviations (upper-case only)
+    df["state"] = df["state"].str.upper()
+
+    # 4. Parse dates
+    df["expected_online_date"] = pd.to_datetime(df["expected_online_date"], errors="coerce")
+    df["approval_date"] = pd.to_datetime(df["approval_date"], errors="coerce")
+
+    # 5. Handle "w SGU" / "wSGU"
+    df["with_sgu"] = df["fuel_source"].str.contains("w ?SGU", case=False, na=False)
+    df["fuel_source"] = df["fuel_source"].str.replace(r"-?\s*w\s*SGU", "", regex=True).str.strip()
+
+    return df
+
+def clean_renewables():
+    """
+    Apply cleaning to Renewable Power Stations datasets.
+    """
+    clean_approved()
+    # clean_committed()
+    # clean_probable()
+
 def clean_datasets():
     """
     Apply cleaning to each dataset (missing values, type conversion, column renaming).
@@ -410,9 +538,9 @@ def clean_datasets():
     print("Cleaning datasets...")
     abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
     cleaned_abs = clean_abs_population(abs['Table 1'])
-    combined_nger = clean_nger()
-    return cleaned_abs, combined_nger
-    
+    cleaned_nger = clean_nger()
+    cleaned_renew_approved = clean_renew_approved()
+    return cleaned_abs, cleaned_nger, cleaned_renew_approved
 
 def integrate(cleaned: dict):
     """
@@ -454,3 +582,13 @@ def integrate(cleaned: dict):
 # dupes = combined_nger[combined_nger.duplicated(subset=["reporting_year_end", "facility_name_clean"], keep=False)]
 # dupes = dupes.sort_values(by=["facility_name_clean", "reporting_year_end"]) # sort for easier inspection
 # dupes.to_csv('data/cleaned/nger/nger_duplicates.csv', index=False)
+
+# Renewables - Example usage:
+# rnew_approved = clean_approved()
+# rnew_approved_summary = pd.DataFrame({
+#     "dtype": rnew_approved.dtypes,
+#     "unique_count": rnew_approved.nunique(),
+#     "missing_count": rnew_approved.isna().sum(),
+#     "example_values": rnew_approved.apply(lambda x: x.dropna().unique()[:3] if x.dropna().nunique() > 0 else [])
+# })
+# print(rnew_approved_summary)

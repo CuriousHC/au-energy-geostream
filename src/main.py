@@ -30,7 +30,7 @@ from db import init_db, load_data
 
 def run_pipeline():
     fetch_all()
-    cleaned_abs, combined_nger = clean_datasets()
+    cleaned_abs, cleaned_nger, cleaned_renew_approved = clean_datasets()
     # integrated = integrate(cleaned)
     # transformed = transform_for_schema(integrated)
     # augmented = geocode_facilities(transformed)
