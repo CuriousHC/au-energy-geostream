@@ -473,47 +473,45 @@ def clean_renew_committed():
         df[col] = df[col].astype(str).str.strip()
 
     # Parse dates
-    df["Committed Date (Month/Year)"] = pd.to_datetime(df["Committed Date (Month/Year)"], errors="coerce", format="%m/%Y")
-
+    df["Committed Date (Month/Year)"] = df["Committed Date (Month/Year)"].str.strip()  # Remove leading/trailing spaces
+    df["Committed Date (Month/Year)"] = pd.to_datetime(df["Committed Date (Month/Year)"], format="%b-%Y", errors="coerce")
+    
     # Normalize categorical values
-    categorical_cols = ["State", "Fuel Source (s)"]
+    categorical_cols = ["State ", "Fuel Source"]
     for col in categorical_cols:
         if col in df.columns:
             df[col] = df[col].astype("category")
+    df.rename(columns={"State ": "State",
+                       "Committed Date (Month/Year)":"Committed Date MM_YY"
+                       }, inplace=True)
+
 
     # Rename Columns to snake_case
     df.columns = [col.lower().replace(" ", "_").replace("(", "").replace(")", "") for col in df.columns]
 
+    df.to_csv('data/cleaned/renewables/renewables_committed_cleaned.csv', index=False)
     return df
 
-def clean_probable(df):
-    # 1. Standardize column names
-    df = df.rename(columns={
-        "Project code": "project_code",
-        "Power station name": "power_station_name",
-        "State": "state",
-        "Postcode": "postcode",
-        "Probable capacity (MW)": "probable_capacity_mw",
-        "Fuel Source(s)": "fuel_source",
-        "Expected online date": "expected_online_date",
-        "Approval date": "approval_date"
-    })
+def clean_renew_probable():
+    df = pd.read_csv('data/raw/renewables/probable_power_stations.csv')
 
-    # 2. Strip whitespace
-    for col in ["power_station_name", "state", "fuel_source"]:
+    # Strip whitespace in text columns
+    for col in ["Project Name", "State ", "Fuel Source"]:
         df[col] = df[col].astype(str).str.strip()
 
-    # 3. Normalize state abbreviations (upper-case only)
-    df["state"] = df["state"].str.upper()
+    # Normalize categorical values
+    categorical_cols = ["State ", "Fuel Source"]
+    for col in categorical_cols:
+        if col in df.columns:
+            df[col] = df[col].astype("category")
+    df.rename(columns={"State ": "State",
+                       "Committed Date (Month/Year)":"Committed Date MM_YY"
+                       }, inplace=True)
 
-    # 4. Parse dates
-    df["expected_online_date"] = pd.to_datetime(df["expected_online_date"], errors="coerce")
-    df["approval_date"] = pd.to_datetime(df["approval_date"], errors="coerce")
+    # Rename Columns to snake_case
+    df.columns = [col.lower().replace(" ", "_").replace("(", "").replace(")", "") for col in df.columns]
 
-    # 5. Handle "w SGU" / "wSGU"
-    df["with_sgu"] = df["fuel_source"].str.contains("w ?SGU", case=False, na=False)
-    df["fuel_source"] = df["fuel_source"].str.replace(r"-?\s*w\s*SGU", "", regex=True).str.strip()
-
+    df.to_csv('data/cleaned/renewables/renewables_probable_cleaned.csv', index=False)
     return df
 
 def clean_datasets():
@@ -530,7 +528,9 @@ def clean_datasets():
     cleaned_abs = clean_abs_population(abs['Table 1'])
     cleaned_nger = clean_nger()
     cleaned_renew_approved = clean_renew_approved()
-    return cleaned_abs, cleaned_nger, cleaned_renew_approved
+    cleaned_renew_committed = clean_renew_committed()
+    cleaned_renew_probable = clean_renew_probable()
+    return cleaned_abs, cleaned_nger, cleaned_renew_approved, cleaned_renew_committed, cleaned_renew_probable
 
 def integrate(cleaned: dict):
     """
@@ -544,12 +544,12 @@ def integrate(cleaned: dict):
 
 
 
-# # Example usage - abs:
+# === ABS - Example usage ===
 # abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
 # cleaned_abs = clean_abs_population(abs['Table 1'])
 # print(cleaned_abs.head(3))
 
-# NGER - Example usage:
+# === NGER - Example usage ===
 # combined_nger = clean_nger()
 # summary = pd.DataFrame({
 #     "dtype": combined_nger.dtypes,
@@ -568,12 +568,13 @@ def integrate(cleaned: dict):
 #     print("unique values:", combined_nger[col].nunique())
 #     print(combined_nger[col].value_counts().head(10))  # show top 10
 
-# NGER Duplicate CHECK
+# === NGER Duplicate CHECK ===
 # dupes = combined_nger[combined_nger.duplicated(subset=["reporting_year_end", "facility_name_clean"], keep=False)]
 # dupes = dupes.sort_values(by=["facility_name_clean", "reporting_year_end"]) # sort for easier inspection
 # dupes.to_csv('data/cleaned/nger/nger_duplicates.csv', index=False)
 
-# Renewables - Example usage:
+# === Renewables - Example usage ===
+# 1. Approved
 # rnew_approved = clean_renew_approved()
 # rnew_approved_summary = pd.DataFrame({
 #     "dtype": rnew_approved.dtypes,
@@ -583,11 +584,19 @@ def integrate(cleaned: dict):
 # })
 # print(rnew_approved_summary)
 
+# 2. Committed
 # renew_committed = clean_renew_committed()
 # renew_committed_summary = pd.DataFrame({
 #     "dtype": renew_committed.dtypes,
 #     "unique_count": renew_committed.nunique(),
-#     "missing_count": renew_committed.isna().sum(),
-#     "example_values": renew_committed.apply(lambda x: x.dropna().unique()[:3] if x.dropna().nunique() > 0 else [])
-# })
+#     "missing_count": renew_committed.isna().sum()})
 # print(renew_committed_summary)
+
+# 3. Probable
+# renew_probable = clean_renew_probable()
+# renew_probable_summary = pd.DataFrame({
+#     "dtype": renew_probable.dtypes,
+#     "unique_count": renew_probable.nunique(),
+#     "missing_count": renew_probable.isna().sum()})
+# print(renew_probable_summary)
+
