@@ -27,45 +27,83 @@ def geocode_facilities(data):
     """
     Add latitude/longitude using Nominatim API.
     """
-    user_agent = os.getenv("NOMINATIM_USER_AGENT", "comp5339")
-    headers = {"User-Agent": user_agent}
-    base_url = "https://nominatim.openstreetmap.org/search"
+    # user_agent = os.getenv("NOMINATIM_USER_AGENT", "comp5339")
+    # headers = {"User-Agent": user_agent}
+    # base_url = "https://nominatim.openstreetmap.org/search"
 
-    # from shapely.geometry import Point
-    # Ensure geometry column exists
-    # data["geometry"] = None
+    # data["lat"] = None
+    # data["lon"] = None
+
+    # for idx, row in data.iterrows():
+    #     # Combine parts
+    #     parts = [
+    #         str(row.get("power_station_name_clean", row.get("project_name", row.get("facility_name_clean", "")))),
+    #         str(row.get("state", "")),
+    #         str(row.get("postcode", "")),
+    #         str(row.get("country", "Australia")) 
+    #     ]
+    #     query = ", ".join([p for p in parts if p and p.lower() != "nan"])
+    #     if not query.strip(", "):
+    #         continue
+
+    #     #Get the response from the API
+    #     params = {"q": query, "format": "json", "limit": 1}
+    #     response = requests.get(base_url, headers=headers, params=params)
+
+    #     if response.status_code == 200:
+    #         print(f"Geocoding '{query}'")
+    #         result = response.json()
+    #         if result:
+    #             try:
+    #                 lat = float(result[0]["lat"])
+    #                 lon = float(result[0]["lon"])
+    #                 data.at[idx, "lat"] = lat
+    #                 data.at[idx, "lon"] = lon
+    #             except Exception:
+    #                 pass
+
+    #     # Only allow 1 request per second
+    #     time.sleep(1) 
+
+    api_key = os.getenv("GOOGLE_MAPS_API_KEY")  # Set this in your .env or environment
+    base_url = "https://maps.googleapis.com/maps/api/geocode/json"
+
     data["lat"] = None
     data["lon"] = None
 
     for idx, row in data.iterrows():
-        # Build a detailed query string from available fields
         parts = [
             str(row.get("power_station_name_clean", "")),
             str(row.get("state", "")),
             str(row.get("postcode", "")),
-            str(row.get("country", "Australia"))  # Default to Australia if not present
+            str(row.get("country", "Australia"))
         ]
-        # Join non-empty parts with commas
         query = ", ".join([p for p in parts if p and p.lower() != "nan"])
         if not query.strip(", "):
             continue
 
-        params = {"q": query, "format": "json", "limit": 1}
-        response = requests.get(base_url, headers=headers, params=params)
+        params = {"address": query, "key": api_key}
+        response = requests.get(base_url, params=params)
 
         if response.status_code == 200:
             print(f"Geocoding '{query}'")
             result = response.json()
-            if result:
+            if result.get("status") != "OK":
+                print(f"Google Maps API error for '{query}': {result.get('status')}, {result.get('error_message', '')}")
+                continue
+            if result.get("results"):
                 try:
-                    lat = float(result[0]["lat"])
-                    lon = float(result[0]["lon"])
-                    data.at[idx, "lat"] = lat
-                    data.at[idx, "lon"] = lon
-                except Exception:
-                    pass
+                    location = result["results"][0]["geometry"]["location"]
+                    data.at[idx, "lat"] = location["lat"]
+                    data.at[idx, "lon"] = location["lng"]
+                except Exception as e:
+                    print(f"Error extracting location for '{query}': {e}")
+            else:
+                print(f"No results for '{query}'")
+        else:
+            print(f"HTTP error {response.status_code} for '{query}'")
 
-        time.sleep(1)  # Nominatim: max 1 request/sec
+        time.sleep(0.1) 
 
     return data
 
@@ -77,12 +115,16 @@ if __name__ == "__main__":
 
     # Load cleaned CER renewable registry data
     input_file = "data/cleaned/renewables/renewables_approved_cleaned.csv"
+    # input_file = "data/cleaned/renewables/renewables_committed_cleaned.csv"
+    # input_file = "data/cleaned/renewables/renewables_probable_cleaned.csv"
     df = pd.read_csv(input_file)
 
     # Geocode facilities
     df_geocoded = geocode_facilities(df)
 
     # Save the augmented dataset
-    output_file = "data/cleaned/renewables/renewables_approved_cleaned_geocoded.csv"
+    output_file = "data/cleaned/renewables/renewables_approved_cleaned_geocoded_google.csv"
+    # output_file = "data/cleaned/renewables/renewables_committed_cleaned_geocoded.csv"
+    # output_file = "data/cleaned/renewables/renewables_probable_cleaned_geocoded.csv"
     df_geocoded.to_csv(output_file, index=False)
     print(f"Geocoded data saved to {output_file}")
