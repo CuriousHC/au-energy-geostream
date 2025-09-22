@@ -114,32 +114,32 @@ def execute_query(query):
 if __name__ == "__main__":
     
     # Initialize the database
-    init_db()
+    # init_db()
 
-    # drop_table("facilities")
-    # drop_table("emissions")
-    # drop_table("projects")
+    drop_table("facilities")
+    drop_table("emissions")
+    drop_table("projects")
 
-    # Example DataFrame to load
-    data = {
-        "name_clean": ["Facility A", "Facility B"],
-        "state": ["NSW", "VIC"],
-        "postcode": [2000, 3000],
-        "fuel_source": ["Solar", "Wind"],
-        "capacity_mw": [50.0, 100.0],
-        "production_mwh": [100000.0, 200000.0],
-        "reporting_entity": ["Entity A", "Entity B"],
-        "type": ["Renewable", "Renewable"],
-        "geom": ["POINT(151.2093 -33.8688)", "POINT(144.9631 -37.8136)"]
-    }
-    df = pd.DataFrame(data)
-    # Load the data into the database
-    load_data(df, "facilities")
-    # Check if the table exists
-    check_table_exists("facilities")
-    # Execute the query and print the results
-    results = execute_query("SELECT * FROM facilities LIMIT 5;")
-    if results:
-        print("Query Results:")
-        for row in results:
-            print(row)
+    # # Example DataFrame to load
+    # data = {
+    #     "name_clean": ["Facility A", "Facility B"],
+    #     "state": ["NSW", "VIC"],
+    #     "postcode": [2000, 3000],
+    #     "fuel_source": ["Solar", "Wind"],
+    #     "capacity_mw": [50.0, 100.0],
+    #     "production_mwh": [100000.0, 200000.0],
+    #     "reporting_entity": ["Entity A", "Entity B"],
+    #     "type": ["Renewable", "Renewable"],
+    #     "geom": ["POINT(151.2093 -33.8688)", "POINT(144.9631 -37.8136)"]
+    # }
+    # df = pd.DataFrame(data)
+    # # Load the data into the database
+    # load_data(df, "facilities")
+    # # Check if the table exists
+    # check_table_exists("facilities")
+    # # Execute the query and print the results
+    # results = execute_query("SELECT * FROM facilities LIMIT 5;")
+    # if results:
+    #     print("Query Results:")
+    #     for row in results:
+    #         print(row)

@@ -25,12 +25,13 @@ Steps in this script:
 from acquisition import fetch_all
 from cleaning import clean_datasets, integrate
 from transformation import transform_for_schema
-from augment import geocode_facilities
+from augment import geocode_facilities, union_tables
 from db import init_db, load_data
 
 def run_pipeline():
     fetch_all()
     abs, nger, renew_approved, renew_committed, renew_probable = clean_datasets()
+
     # augmented = geocode_facilities(transformed)
 
     # integrated = integrate(cleaned)

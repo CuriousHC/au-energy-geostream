@@ -207,9 +207,8 @@ marimo/_lsp/
 __marimo__/
 
 # Data
-data/
-.DS_Store
-data/.DS_Store
 data/cleaned/
 data/raw/
-data
+.DS_Store
+data/.DS_Store
+data/

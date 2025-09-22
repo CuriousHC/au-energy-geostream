@@ -352,6 +352,8 @@ def clean_abs_population(abs_sheet):
     - Standardize state names to abbreviations
     - Convert data types appropriately
     - Handle missing values
+    - Remove irrelevant columns
+    - Aggregate age groups
     - Save cleaned data to CSV
     - Return cleaned DataFrame
     """
@@ -625,9 +627,9 @@ def integrate(cleaned: dict):
 
 
 #=== ABS - Example usage ===
-abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
-cleaned_abs = clean_abs_population(abs['Table 1'])
-print(cleaned_abs.head(3))
+# abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
+# cleaned_abs = clean_abs_population(abs['Table 1'])
+# print(cleaned_abs.head(3))
 
 # === NGER - Example usage ===
 # combined_nger = clean_nger()
