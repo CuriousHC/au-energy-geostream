@@ -361,8 +361,8 @@ def clean_abs_population(abs_sheet):
     code_to_keep = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
     abs_cleaned = abs_cleaned[abs_cleaned['Code'].isin(code_to_keep)]
 
-    # Change "Label" column to "States"
-    abs_cleaned.rename(columns={"Label": "States"}, inplace=True)
+    # Change "Label" column to "State"
+    abs_cleaned.rename(columns={"Label": "State"}, inplace=True)
 
     # Change naming convention to abbreviation
     abbr = {
@@ -376,19 +376,92 @@ def clean_abs_population(abs_sheet):
         "Australian Capital Territory": "ACT",
         "Other Territories": "Other"
     }
-    abs_cleaned['States'] = abs_cleaned['States'].replace(abbr)
+    abs_cleaned['State'] = abs_cleaned['State'].replace(abbr)
+
+    # Only keep relevant columns
+    cols_to_keep = [
+        "State",
+        "Year",
+        "Estimated resident population (no.)",
+        "Population density (persons/km2)",
+        "Estimated resident population - males (no.)",
+        "Estimated resident population - females (no.)",
+        "Median age - males (years)",
+        "Median age - females (years)",
+        "Median age - persons (years)",
+        "Working age population (aged 15-64 years) (no.)",
+        "Working age population (aged 15-64 years) (%)",
+        "Births (no.)",
+        "Total fertility rate (births per female) (rate)",
+        "Deaths (no.)",
+        "Standardised death rate (per 1,000 people) (rate)",
+        "Persons - 0-4 years (no.)",
+        "Persons - 5-9 years (no.)",
+        "Persons - 10-14 years (no.)",
+        "Persons - 65-69 years (no.)",
+        "Persons - 70-74 years (no.)",
+        "Persons - 75-79 years (no.)",
+        "Persons - 80-84 years (no.)",
+        "Persons - 85 and over (no.)"
+    ]
+
+    abs_cleaned = abs_cleaned[cols_to_keep]
 
     # Changed the default value "-" to pd.NA
     abs_cleaned.replace("-", pd.NA, inplace=True)
 
     # Standardize types 
     for col in abs_cleaned.columns:
-        if col == "States" or col == "Code":
+        if col == "State":
             continue
         elif col == "Year" or "(no.)" in col:
             abs_cleaned[col] = pd.to_numeric(abs_cleaned[col], errors='coerce').astype('Int64')
         else:
             abs_cleaned[col] = pd.to_numeric(abs_cleaned[col], errors='coerce').astype(float)
+    
+    # Transformations
+    ## Add "children_population_aged_0-14_years_count" column
+    children_count = (
+        abs_cleaned["Persons - 0-4 years (no.)"] +
+        abs_cleaned["Persons - 5-9 years (no.)"] +
+        abs_cleaned["Persons - 10-14 years (no.)"]
+    )
+    abs_cleaned.insert(11, "children_population_aged_0-14_years_count", children_count)
+
+    children_percent = (
+        abs_cleaned["children_population_aged_0-14_years_count"] / abs_cleaned["Estimated resident population (no.)"] * 100
+    ).round(1)
+    abs_cleaned.insert(12, "children_population_aged_0-14_years_percent", children_percent)
+
+    ## Add "elderly_population_aged_65_years_and_over_count" column
+    elderly_count = (
+        abs_cleaned["Persons - 65-69 years (no.)"] +
+        abs_cleaned["Persons - 70-74 years (no.)"] +
+        abs_cleaned["Persons - 75-79 years (no.)"] +
+        abs_cleaned["Persons - 80-84 years (no.)"] +
+        abs_cleaned["Persons - 85 and over (no.)"]
+    )
+    abs_cleaned.insert(13, "elderly_population_aged_65_years_and_over_count", elderly_count)
+
+    elderly_percent = (
+        abs_cleaned["elderly_population_aged_65_years_and_over_count"] / abs_cleaned["Estimated resident population (no.)"] * 100
+    ).round(1)
+    abs_cleaned.insert(14, "elderly_population_aged_65_years_and_over_percent", elderly_percent)
+
+    # Drop the individual age group columns
+    abs_cleaned.drop(columns=[
+        "Persons - 0-4 years (no.)",
+        "Persons - 5-9 years (no.)",
+        "Persons - 10-14 years (no.)",
+        "Persons - 65-69 years (no.)",
+        "Persons - 70-74 years (no.)",
+        "Persons - 75-79 years (no.)",
+        "Persons - 80-84 years (no.)",
+        "Persons - 85 and over (no.)"
+    ], inplace=True)
+
+    # Drop rows if all columns are NaN except "State" and "Year"
+    abs_cleaned = abs_cleaned.dropna(thresh=3)
     
     # Standardize column names
     abs_cleaned.columns = [col.lower().replace(" - ", "_").replace(" ", "_").replace("(", "").\
@@ -551,10 +624,10 @@ def integrate(cleaned: dict):
 
 
 
-# === ABS - Example usage ===
-# abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
-# cleaned_abs = clean_abs_population(abs['Table 1'])
-# print(cleaned_abs.head(3))
+#=== ABS - Example usage ===
+abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
+cleaned_abs = clean_abs_population(abs['Table 1'])
+print(cleaned_abs.head(3))
 
 # === NGER - Example usage ===
 # combined_nger = clean_nger()
