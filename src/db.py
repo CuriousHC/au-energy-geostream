@@ -1,67 +1,145 @@
 """
 db.py
 ======
-Handles PostgreSQL connection, schema creation, and loading.
+Database Utilities for PostgreSQL with PostGIS Support
 
-Original Assignment Statement:
---------------------------------
+Description:
+------------
+This module provides utility functions for managing a PostgreSQL database with PostGIS enabled. 
+It includes functionality for initializing the database schema, loading data, and executing queries.
+
+Assignment Context:
+-------------------
 "Implement this schema and store your data in either DuckDB or a PostgreSQL database. 
 Whichever system you choose to install, make sure you include the spatial extensions 
 (PostGIS for PostgreSQL)."
 [COMP5339_2025s2_Assignment1.pdf]
 
-Functions here:
----------------
-- init_db(): create DB + tables (run DDL from transformation.generate_schema)
-- load_data(): insert or bulk load DataFrames into the DB
+Functions:
+----------
+- init_db(): Initialize the database schema (DDL execution).
+- load_data(): Insert or bulk load DataFrames into the database.
+- drop_table(): Drop a specific table from the database.
+- execute_query(): Execute raw SQL queries.
 """
-
-"""
-db.py
-======
-Handles PostgreSQL connection, schema creation, and loading.
-"""
-
-import psycopg2
-from psycopg2.extras import execute_batch
+from sqlalchemy import create_engine, text
 from transformation import generate_schema
 from dotenv import load_dotenv
 import os
+import pandas as pd
 
-# Load environment variables from .env
-load_dotenv()
+def create_db_engine():
+    """Create and return an SQLAlchemy engine."""
+    load_dotenv()
+    
+    db_name = os.getenv("DB_NAME")
+    db_user = os.getenv("DB_USER")
+    db_password = os.getenv("DB_PASSWORD")
+    db_host = os.getenv("DB_HOST")
+    db_port = os.getenv("DB_PORT")
 
-def get_connection():
-    """Create and return a PostgreSQL connection using .env settings."""
-    conn = psycopg2.connect(
-        dbname=os.getenv("DB_NAME"),
-        user=os.getenv("DB_USER"),
-        password=os.getenv("DB_PASSWORD"),
-        host=os.getenv("DB_HOST"),
-        port=os.getenv("DB_PORT"),
-    )
-    return conn
+    if not all([db_name, db_user, db_password]):
+        raise ValueError("Database credentials are missing in .env")
+
+    engine = create_engine(f"postgresql+psycopg2://{db_user}:{db_password}@{db_host}:{db_port}/{db_name}", echo=False)
+    return engine
 
 def init_db():
-    """Initialise database schema with PostGIS extension."""
+    """Initialize the database schema using SQLAlchemy."""
+    engine = create_db_engine()
     schema_sql = generate_schema()
-    with get_connection() as conn:
-        with conn.cursor() as cur:
-            cur.execute("CREATE EXTENSION IF NOT EXISTS postgis;")
-            cur.execute(schema_sql)
-        conn.commit()
-    print("✅ Database initialised with schema.")
 
-def load_data(tables: dict):
-    """Insert transformed DataFrames into PostgreSQL."""
-    with get_connection() as conn:
-        with conn.cursor() as cur:
-            for table_name, df in tables.items():
-                if df.empty:
-                    continue
-                cols = list(df.columns)
-                placeholders = ", ".join(["%s"] * len(cols))
-                insert_sql = f"INSERT INTO {table_name} ({', '.join(cols)}) VALUES ({placeholders})"
-                execute_batch(cur, insert_sql, df.values.tolist())
-        conn.commit()
-    print("✅ Data loaded into DB.")
+    try:
+        with engine.begin() as connection:  # Automatically starts a transaction
+            connection.execute(text("CREATE EXTENSION IF NOT EXISTS postgis;"))  # Enable PostGIS
+            connection.execute(text(schema_sql))  # Execute schema creation
+        print("Database initialized with schema.")
+    except Exception as e:
+        print(f"Error initializing database: {e}")
+    finally:
+        engine.dispose()
+
+def drop_table(table_name):
+    """Drop a table from the database using SQLAlchemy."""
+    engine = create_db_engine()
+
+    try:
+        with engine.begin() as connection:
+            connection.execute(text(f"DROP TABLE IF EXISTS {table_name} CASCADE;"))
+        print(f"Table '{table_name}' deleted successfully.")
+    except Exception as e:
+        print(f"Error deleting table '{table_name}': {e}")
+    finally:
+        engine.dispose()
+
+def check_table_exists(table_name):
+    engine = create_db_engine()
+    try:
+        with engine.connect() as connection:
+            result = connection.execute(text(f"SELECT to_regclass('public.{table_name}');"))
+            if result.scalar() is None:
+                print(f"Table '{table_name}' does not exist.")
+            else:
+                print(f"Table '{table_name}' exists.")
+    finally:
+        engine.dispose()
+
+def load_data(dataframe, table_name):
+    """Insert data into the database using Pandas and SQLAlchemy."""
+    engine = create_db_engine()
+
+    try:
+        dataframe.to_sql(table_name, engine, if_exists="replace", index=True)
+        # to_sql will automatically creates the table if it does not exist.
+        print(f"Data inserted into table '{table_name}' successfully.")
+    except Exception as e:
+        print(f"Error inserting data into table '{table_name}': {e}")
+    finally:
+        engine.dispose()
+
+def execute_query(query):
+    """Execute a raw SQL query using SQLAlchemy."""
+    engine = create_db_engine()
+    try:
+        with engine.connect() as connection:
+            result = connection.execute(text(query))
+            print("Query executed successfully.")
+            return result.fetchall()
+    except Exception as e:
+        print(f"Error executing query: {e}")
+    finally:
+        engine.dispose()
+
+
+if __name__ == "__main__":
+    
+    # Initialize the database
+    init_db()
+
+    # drop_table("facilities")
+    # drop_table("emissions")
+    # drop_table("projects")
+
+    # Example DataFrame to load
+    data = {
+        "name_clean": ["Facility A", "Facility B"],
+        "state": ["NSW", "VIC"],
+        "postcode": [2000, 3000],
+        "fuel_source": ["Solar", "Wind"],
+        "capacity_mw": [50.0, 100.0],
+        "production_mwh": [100000.0, 200000.0],
+        "reporting_entity": ["Entity A", "Entity B"],
+        "type": ["Renewable", "Renewable"],
+        "geom": ["POINT(151.2093 -33.8688)", "POINT(144.9631 -37.8136)"]
+    }
+    df = pd.DataFrame(data)
+    # Load the data into the database
+    load_data(df, "facilities")
+    # Check if the table exists
+    check_table_exists("facilities")
+    # Execute the query and print the results
+    results = execute_query("SELECT * FROM facilities LIMIT 5;")
+    if results:
+        print("Query Results:")
+        for row in results:
+            print(row)

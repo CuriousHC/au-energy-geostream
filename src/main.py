@@ -31,10 +31,19 @@ from db import init_db, load_data
 def run_pipeline():
     fetch_all()
     abs, nger, renew_approved, renew_committed, renew_probable = clean_datasets()
+    # augmented = geocode_facilities(transformed)
+
     # integrated = integrate(cleaned)
     # transformed = transform_for_schema(integrated)
-    # augmented = geocode_facilities(transformed)
-    # init_db()
+    init_db()
+    # Examples: Load the data into the database
+    load_data(abs, "abs")
+    load_data(nger, "nger")
+    load_data(renew_approved, "renew_approved")
+    load_data(renew_committed, "renew_committed")   
+    load_data(renew_probable, "renew_probable")
+
+    # OR
     # load_data(augmented)
 
 if __name__ == "__main__":
