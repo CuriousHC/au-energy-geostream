@@ -448,6 +448,13 @@ def clean_renew_approved():
     fuel_source_pattern = r"(\s*-\s*)?(" + "|".join(VALID_FUEL_SOURCE) + r")$"
     df["Power station name clean"] = df["Power station name clean"].str.replace(fuel_source_pattern, "", regex=True, case=False)  # remove fuel
 
+    # Remove capacity suffix like "- 1017.9kW" or "- 2 MW"
+    df["Power station name clean"] = (
+        df["Power station name clean"]
+        .str.replace(r"[-–]\s*\d+(\.\d+)?\s*(kW|KW|mw|MW)", "", regex=True)
+        .str.strip()
+    )
+
     # Zero-fill postcodes to 4 digits
     df["Postcode"] = df["Postcode"].astype(str).str.zfill(4)
 
@@ -482,8 +489,8 @@ def clean_renew_committed():
         if col in df.columns:
             df[col] = df[col].astype("category")
     df.rename(columns={"State ": "State",
-                       "Committed Date (Month/Year)":"Committed Date MM_YY"
-                       }, inplace=True)
+                    "Committed Date (Month/Year)":"Committed Date MM_YY"
+                    }, inplace=True)
 
 
     # Rename Columns to snake_case
@@ -505,8 +512,8 @@ def clean_renew_probable():
         if col in df.columns:
             df[col] = df[col].astype("category")
     df.rename(columns={"State ": "State",
-                       "Committed Date (Month/Year)":"Committed Date MM_YY"
-                       }, inplace=True)
+                    "Committed Date (Month/Year)":"Committed Date MM_YY"
+                    }, inplace=True)
 
     # Rename Columns to snake_case
     df.columns = [col.lower().replace(" ", "_").replace("(", "").replace(")", "") for col in df.columns]
