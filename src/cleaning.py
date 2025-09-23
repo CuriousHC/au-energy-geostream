@@ -268,23 +268,23 @@ def clean_nger():
 
     # Standardize Facility names
     # Step 1: Normalize
-    df["Facility Name Clean"] = df["Facility Name"].apply(normalize_facility)
+    df["Facility Name"] = df["Facility Name"].apply(normalize_facility)
 
     # Step 2: Canonical list
-    canonical = list(df["Facility Name Clean"].unique())
+    canonical = list(df["Facility Name"].unique())
 
     # Step 3: Fuzzy mapping
     mapping = {}
-    for name in df["Facility Name Clean"].unique():
+    for name in df["Facility Name"].unique():
         match, score, _ = process.extractOne(name, canonical, score_cutoff=90)
         mapping[name] = match if match else name
         if score < 90:
             print(f"Warning: Low match score for '{name}': {score}")
 
-    df["Facility Name Clean"] = df["Facility Name Clean"].replace(mapping)
+    df["Facility Name"] = df["Facility Name"].replace(mapping)
 
     # Reorder so it's the first column
-    cols = ["Facility Name Clean"] + [c for c in df.columns if c != "Facility Name Clean"]
+    cols = ["Facility Name"] + [c for c in df.columns if c != "Facility Name"]
     df = df[cols]
 
     # Unify dtypes
@@ -492,17 +492,17 @@ def clean_renew_approved():
     
     # Clean station names
     # Remove trailing/leading whitespace
-    df["Power station name clean"] = df["Power station name"].str.strip()
+    df["Power station name"] = df["Power station name"].str.strip()
 
     # Reorder so it's the first column
-    cols = ["Power station name clean"] + [c for c in df.columns if c != "Power station name clean"]
+    cols = ["Power station name"] + [c for c in df.columns if c != "Power station name"]
     df = df[cols]
 
     # # Normalize case (Title Case)
     # df["Power station name"] = df["Power station name"].str.title()
     # Replace bad dash encoding with a normal hyphen
-    df["Power station name clean"] = (
-        df["Power station name clean"]
+    df["Power station name"] = (
+        df["Power station name"]
         .str.replace('"', "'", regex=False)
         .str.replace("‚Äì", "-", regex=False)
         .str.replace("–", "-", regex=False)   # en-dash
@@ -510,22 +510,22 @@ def clean_renew_approved():
         .str.strip()
     )
     # Handle "w SGU" / "wSGU"
-    df["with_sgu"] = df["Power station name clean"].str.contains("w SGU|wSGU|W SGU|SGU|W-SGU", case=False, na=False)
-    df["Power station name clean"] = df["Power station name clean"].str.replace(r"-?\s*w\s*SGU|SGU|wSGU|WSGU|- W-SGU|- Solar W|Solar W|-W-", "", regex=True).str.strip()
+    df["with_sgu"] = df["Power station name"].str.contains("w SGU|wSGU|W SGU|SGU|W-SGU", case=False, na=False)
+    df["Power station name"] = df["Power station name"].str.replace(r"-?\s*w\s*SGU|SGU|wSGU|WSGU|- W-SGU|- Solar W|Solar W|-W-", "", regex=True).str.strip()
 
     # Remove state suffixes like
     VALID_STATES = ["NSW", "QLD", "SA", "WA", "VIC", "TAS", "ACT", "NT"]
     state_pattern = r"\s*-\s*(" + "|".join(VALID_STATES) + r")$"
-    df["Power station name clean"] = df["Power station name clean"].str.replace(state_pattern, "", regex=True, case=False).str.strip()
+    df["Power station name"] = df["Power station name"].str.replace(state_pattern, "", regex=True, case=False).str.strip()
 
     # Remove any valid fuel source suffixes
     VALID_FUEL_SOURCE = ["Solar", "Wind"]
     fuel_source_pattern = r"(\s*-\s*)?(" + "|".join(VALID_FUEL_SOURCE) + r")$"
-    df["Power station name clean"] = df["Power station name clean"].str.replace(fuel_source_pattern, "", regex=True, case=False)  # remove fuel
+    df["Power station name"] = df["Power station name"].str.replace(fuel_source_pattern, "", regex=True, case=False)  # remove fuel
 
     # Remove capacity suffix like "- 1017.9kW" or "- 2 MW"
-    df["Power station name clean"] = (
-        df["Power station name clean"]
+    df["Power station name"] = (
+        df["Power station name"]
         .str.replace(r"[-–]\s*\d+(\.\d+)?\s*(kW|KW|mw|MW)", "", regex=True)
         .str.strip()
     )
@@ -613,18 +613,6 @@ def clean_datasets():
     cleaned_renew_committed = clean_renew_committed()
     cleaned_renew_probable = clean_renew_probable()
     return cleaned_abs, cleaned_nger, cleaned_renew_approved, cleaned_renew_committed, cleaned_renew_probable
-
-def integrate(cleaned: dict):
-    """
-    Merge datasets into consolidated dataframe(s).
-    Example:
-    - Join NGER emissions with ABS regions
-    - Add renewable stations metadata
-    """
-    # TODO: implement integration logic
-    return pd.DataFrame()
-
-
 
 #=== ABS - Example usage ===
 # abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')

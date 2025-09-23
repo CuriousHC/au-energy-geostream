@@ -41,7 +41,7 @@ def geocode_facilities(data):
     # for idx, row in data.iterrows():
     #     # Combine parts
     #     parts = [
-    #         str(row.get("power_station_name_clean", row.get("project_name", row.get("facility_name_clean", "")))),
+    #         str(row.get("power_station_name", row.get("project_name", row.get("facility_name", "")))),
     #         str(row.get("state", "")),
     #         str(row.get("postcode", "")),
     #         str(row.get("country", "Australia")) 
@@ -165,7 +165,7 @@ def union_tables (tables, key_columns, unique):
 # Example use case:
 # use data/cleaned/cer/cer_renewable_registry_cleaned.csv as input
 
-if __name__ == "__main__":
+# if __name__ == "__main__":
 
     # # Load cleaned CER renewable registry data
     # input_file = "data/cleaned/renewables/renewables_approved_cleaned.csv"
@@ -198,7 +198,7 @@ if __name__ == "__main__":
     # # Save the augmented dataset
     # output_file = "data/cleaned/nger/union.csv"
     # tables = [df1, df2, df3, df4]
-    # key_columns = {"facility": ["power_station_name_clean", "project_name", "facility_name_clean"],
+    # key_columns = {"facility": ["power_station_name", "project_name", "facility_name"],
     #             "state": ["state"],
     #             "postcode": ["postcode"],
     #             "fuel_source": ["fuel_source_s", "fuel_source", "primary_fuel"]}
@@ -208,11 +208,10 @@ if __name__ == "__main__":
     ## geocoded_table.drop(columns=["postcode"], inplace=True)
     # geocoded_table.to_csv(output_file, index=False)
 
-# # Example of geographical points
-    # input_file = "src/union.csv"
-    # output_file = "src/union_geographical_points.csv"
-    # union_table = pd.read_csv(input_file)
-    # geo_table = geographical_points(union_table)
+# # # Example of geographical points
+#     input_file = "src/union.csv"
+#     output_file = "src/union_geographical_points.csv"
+#     union_table = pd.read_csv(input_file)
+#     geo_table = geographical_points(union_table)
 
-    # print(geo_table.head(20))
-
+#     print(geo_table.head(20))

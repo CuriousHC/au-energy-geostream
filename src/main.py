@@ -23,29 +23,39 @@ Steps in this script:
 """
 
 from acquisition import fetch_all
-from cleaning import clean_datasets, integrate
-from transformation import transform_for_schema
-from augment import geocode_facilities, union_tables
+from cleaning import clean_datasets
+from transformation import transform_nger, transform_renewables, transform_abs
+from augment import geocode_facilities, geographical_points, union_tables
 from db import init_db, load_data
+import pandas as pd
 
 def run_pipeline():
-    fetch_all()
+    # fetch_all()
     abs, nger, renew_approved, renew_committed, renew_probable = clean_datasets()
+    # Load the cleaned data into the database
+    # load_data(abs, "cleaned_abs")
+    # load_data(nger, "cleaned_nger")
+    # load_data(renew_approved, "cleaned_renew_approved")
+    # load_data(renew_committed, "cleaned_renew_committed")   
+    # load_data(renew_probable, "cleaned_renew_probable")
 
     # augmented = geocode_facilities(transformed)
+    # temporary load of facility table
+    facilities = pd.read_csv("src/union.csv")
 
-    # integrated = integrate(cleaned)
-    # transformed = transform_for_schema(integrated)
+
+    # Transform datasets to match the database schema
+    entities, nger, facilities = transform_nger(nger, facilities)
+    renewable_projects = transform_renewables(renew_approved, renew_committed, renew_probable, facilities)
+    abs_population = transform_abs(abs)  # Currently not used in DB schema
+
+    # Initialize the database and load data into database
     init_db()
-    # Examples: Load the data into the database
-    load_data(abs, "abs")
-    load_data(nger, "nger")
-    load_data(renew_approved, "renew_approved")
-    load_data(renew_committed, "renew_committed")   
-    load_data(renew_probable, "renew_probable")
-
-    # OR
-    # load_data(augmented)
+    load_data(facilities, "facilities", geometry=True)
+    load_data(entities, "entities")
+    load_data(nger, "nger_emissions_generation")
+    load_data(renewable_projects, "renewable_projects")
+    load_data(abs_population, "abs_population")
 
 if __name__ == "__main__":
     run_pipeline()

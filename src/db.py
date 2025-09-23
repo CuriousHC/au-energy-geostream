@@ -27,6 +27,8 @@ from transformation import generate_schema
 from dotenv import load_dotenv
 import os
 import pandas as pd
+import geopandas as gpd
+
 
 def create_db_engine():
     """Create and return an SQLAlchemy engine."""
@@ -84,14 +86,39 @@ def check_table_exists(table_name):
     finally:
         engine.dispose()
 
-def load_data(dataframe, table_name):
-    """Insert data into the database using Pandas and SQLAlchemy."""
+def load_data(dataframe, table_name,  geometry=False):
+    """Load data into Postgres.
+    If geometry=True → convert lat/lon into Point geometry and use to_postgis.
+    If geometry=False → insert plain DataFrame with to_sql."""
     engine = create_db_engine()
 
     try:
-        dataframe.to_sql(table_name, engine, if_exists="replace", index=True)
-        # to_sql will automatically creates the table if it does not exist.
-        print(f"Data inserted into table '{table_name}' successfully.")
+        if geometry:
+            # Convert lat/lon → geometry column
+            gdf = gpd.GeoDataFrame(
+                dataframe.copy(),
+                geometry=gpd.points_from_xy(dataframe["lon"], dataframe["lat"]),
+                crs="EPSG:4326"
+            )
+
+            # Drop the original lat/lon, postcode columns to avoid redundancy
+            gdf = gdf.drop(columns=["postcode", "lat", "lon"])
+
+            gdf.to_postgis(
+                name=table_name,
+                con=engine,
+                if_exists="append",
+                index=False
+                )
+            print(f"GeoData inserted into table '{table_name}' successfully.")
+        else:
+            dataframe.to_sql(
+                table_name,
+                engine,
+                if_exists="append",
+                index=False
+            )
+            print(f"Data inserted into table '{table_name}' successfully.")
     except Exception as e:
         print(f"Error inserting data into table '{table_name}': {e}")
     finally:
@@ -115,10 +142,12 @@ if __name__ == "__main__":
     
     # Initialize the database
     # init_db()
-
+    # Drop tables if needed
+    drop_table("abs_population")
     drop_table("facilities")
-    drop_table("emissions")
-    drop_table("projects")
+    drop_table("nger_emissions_generation")
+    drop_table("renewable_projects")
+    drop_table("entities")
 
     # # Example DataFrame to load
     # data = {
