@@ -4,11 +4,13 @@ from db import execute_query, create_db_engine
 import pandas as pd
 import geopandas as gpd
 import contextily as ctx
+import os
 
 def electricity_generation_per_state_trend(years=range(2014, 2025)):
     """
     The trend plot of electricity generation per capita per state over the years.
     """
+    print("Generating electricity generation per capita per state trend plot...")
     # Query the database
     query = """
         SELECT 
@@ -37,12 +39,14 @@ def electricity_generation_per_state_trend(years=range(2014, 2025)):
     plt.tight_layout()
 
     # Save the plot to data/visualisations with high resolution
+    os.makedirs("data/visualisations", exist_ok=True)
     plt.savefig("data/visualisations/electricity_generation_per_capita_per_state_trend.png", bbox_inches='tight', dpi=300)
-
+    print("Plot saved to data/visualisations/electricity_generation_per_capita_per_state_trend.png")
 def emission_generation_per_state_trend(years=range(2014, 2025)):
     """
     The trend plot of emission generation per capita per state over the years.
     """
+    print("Generating emission generation per capita per state trend plot...")
     # Query the database
     query = """
         SELECT 
@@ -71,12 +75,15 @@ def emission_generation_per_state_trend(years=range(2014, 2025)):
     plt.tight_layout()
 
     # Save the plot to data/visualisations with high resolution
+    os.makedirs("data/visualisations", exist_ok=True)
     plt.savefig("data/visualisations/emissions_per_capita_per_state_trend.png", bbox_inches='tight', dpi=300)
+    print("Plot saved to data/visualisations/emissions_per_capita_per_state_trend.png")
 
 def geospatial_distribution_fuel_type():
     """
     Geospatial map plot of facilities based on fuel types.
     """
+    print("Generating geospatial distribution of fuel types plot...")
     # Query the database
     engine = create_db_engine()
     gdf = gpd.read_postgis(
@@ -114,19 +121,10 @@ def geospatial_distribution_fuel_type():
     ax.set_title("Facilities by Fuel Source", fontweight='bold')
 
     # Save the plot to data/visualisations with high resolution
+    os.makedirs("data/visualisations", exist_ok=True)
     plt.savefig("data/visualisations/facilities_by_fuel_source.png", bbox_inches='tight', dpi=300)
+    print("Plot saved to data/visualisations/facilities_by_fuel_source.png")
 
-    
-if __name__ == "__main__":
-    
-    # Electricity Generation per Capita per State Trend
-    electricity_generation_per_state_trend(range(2014, 2025))
-
-    # Emission CO2 per Capita per State Trend
-    emission_generation_per_state_trend(range(2014, 2025))
-
-    # Geospatial distribution of fuel types
-    geospatial_distribution_fuel_type()
 
 
 

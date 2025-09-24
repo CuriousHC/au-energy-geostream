@@ -1,35 +1,33 @@
 """
 transformation.py
 =================
-Handles schema definition + transformation into DB-ready format.
-
-Original Assignment Statement:
---------------------------------
-"Transform the processed and augmented data into a structured format suitable for analysis and visualization.
-Specifically, you should:
-• design a suitable database schema for storage in database, and
-• implement this schema and store your data in either DuckDB or PostgreSQL (with PostGIS)."
-[COMP5339_2025s2_Assignment1.pdf]
+Handles schema definition + data transformation into DB-ready format.
 
 Functions here:
 ---------------
-- transform_for_schema(): take integrated data and reshape into fact/dimension tables
-- generate_schema(): return SQL CREATE TABLE statements for DB
+- transform_nger(df_nger, df_facilities): Transform NGER data into nger fact and facilities & entity dimension tables.
+- build_projects(df, status, facilities): Prepare renewable energy datasets for schema alignment.
+- transform_renewables(df_approved, df_committed, df_probable, df_facilities): Combine renewable datasets into a unified fact table.
+- transform_abs(df_abs): Transform ABS population data into a schema-aligned fact table.
+- generate_schema(): Generate SQL `CREATE TABLE` statements for database initialization.
 """
 
-from ast import If
-import os
-import psycopg2
-from psycopg2 import sql
 import pandas as pd
-from dotenv import load_dotenv
-from sqlalchemy import create_engine, text
 
 def transform_nger(df_nger, df_facilities):
     """
-    Transform NGER emissions/generation into schema-aligned fact table.
-    - facilities: DataFrame with facility_id, facility, state
-    - df_nger: raw NGER emissions data (facility, state, reporting_entity, etc.)
+    Transform NGER emissions and generation data into schema-aligned fact and dimension tables.
+
+    Parameters:
+    -------
+    - df_nger (pd.DataFrame): Raw NGER emissions data containing facility, state, reporting entity, and other fields.
+    - df_facilities (pd.DataFrame): Facilities data containing facility_id, facility name, and state.
+
+    Returns:
+    --------
+    - entities (pd.DataFrame): Dimension table containing unique entities (reporting entities).
+    - nger (pd.DataFrame): Fact table containing emissions and generation data aligned with the schema.
+    - facilities (pd.DataFrame): Updated facilities dimension table with an "operating" flag.
     """
 
     df_nger = df_nger.rename(columns={
@@ -143,9 +141,18 @@ def build_projects(df, status, facilities):
 
 def transform_renewables(df_approved, df_committed, df_probable, df_facilities):
     """
-    Transform CER renewables datasets into schema-aligned fact table.
-    Joins with facilities to get facility_id and with_sgu flag.
-    Returns renewables_projects fact table and unmatched facilities.
+    Combine approved, committed, and probable renewable datasets into a unified fact table.
+
+    Parameters:
+    -------
+    - df_approved (pd.DataFrame): Cleaned dataset of approved renewable projects.
+    - df_committed (pd.DataFrame): Cleaned dataset of committed renewable projects.
+    - df_probable (pd.DataFrame): Cleaned dataset of probable renewable projects.
+    - df_facilities (pd.DataFrame): Facilities data containing facility_id, facility name, and state.
+
+    Returns:
+    --------
+    - renew_projects (pd.DataFrame): Unified fact table for renewable projects.
     """
     # Build and combine all three datasets
     approved  = build_projects(df_approved, "approved", df_facilities)
@@ -171,9 +178,17 @@ def transform_renewables(df_approved, df_committed, df_probable, df_facilities):
 
 def transform_abs(df_abs):
     """
-    Transform ABS population data into schema-aligned fact table.
-    Matches column names with dashes (as in CSV).
+    Transform ABS population data into a schema-aligned fact table.
+
+    Parameters:
+    -------
+    - df_abs(pd.DataFrame): Raw ABS population data.
+
+    Returns:
+    --------
+    - abs_population(pd.DataFrame): Fact table containing population data aligned with the schema.
     """
+
     df_abs = df_abs.rename(columns={
         "working_age_population_aged_15-64_years_count": "working_age_population_aged_15_64_years_count",
         "working_age_population_aged_15-64_years_percent": "working_age_population_aged_15_64_years_percent",
@@ -213,16 +228,18 @@ def generate_schema():
     """
     Return SQL schema string for DB initialisation.
     Include fact + dimension tables, with PK/FK and PostGIS geometry for facilities.
+
+    Parameters:
+    -------
+    - None
+
+    Returns:
+    --------
+    - schema_sql (str): SQL string containing `CREATE TABLE` statements for fact and dimension tables.
     """
     schema_sql = """
 
     -- Drop tables if they exist (for re-initialization)
-    DROP TABLE IF EXISTS cleaned_abs CASCADE;
-    DROP TABLE IF EXISTS cleaned_nger CASCADE;
-    DROP TABLE IF EXISTS cleaned_renew_approved CASCADE;
-    DROP TABLE IF EXISTS cleaned_renew_committed CASCADE;
-    DROP TABLE IF EXISTS cleaned_renew_probable CASCADE;
-
     DROP TABLE IF EXISTS abs_population CASCADE;
     DROP TABLE IF EXISTS renewable_projects CASCADE;
     DROP TABLE IF EXISTS nger_emissions_generation CASCADE;
@@ -301,37 +318,3 @@ def generate_schema():
     );
     """
     return schema_sql
-
-if __name__ == "__main__":
-    
-    df_nger = pd.read_csv("data/cleaned/nger/nger_emissions_generation_cleaned.csv")
-    df_facilities = pd.read_csv("src/union.csv")
-    entities, nger, facilities = transform_nger(df_nger, df_facilities)
-
-    # Print outputs
-    print("\n--- Entities (dimension) ---")
-    print(entities.head())
-
-    print("\n--- NGER fact table ---")
-    print(nger.head())
-
-    print("\n--- Unmatched facilities ---")
-    print(facilities[["facility", "state"]].drop_duplicates())
-
-    df_renewables_approved = pd.read_csv("data/cleaned/renewables/renewables_approved_cleaned.csv")
-    df_renewables_committed = pd.read_csv("data/cleaned/renewables/renewables_committed_cleaned.csv")
-    df_renewables_probable = pd.read_csv("data/cleaned/renewables/renewables_probable_cleaned.csv")
-
-    projects_fact = transform_renewables(
-        df_renewables_approved, df_renewables_committed, df_renewables_probable, df_facilities
-    )
-
-    print("\n--- Renewables Projects Fact Table ---")
-    print(projects_fact.head())
-
-
-    df_abs = pd.read_csv("data/cleaned/abs/abs_population_cleaned.csv")
-    abs_fact = transform_abs(df_abs)
-
-    print("--- ABS Population fact table ---")
-    print(abs_fact.head())
