@@ -1,18 +1,13 @@
 """
 augment.py
 ===========
-Handles "Data Augmentation" via geocoding.
+Handles "Data Augmentation" via geocoding and geographical transformations.
 
-Original Assignment Statement:
---------------------------------
-"Augment your integrated dataset about large-scale power stations with their geo-location 
-by programmatically querying the geographic coordinates using a public geocoding API 
-(such as Google Maps or OpenStreetMap/Nominatim). Document methods and API usage."
-[COMP5339_2025s2_Assignment1.pdf]
-
-Functions here:
----------------
-- geocode_facilities(): look up coordinates for facility names/addresses and return updated dataset.
+Functions:
+----------
+- geocode_facilities(table): Look up coordinates for facility names/addresses using the Google Maps API and return an updated dataset with latitude and longitude.
+- geographical_points(table): Convert latitude/longitude columns into a GeoDataFrame with Point geometries.
+- union_tables(tables, key_columns, unique): Union multiple tables on specified key columns, ensuring uniqueness based on specified columns.
 """
 
 import requests
@@ -22,15 +17,26 @@ import pandas as pd
 from dotenv import load_dotenv
 import geopandas as gpd
 from shapely.geometry import Point, Polygon, MultiPolygon
-from geoalchemy2 import Geometry, WKTElement
+from geoalchemy2 import Geometry
 
 # Load environment variables
 load_dotenv()
 
 def geocode_facilities(table):
     """
-    Add latitude/longitude using Google Maps API.
+    Add latitude/longitude to facilities using the Google Maps API.
+
+    Parameters:
+    ----------
+    table : pd.DataFrame
+        Input DataFrame containing facility information (e.g., name, state, postcode).
+
+    Returns:
+    -------
+    pd.DataFrame
+        DataFrame with added 'lat' and 'lon' columns for latitude and longitude.
     """
+    print("Starting geocoding of facilities...")
 
     data = table.copy()
 
@@ -79,14 +85,22 @@ def geocode_facilities(table):
         else:
             print(f"HTTP error {response.status_code} for '{query}'")
 
-        time.sleep(0.1) 
-
+        time.sleep(0.1)
+    print("Geocoding completed.")   
     return data
 
 def geographical_points(table):
-    '''
-    Convert lat/lon columns to a GeoDataFrame with Point geometries.
-    '''
+    """
+    Convert latitude/longitude columns to a GeoDataFrame with Point geometries.
+
+    Parameters:
+    ----------
+    table (pd.DataFrame):Input DataFrame containing 'lat' and 'lon' columns.
+
+    Returns:
+    -------
+    gpd.GeoDataFrame:GeoDataFrame with Point geometries in the 'geometry' column.
+    """
     gdf = gpd.GeoDataFrame(
                 table.copy(),
                 geometry=gpd.points_from_xy(table["lon"], table["lat"]),
@@ -96,14 +110,19 @@ def geographical_points(table):
     return gdf
 
 def union_tables (tables, key_columns, unique):
-    '''
+    """
     Union multiple tables on specified key columns.
 
     Arguments:
     - tables: List of pandas DataFrames to union.
     - key_columns: Dictionary - keys are final column names, values are lists of possible column names in input tables.
     - unique: List of columns pair that needs to be unique for the final table
-     '''
+    
+    Returns:
+    -------
+    pd.DataFrame: Unioned DataFrame with standardized column names and unique rows.
+    """
+    print("Unioning tables...")
     renamed_tables = []
 
     for table in tables:
@@ -126,60 +145,5 @@ def union_tables (tables, key_columns, unique):
 
     # Add an index column at the beginning
     union_table.insert(0, 'facility_id', range(1, len(union_table) + 1))
-
+    print(f"Completed unioning tables.")
     return union_table
-
-
-# Example use case:
-# use data/cleaned/cer/cer_renewable_registry_cleaned.csv as input
-
-# if __name__ == "__main__":
-
-    # # Load cleaned CER renewable registry data
-    # input_file = "data/cleaned/renewables/renewables_approved_cleaned.csv"
-    # # input_file = "data/cleaned/renewables/renewables_committed_cleaned.csv"
-    # # input_file = "data/cleaned/renewables/renewables_probable_cleaned.csv"
-    # df = pd.read_csv(input_file)
-
-    # # Geocode facilities
-    # df_geocoded = geocode_facilities(df[:5])
-
-    # # Save the augmented dataset
-    # output_file = "data/cleaned/renewables/renewables_approved_cleaned_geocoded.csv"
-    # # output_file = "data/cleaned/renewables/renewables_committed_cleaned_geocoded.csv"
-    # # output_file = "data/cleaned/renewables/renewables_probable_cleaned_geocoded.csv"
-    # df_geocoded.to_csv(output_file, index=False)
-    # print(f"Geocoded data saved to {output_file}")
-
-# # Example use case for union
-
-    # # Load cleaned CER renewable registry data
-    # input_file = "data/cleaned/nger/nger_emissions_generation_cleaned.csv"
-    # input_file2 = "data/cleaned/renewables/renewables_committed_cleaned.csv"
-    # input_file3 = "data/cleaned/renewables/renewables_approved_cleaned.csv"
-    # input_file4 = "data/cleaned/renewables/renewables_probable_cleaned.csv"
-    # df1 = pd.read_csv(input_file)
-    # df2 = pd.read_csv(input_file2)
-    # df3 = pd.read_csv(input_file3)
-    # df4 = pd.read_csv(input_file4)
-
-    # # Save the augmented dataset
-    # output_file = "data/cleaned/nger/union.csv"
-    # tables = [df1, df2, df3, df4]
-    # key_columns = {"facility": ["power_station_name", "project_name", "facility_name"],
-    #             "state": ["state"],
-    #             "postcode": ["postcode"],
-    #             "fuel_source": ["fuel_source_s", "fuel_source", "primary_fuel"]}
-    # union_table = union_tables(tables, key_columns, unique = ["facility", "state"])
-
-    # geocoded_table = geocode_facilities(union_table)
-    ## geocoded_table.drop(columns=["postcode"], inplace=True)
-    # geocoded_table.to_csv(output_file, index=False)
-
-# # # Example of geographical points
-#     input_file = "src/union.csv"
-#     output_file = "src/union_geographical_points.csv"
-#     union_table = pd.read_csv(input_file)
-#     geo_table = geographical_points(union_table)
-
-#     print(geo_table.head(20))

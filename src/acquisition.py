@@ -1,27 +1,22 @@
 """
 acquisition.py
-================
-Handles **Data Acquisition** only.
-
-Original Assignment Statement:
---------------------------------
-"Retrieve the following datasets:
-• electricity sector emissions and generation data (2014–2024) from NGER
-• proposed/planned renewable power stations from CER
-• ABS Data by Regions ('population and people' OR 'economy and industry')"
-[COMP5339_2025s2_Assignment1.pdf]
+==============
+This module contains functions to fetch raw datasets from various sources, including:
+- NGER datasets
+- Renewable power stations data
+- ABS Data by Regions
 
 Functions:
 ----------
-- fetch_nger(): download NGER emissions & generation dataset
-- fetch_renewables(): download CER renewable registry
-- fetch_abs(): download ABS Data by Regions (one chosen dataset)
-- fetch_all(): wrapper to return all raw dataframes
+- fetch_nger(): Fetch NGER datasets for the last 10 years and save them as CSV files.
+- fetch_nger_api_id(): Fetch NGER dataset IDs and metadata from the CER API and save them as a JSON file.
+- fetch_renewables(): Fetch renewable power stations data (committed, approved, probable) and save them as CSV files.
+- fetch_abs(dataset): Fetch ABS Data by Regions for a specified dataset and save it as an Excel file.
+- fetch_all(): Wrapper function to fetch all datasets and save them to the appropriate directories.
 """
 
 import requests
 from bs4 import BeautifulSoup
-import pandas as pd
 import os
 import requests
 import json
@@ -30,7 +25,12 @@ from datetime import datetime
 
 def fetch_nger():
     """
-    Fetch NGER datasets (recent 10 years) using IDs from `nger_api_id.json` and save each as a CSV file.
+    Fetch NGER datasets (recent 10 years) using IDs from 
+    `nger_api_id.json` and save each as a CSV file under 
+    `data/raw/nger`.
+
+    Arguments: None 
+    Returns: None
     """
 
     # Define the output folder and file path
@@ -79,20 +79,19 @@ def fetch_nger_api_id():
     """
     Fetch data from the NGER API and save the extracted schemes with year ranges into a JSON file.
     Official docs: https://data.cer.gov.au/apis
+    
+    Arguments: None 
+    Returns: None
     """
     output_file = "data/raw/nger/nger_api_id.json"
 
     # Base URL
     base_url = "https://api.cer.gov.au/datahub-public/v1/api/Schemes"
 
-    # 1. Get all schemes
+    # Get all nger schemes
     response = requests.get(f"{base_url}")
     response.raise_for_status()
     schemes = response.json()
-
-    # # Debug: Print the fetched schemes
-    # print("Fetched Schemes:")
-    # print(json.dumps(schemes, indent=4))
 
     filter_name = "Greenhouse and energy information by designated generation facility"
 
@@ -148,7 +147,12 @@ def fetch_nger_api_id():
 
 def fetch_renewables():
     """
-    Fetch renewable power stations data using Selenium for dynamically loaded content.
+    Fetch renewable power stations data and save them as CSV files.
+    This function downloads the committed, approved, and probable power stations data
+    directly from the CER website and saves them as CSV files in the `data/raw/renewables` directory.
+    
+    Arguments: None 
+    Returns: None
     """
     # Direct CSV downloads for committed, approved, and probable power stations
     renewables_data_folder= "data/raw/renewables"
@@ -214,6 +218,9 @@ def fetch_abs(dataset="population and people"):
 def fetch_all():
     """
     Wrapper function to fetch all datasets.
+
+    Arguments: None 
+    Returns: None
     """
     # Ensure raw directories exist
     os.makedirs("data/raw/abs", exist_ok=True)
@@ -221,9 +228,7 @@ def fetch_all():
     os.makedirs("data/raw/renewables", exist_ok=True)
 
     print("Fetching all datasets...")
-    fetch_nger(),
-    fetch_renewables(),
+    fetch_nger()
+    fetch_renewables()
     fetch_abs()
-
-if __name__ == "__main__":
-    fetch_all()
+    print("All datasets fetched.")
