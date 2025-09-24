@@ -14,3 +14,4 @@ jupyter==1.1.1
 openpyxl
 rapidfuzz==3.14.1
 geoalchemy2
+contextily
