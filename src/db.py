@@ -24,6 +24,7 @@ Functions:
 """
 from sqlalchemy import create_engine, text
 from transformation import generate_schema
+from augment import geographical_points
 from dotenv import load_dotenv
 import os
 import pandas as pd
@@ -95,11 +96,7 @@ def load_data(dataframe, table_name,  geometry=False):
     try:
         if geometry:
             # Convert lat/lon → geometry column
-            gdf = gpd.GeoDataFrame(
-                dataframe.copy(),
-                geometry=gpd.points_from_xy(dataframe["lon"], dataframe["lat"]),
-                crs="EPSG:4326"
-            )
+            gdf = geographical_points(dataframe)
 
             # Drop the original lat/lon, postcode columns to avoid redundancy
             gdf = gdf.drop(columns=["postcode", "lat", "lon"])
@@ -144,10 +141,15 @@ if __name__ == "__main__":
     # init_db()
     # Drop tables if needed
     drop_table("abs_population")
-    drop_table("facilities")
     drop_table("nger_emissions_generation")
     drop_table("renewable_projects")
+    drop_table("facilities")
     drop_table("entities")
+    drop_table("abs")
+    drop_table("nger")
+    drop_table("renew_approved")
+    drop_table("renew_committed")
+    drop_table("renew_probable")
 
     # # Example DataFrame to load
     # data = {

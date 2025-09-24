@@ -27,56 +27,25 @@ from geoalchemy2 import Geometry, WKTElement
 # Load environment variables
 load_dotenv()
 
-def geocode_facilities(data):
+def geocode_facilities(table):
     """
-    Add latitude/longitude using Nominatim API.
+    Add latitude/longitude using Google Maps API.
     """
-    # user_agent = os.getenv("NOMINATIM_USER_AGENT", "comp5339")
-    # headers = {"User-Agent": user_agent}
-    # base_url = "https://nominatim.openstreetmap.org/search"
 
-    # data["lat"] = None
-    # data["lon"] = None
+    data = table.copy()
 
-    # for idx, row in data.iterrows():
-    #     # Combine parts
-    #     parts = [
-    #         str(row.get("power_station_name", row.get("project_name", row.get("facility_name", "")))),
-    #         str(row.get("state", "")),
-    #         str(row.get("postcode", "")),
-    #         str(row.get("country", "Australia")) 
-    #     ]
-    #     query = ", ".join([p for p in parts if p and p.lower() != "nan"])
-    #     if not query.strip(", "):
-    #         continue
-
-    #     #Get the response from the API
-    #     params = {"q": query, "format": "json", "limit": 1}
-    #     response = requests.get(base_url, headers=headers, params=params)
-
-    #     if response.status_code == 200:
-    #         print(f"Geocoding '{query}'")
-    #         result = response.json()
-    #         if result:
-    #             try:
-    #                 lat = float(result[0]["lat"])
-    #                 lon = float(result[0]["lon"])
-    #                 data.at[idx, "lat"] = lat
-    #                 data.at[idx, "lon"] = lon
-    #             except Exception:
-    #                 pass
-
-    #     # Only allow 1 request per second
-    #     time.sleep(1) 
-
+    # Get API key from environment variable
     api_key = os.getenv("GOOGLE_MAPS_API_KEY")  # Set this in your .env or environment
     base_url = "https://maps.googleapis.com/maps/api/geocode/json"
 
     data["lat"] = None
     data["lon"] = None
 
+    # Geocode each facility
     print("Geocoding facilities...")
     for idx, row in data.iterrows():
+        
+        # Construct query from available address components
         parts = [
             str(row.get("facility", "")),
             str(row.get("state", "")),
@@ -87,17 +56,19 @@ def geocode_facilities(data):
         if not query.strip(", "):
             continue
 
+        # Make API request
         params = {"address": query, "key": api_key}
         response = requests.get(base_url, params=params)
 
+        # Handle response
         if response.status_code == 200:
-            print(f"Geocoding '{query}'")
             result = response.json()
             if result.get("status") != "OK":
                 print(f"Google Maps API error for '{query}': {result.get('status')}, {result.get('error_message', '')}")
                 continue
             if result.get("results"):
                 try:
+                    # Extract lat/lon from the first result
                     location = result["results"][0]["geometry"]["location"]
                     data.at[idx, "lat"] = location["lat"]
                     data.at[idx, "lon"] = location["lng"]
@@ -116,16 +87,13 @@ def geographical_points(table):
     '''
     Convert lat/lon columns to a GeoDataFrame with Point geometries.
     '''
-    gdf = table.copy()
-    gdf['geom'] = gpd.points_from_xy(table['lon'], table['lat'])
+    gdf = gpd.GeoDataFrame(
+                table.copy(),
+                geometry=gpd.points_from_xy(table["lon"], table["lat"]),
+                crs="EPSG:4326"
+            )
     
-    # Apply WKT conversion for PostGIS
-    srid = 4326 # WGS84
-    gdf['geom'] = gdf['geom'].apply(lambda x: WKTElement(x.wkt, srid=srid))
-
     return gdf
-
-
 
 def union_tables (tables, key_columns, unique):
     '''

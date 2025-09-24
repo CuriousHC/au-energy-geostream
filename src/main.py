@@ -30,27 +30,39 @@ from db import init_db, load_data
 import pandas as pd
 
 def run_pipeline():
-    # fetch_all()
+    # Fetch raw datasets
+    fetch_all()
+
+    # Clean datasets
     abs, nger, renew_approved, renew_committed, renew_probable = clean_datasets()
-    # Load the cleaned data into the database
-    # load_data(abs, "cleaned_abs")
-    # load_data(nger, "cleaned_nger")
-    # load_data(renew_approved, "cleaned_renew_approved")
-    # load_data(renew_committed, "cleaned_renew_committed")   
-    # load_data(renew_probable, "cleaned_renew_probable")
 
-    # augmented = geocode_facilities(transformed)
-    # temporary load of facility table
-    facilities = pd.read_csv("src/union.csv")
+    # Initialise database and load the cleaned data into the database
+    init_db()
+    load_data(abs, "cleaned_abs")
+    load_data(nger, "cleaned_nger")
+    load_data(renew_approved, "cleaned_renew_approved")
+    load_data(renew_committed, "cleaned_renew_committed")   
+    load_data(renew_probable, "cleaned_renew_probable")
 
+    # Union tables to create facilities table for geocoding
+    facilities = union_tables([nger, renew_approved, renew_committed, renew_probable],
+                              key_columns = {"facility": ["power_station_name", "project_name", "facility_name"],
+                                            "state": ["state"],
+                                            "postcode": ["postcode"],
+                                            "fuel_source": ["fuel_source_s", "fuel_source", "primary_fuel"]},
+                              unique = ["facility", "state"])
+    facilities = geocode_facilities(facilities)
+
+    # If there is no google API key, use the pre-geocoded file
+    # Uncomment the following line if you want to use the pre-geocoded file
+    # facilities = pd.read_csv("src/union.csv")
 
     # Transform datasets to match the database schema
     entities, nger, facilities = transform_nger(nger, facilities)
     renewable_projects = transform_renewables(renew_approved, renew_committed, renew_probable, facilities)
-    abs_population = transform_abs(abs)  # Currently not used in DB schema
+    abs_population = transform_abs(abs)
 
-    # Initialize the database and load data into database
-    init_db()
+    # Load data into database
     load_data(facilities, "facilities", geometry=True)
     load_data(entities, "entities")
     load_data(nger, "nger_emissions_generation")

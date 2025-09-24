@@ -126,7 +126,7 @@ def build_projects(df, status, facilities):
     if status == "approved":
         keep_cols = [
             "facility_id", "status", "capacity_mw",
-            "approval_date", "accreditation_code",
+            "approval_date", "accreditation_start_date", "accreditation_code",
             "with_sgu", "last_updated"
         ]
 
@@ -205,7 +205,7 @@ def transform_abs(df_abs):
 
     # Add PK
     abs_population = abs_population.reset_index(drop=True)
-    abs_population.insert(0, "abs_id", range(1, len(abs_population) + 1))
+    abs_population.insert(0, "pop_id", range(1, len(abs_population) + 1))
 
     return abs_population
 
@@ -217,6 +217,12 @@ def generate_schema():
     schema_sql = """
 
     -- Drop tables if they exist (for re-initialization)
+    DROP TABLE IF EXISTS cleaned_abs CASCADE;
+    DROP TABLE IF EXISTS cleaned_nger CASCADE;
+    DROP TABLE IF EXISTS cleaned_renew_approved CASCADE;
+    DROP TABLE IF EXISTS cleaned_renew_committed CASCADE;
+    DROP TABLE IF EXISTS cleaned_renew_probable CASCADE;
+
     DROP TABLE IF EXISTS abs_population CASCADE;
     DROP TABLE IF EXISTS renewable_projects CASCADE;
     DROP TABLE IF EXISTS nger_emissions_generation CASCADE;
@@ -264,14 +270,14 @@ def generate_schema():
         accreditation_start_date DATE,
         committed_date DATE,                
         approval_date DATE,                 
-        accreditation_code TEXT,            -- CER accreditation code
+        accreditation_code TEXT,     -- CER accreditation code
         with_sgu BOOLEAN DEFAULT FALSE,     -- with upgraded small generation unit
         last_updated TIMESTAMP DEFAULT now() -- track last update time
     );
 
     -- ABS Population Data
     CREATE TABLE abs_population (
-        abs_id SERIAL PRIMARY KEY,
+        pop_id SERIAL PRIMARY KEY,
         state VARCHAR(5) NOT NULL,  -- NSW, VIC, other
         year INT NOT NULL,       -- calendar year
 
