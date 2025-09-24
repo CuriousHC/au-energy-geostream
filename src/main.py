@@ -45,17 +45,17 @@ def run_pipeline():
     load_data(renew_probable, "cleaned_renew_probable")
 
     # Union tables to create facilities table for geocoding
-    facilities = union_tables([nger, renew_approved, renew_committed, renew_probable],
-                              key_columns = {"facility": ["power_station_name", "project_name", "facility_name"],
-                                            "state": ["state"],
-                                            "postcode": ["postcode"],
-                                            "fuel_source": ["fuel_source_s", "fuel_source", "primary_fuel"]},
-                              unique = ["facility", "state"])
-    facilities = geocode_facilities(facilities)
+    # facilities = union_tables([nger, renew_approved, renew_committed, renew_probable],
+    #                           key_columns = {"facility": ["power_station_name", "project_name", "facility_name"],
+    #                                         "state": ["state"],
+    #                                         "postcode": ["postcode"],
+    #                                         "fuel_source": ["fuel_source_s", "fuel_source", "primary_fuel"]},
+    #                           unique = ["facility", "state"])
+    # facilities = geocode_facilities(facilities)
 
     # If there is no google API key, use the pre-geocoded file
     # Uncomment the following line if you want to use the pre-geocoded file
-    # facilities = pd.read_csv("src/union.csv")
+    facilities = pd.read_csv("src/facilities.txt")
 
     # Transform datasets to match the database schema
     entities, nger, facilities = transform_nger(nger, facilities)
