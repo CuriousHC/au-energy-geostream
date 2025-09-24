@@ -1,19 +1,23 @@
 """
 cleaning.py
-=============
-Handles **Data Cleaning + Integration**.
-
-Original Assignment Statement:
---------------------------------
-"Combine the retrieved data into a single, consolidated database. 
-Tasks may include handling missing values, converting data types, and filtering out 
-irrelevant or inconsistent data."
-[COMP5339_2025s2_Assignment1.pdf]
+===========
+This module contains functions to clean and preprocess raw datasets, including:
+- NGER datasets
+- ABS population data
+- Renewable energy datasets (approved, committed, probable)
 
 Functions:
 ----------
-- clean_datasets(): apply dataset-specific fixes (types, missing values, renaming)
-- integrate(): merge NGER + Renewable + ABS data into a unified structure
+- to_pd(data, file_type, sheets): Convert raw data to a Pandas DataFrame.
+- normalize_entity(name): Normalize entity names for consistency.
+- normalize_facility(name): Normalize facility names for consistency.
+- combine_nger_csvs(): Combine all NGER CSV files into a single DataFrame.
+- clean_nger(): Clean and standardize the combined NGER dataset.
+- clean_abs_population(abs_sheet): Clean and preprocess ABS population data.
+- clean_renew_approved(): Clean and preprocess the approved renewable energy dataset.
+- clean_renew_committed(): Clean and preprocess the committed renewable energy dataset.
+- clean_renew_probable(): Clean and preprocess the probable renewable energy dataset.
+- clean_datasets(): Wrapper function to clean all datasets and return cleaned DataFrames.
 """
 import os
 import re
@@ -25,7 +29,16 @@ from rapidfuzz import process
 def to_pd(data, file_type='csv', sheets=None):
     """
     Convert raw data (file path or URL) to a pandas DataFrame.
-    Supports 'csv' and 'excel' file types.
+
+    Parameters:
+    ----------
+    data (str): File path or URL to the raw data.
+    file_type (str, optional): Type of the file ('csv' or 'excel'). Default is 'csv'.
+    sheets (str or list, optional): Sheet name(s) to load if the file is an Excel file.
+
+    Returns:
+    -------
+    pd.DataFrame or dict
     """
     if file_type == 'csv':
         return pd.read_csv(data)
@@ -36,6 +49,18 @@ def to_pd(data, file_type='csv', sheets=None):
         raise ValueError("Unsupported file type. Use 'csv' or 'excel'.")
     
 def normalize_entity(name: str) -> str:
+    """
+    Normalize entity names for consistency.
+
+    Parameters:
+    ----------
+    name (str): The entity name to normalize.
+
+    Returns:
+    -------
+    name (str): The normalized entity name.
+    """
+
     if pd.isna(name):
         return name
     name = name.strip()
@@ -54,6 +79,17 @@ def normalize_entity(name: str) -> str:
     return name.upper()
 
 def normalize_facility(name: str) -> str:
+    """
+    Normalize facility names for consistency.
+
+    Parameters:
+    ----------
+    name (str): The facility name to normalize.
+
+    Returns:
+    -------
+    name (str): The normalized facility name.
+    """
     if pd.isna(name):
         return name
     name = name.strip()
@@ -73,17 +109,12 @@ def normalize_facility(name: str) -> str:
 def combine_nger_csvs():
     """
     Combine all NGER CSV files in a folder into a single DataFrame.
-    Adds a 'year' column extracted from the file names.
-
-    Parameters:
-    -----------
-    folder_path : str
-        Path to the folder containing NGER CSV files.
+    - Standardizes column names across years.
+    - Adds `start year` and `end year` columns extracted from the file names.
 
     Returns:
     --------
     pd.DataFrame
-        Combined DataFrame with a 'year' column.
     """
 
     with open("data/raw/nger/nger_api_id.json") as f:
@@ -207,22 +238,32 @@ def combine_nger_csvs():
         # Append to the combined DataFrame
         combined_df = pd.concat([combined_df, df], ignore_index=True)
 
-        combined_df.to_csv("data/cleaned/nger/nger_emissions_generation_all.csv", index=False)
-        print(f"Combined {id_to_year[file_id][1]} NGER data saved to 'data/cleaned/nger/nger_emissions_generation_all.csv'")
-
+        combined_df.to_csv("data/integrated/nger/nger_emissions_generation_all.csv", index=False)
+        # print(f"Combined {id_to_year[file_id][1]} NGER data saved to 'data/integrated/nger/nger_emissions_generation_all.csv'")
 
     return combined_df
 
 def clean_nger():
     """
     Clean and standardize the combined NGER dataset:
-    - unify dtypes
-    - normalize categorical values
-    - handle missing values
-    - add validation checks (GJ vs MWh, Scope totals)
+    - Drop redundant rows (Type is corporate totals and grand totals)
+    - Handle duplicates (e.g., joint ventures reported twice)
+    - Drop irrelevant rows (emissions unavailable)
+    - Facility and entity name standardization and Fuzzy Matching
+    - Unify data types
+    - Handle missing values
+    - Normalize categorical values
+    - Rename columns to snake_case
+    - Save cleaned data to CSV
+
+    Returns:
+    -------
+    pd.DataFrame: Cleaned NGER dataset.
     """
     # Combine NGER data
+    print("[NGER] Combining NGER CSVs...")
     df = combine_nger_csvs()
+    print("[NGER] NGER CSVs combined.")
 
     # Drop redundant rows 
     # Drop Type is - or C (corporate totals)
@@ -335,9 +376,8 @@ def clean_nger():
     # Rename Columns to snake_case
     df.columns = [col.lower().replace(" - ", "_").replace(" ", "_")for col in df.columns]
 
-    df.to_csv("data/cleaned/nger/nger_emissions_generation_cleaned.csv", index=False)
-    print("Cleaned NGER data saved to 'data/cleaned/nger/nger_emissions_generation_cleaned.csv'")
-
+    # Save cleaned data to CSV
+    print("[NGER] Dataset cleaned.")
     return df
 
 # ========== ABS Specific Cleaning ==========
@@ -354,8 +394,15 @@ def clean_abs_population(abs_sheet):
     - Handle missing values
     - Remove irrelevant columns
     - Aggregate age groups
-    - Save cleaned data to CSV
     - Return cleaned DataFrame
+
+    Parameters:
+    ----------
+    abs_sheet (pd.DataFrame): Raw ABS population data.
+    
+    Returns:
+    -------
+    pd.DataFrame: Cleaned ABS population dataset.
     """
     abs_cleaned = abs_sheet.copy()
 
@@ -470,15 +517,20 @@ def clean_abs_population(abs_sheet):
                         replace(")", "").replace(".", "").replace(",", "").replace("/", "_per_").\
                         replace("%", "percent").replace("_no", "_count") for col in abs_cleaned.columns]
 
-    # Save cleaned ABS data to CSV
-    abs_cleaned.to_csv('data/cleaned/abs/abs_population_cleaned.csv', index=False)
-    print("Cleaned ABS Population data saved to 'data/cleaned/abs/abs_population_cleaned.csv'")
+    print("[ABS] Dataset cleaned.")
 
     return abs_cleaned
 
 # ========== Renewables Specific Cleaning ==========
 
 def clean_renew_approved():
+    """
+    Clean and preprocess the approved renewable energy dataset.
+
+    Returns:
+    -------
+    pd.DataFrame: Cleaned approved renewable energy dataset.
+    """
 
     df = pd.read_csv('data/raw/renewables/approved_power_stations.csv')
 
@@ -542,11 +594,17 @@ def clean_renew_approved():
     # Rename Columns to snake_case
     df.columns = [col.lower().replace(" ", "_").replace(" (s)", "_").replace("(", "").replace(")", "") for col in df.columns]
 
-    df.to_csv('data/cleaned/renewables/renewables_approved_cleaned.csv', index=False)
-    print("Cleaned Renewables Approved data saved to 'data/cleaned/renewables/renewables_approved_cleaned.csv'")
+    print("[Renewables] Approved dataset cleaned.")
     return df
 
 def clean_renew_committed():
+    """
+    Clean and preprocess the committed renewable energy dataset.
+
+    Returns:
+    -------
+    pd.DataFrame: Cleaned committed renewable energy dataset.
+    """
 
     df = pd.read_csv('data/raw/renewables/committed_power_stations.csv')
 
@@ -571,10 +629,17 @@ def clean_renew_committed():
     # Rename Columns to snake_case
     df.columns = [col.lower().replace(" ", "_").replace("(", "").replace(")", "") for col in df.columns]
 
-    df.to_csv('data/cleaned/renewables/renewables_committed_cleaned.csv', index=False)
+    print("[Renewables] Committed dataset cleaned.")
     return df
 
 def clean_renew_probable():
+    """
+    Clean and preprocess the probable renewable energy dataset.
+
+    Returns:
+    -------
+    pd.DataFrame: Cleaned probable renewable energy dataset.
+    """
     df = pd.read_csv('data/raw/renewables/probable_power_stations.csv')
 
     # Strip whitespace in text columns
@@ -593,17 +658,19 @@ def clean_renew_probable():
     # Rename Columns to snake_case
     df.columns = [col.lower().replace(" ", "_").replace("(", "").replace(")", "") for col in df.columns]
 
-    df.to_csv('data/cleaned/renewables/renewables_probable_cleaned.csv', index=False)
+    print("[Renewables] Probable dataset cleaned.")
     return df
 
 def clean_datasets():
     """
-    Apply cleaning to each dataset (missing values, type conversion, column renaming).
-    """
+    Clean all datasets and return cleaned DataFrames.
+
+    Returns:
+    -------
+    tuple (pd.DataFrames): Cleaned ABS, NGER, and renewable datasets.
+"""
     # Ensure cleaned directories exist
-    os.makedirs("data/cleaned/abs", exist_ok=True)
-    os.makedirs("data/cleaned/nger", exist_ok=True)
-    os.makedirs("data/cleaned/renewables", exist_ok=True)
+    os.makedirs("data/integrated/nger", exist_ok=True)
 
     print("Cleaning datasets...")
     abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
@@ -612,61 +679,5 @@ def clean_datasets():
     cleaned_renew_approved = clean_renew_approved()
     cleaned_renew_committed = clean_renew_committed()
     cleaned_renew_probable = clean_renew_probable()
+    print("All datasets cleaned.")
     return cleaned_abs, cleaned_nger, cleaned_renew_approved, cleaned_renew_committed, cleaned_renew_probable
-
-#=== ABS - Example usage ===
-# abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')
-# cleaned_abs = clean_abs_population(abs['Table 1'])
-# print(cleaned_abs.head(3))
-
-# === NGER - Example usage ===
-# combined_nger = clean_nger()
-# summary = pd.DataFrame({
-#     "dtype": combined_nger.dtypes,
-#     "unique_count": combined_nger.nunique(),
-#     "missing_count": combined_nger.isna().sum(),
-#     "example_values": combined_nger.apply(lambda x: x.dropna().unique()[:3] if x.dropna().nunique() > 0 else [])
-# })
-# print(summary)
-
-# print(combined_nger.isna().sum())
-# # print(combined_nger.head())
-
-# for col in combined_nger.columns:
-#     print(f"\n--- {col} ---")
-#     print("dtype:", combined_nger[col].dtype)
-#     print("unique values:", combined_nger[col].nunique())
-#     print(combined_nger[col].value_counts().head(10))  # show top 10
-
-# === NGER Duplicate CHECK ===
-# dupes = combined_nger[combined_nger.duplicated(subset=["reporting_year_end", "facility_name_clean"], keep=False)]
-# dupes = dupes.sort_values(by=["facility_name_clean", "reporting_year_end"]) # sort for easier inspection
-# dupes.to_csv('data/cleaned/nger/nger_duplicates.csv', index=False)
-
-# === Renewables - Example usage ===
-# 1. Approved
-# rnew_approved = clean_renew_approved()
-# rnew_approved_summary = pd.DataFrame({
-#     "dtype": rnew_approved.dtypes,
-#     "unique_count": rnew_approved.nunique(),
-#     "missing_count": rnew_approved.isna().sum(),
-#     "example_values": rnew_approved.apply(lambda x: x.dropna().unique()[:3] if x.dropna().nunique() > 0 else [])
-# })
-# print(rnew_approved_summary)
-
-# 2. Committed
-# renew_committed = clean_renew_committed()
-# renew_committed_summary = pd.DataFrame({
-#     "dtype": renew_committed.dtypes,
-#     "unique_count": renew_committed.nunique(),
-#     "missing_count": renew_committed.isna().sum()})
-# print(renew_committed_summary)
-
-# 3. Probable
-# renew_probable = clean_renew_probable()
-# renew_probable_summary = pd.DataFrame({
-#     "dtype": renew_probable.dtypes,
-#     "unique_count": renew_probable.nunique(),
-#     "missing_count": renew_probable.isna().sum()})
-# print(renew_probable_summary)
-

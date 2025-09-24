@@ -5,22 +5,17 @@ Database Utilities for PostgreSQL with PostGIS Support
 
 Description:
 ------------
-This module provides utility functions for managing a PostgreSQL database with PostGIS enabled. 
-It includes functionality for initializing the database schema, loading data, and executing queries.
-
-Assignment Context:
--------------------
-"Implement this schema and store your data in either DuckDB or a PostgreSQL database. 
-Whichever system you choose to install, make sure you include the spatial extensions 
-(PostGIS for PostgreSQL)."
-[COMP5339_2025s2_Assignment1.pdf]
+This module provides utility functions to manage a PostgreSQL database with PostGIS enabled. 
+It supports schema initialization, table management, data loading, and query execution.
 
 Functions:
 ----------
-- init_db(): Initialize the database schema (DDL execution).
-- load_data(): Insert or bulk load DataFrames into the database.
-- drop_table(): Drop a specific table from the database.
-- execute_query(): Execute raw SQL queries.
+- create_db_engine(): Create and return an SQLAlchemy engine using .env credentials.
+- init_db(): Initialize the database schema and enable PostGIS.
+- drop_table(table_name): Drop a table if it exists.
+- check_table_exists(table_name): Check if a table exists in the database.
+- load_data(dataframe, table_name, geometry=False): Load data into a table, with optional geometry support.
+- execute_query(query): Execute raw SQL queries and return results.
 """
 from sqlalchemy import create_engine, text
 from transformation import generate_schema
@@ -56,9 +51,9 @@ def init_db():
         with engine.begin() as connection:  # Automatically starts a transaction
             connection.execute(text("CREATE EXTENSION IF NOT EXISTS postgis;"))  # Enable PostGIS
             connection.execute(text(schema_sql))  # Execute schema creation
-        print("Database initialized with schema.")
+        print("[Database] Initialized with schema for storing transformed data.")
     except Exception as e:
-        print(f"Error initializing database: {e}")
+        print(f"[Database] Error initializing database: {e}")
     finally:
         engine.dispose()
 
@@ -76,6 +71,7 @@ def drop_table(table_name):
         engine.dispose()
 
 def check_table_exists(table_name):
+    """Check if a table exists in the database."""
     engine = create_db_engine()
     try:
         with engine.connect() as connection:
@@ -88,9 +84,16 @@ def check_table_exists(table_name):
         engine.dispose()
 
 def load_data(dataframe, table_name,  geometry=False):
-    """Load data into Postgres.
+    """
+    Load data into Postgres.
     If geometry=True → convert lat/lon into Point geometry and use to_postgis.
-    If geometry=False → insert plain DataFrame with to_sql."""
+    If geometry=False → insert plain DataFrame with to_sql.
+    Parameters:
+    ----------
+    dataframe (pd.DataFrame): to be loaded into the database.
+    table_name (str): Name of the target table in the database.
+    geometry (bool, optional): Whether to convert lat/lon to geometry (default is False).
+    """
     engine = create_db_engine()
 
     try:
@@ -107,7 +110,7 @@ def load_data(dataframe, table_name,  geometry=False):
                 if_exists="append",
                 index=False
                 )
-            print(f"GeoData inserted into table '{table_name}' successfully.")
+            print(f"[Database] GeoData inserted into table '{table_name}' successfully.")
         else:
             dataframe.to_sql(
                 table_name,
@@ -115,9 +118,9 @@ def load_data(dataframe, table_name,  geometry=False):
                 if_exists="append",
                 index=False
             )
-            print(f"Data inserted into table '{table_name}' successfully.")
+            print(f"[Database] Data inserted into table '{table_name}' successfully.")
     except Exception as e:
-        print(f"Error inserting data into table '{table_name}': {e}")
+        print(f"[Database] Error inserting data into table '{table_name}': {e}")
     finally:
         engine.dispose()
 
@@ -127,50 +130,9 @@ def execute_query(query):
     try:
         with engine.connect() as connection:
             result = connection.execute(text(query))
-            print("Query executed successfully.")
+            print("[Database]Query executed successfully.")
             return result.fetchall()
     except Exception as e:
-        print(f"Error executing query: {e}")
+        print(f"[Database] Error executing query: {e}")
     finally:
         engine.dispose()
-
-
-if __name__ == "__main__":
-    
-    # Initialize the database
-    # init_db()
-    # Drop tables if needed
-    drop_table("abs_population")
-    drop_table("nger_emissions_generation")
-    drop_table("renewable_projects")
-    drop_table("facilities")
-    drop_table("entities")
-    drop_table("abs")
-    drop_table("nger")
-    drop_table("renew_approved")
-    drop_table("renew_committed")
-    drop_table("renew_probable")
-
-    # # Example DataFrame to load
-    # data = {
-    #     "name_clean": ["Facility A", "Facility B"],
-    #     "state": ["NSW", "VIC"],
-    #     "postcode": [2000, 3000],
-    #     "fuel_source": ["Solar", "Wind"],
-    #     "capacity_mw": [50.0, 100.0],
-    #     "production_mwh": [100000.0, 200000.0],
-    #     "reporting_entity": ["Entity A", "Entity B"],
-    #     "type": ["Renewable", "Renewable"],
-    #     "geom": ["POINT(151.2093 -33.8688)", "POINT(144.9631 -37.8136)"]
-    # }
-    # df = pd.DataFrame(data)
-    # # Load the data into the database
-    # load_data(df, "facilities")
-    # # Check if the table exists
-    # check_table_exists("facilities")
-    # # Execute the query and print the results
-    # results = execute_query("SELECT * FROM facilities LIMIT 5;")
-    # if results:
-    #     print("Query Results:")
-    #     for row in results:
-    #         print(row)

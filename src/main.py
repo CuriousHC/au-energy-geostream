@@ -36,14 +36,13 @@ def run_pipeline():
     # Clean datasets
     abs, nger, renew_approved, renew_committed, renew_probable = clean_datasets()
 
-    # Initialise database and load the cleaned data into the database
-    init_db()
+    # Directly load the cleaned data into the database (without schema transformation)
     load_data(abs, "cleaned_abs")
     load_data(nger, "cleaned_nger")
     load_data(renew_approved, "cleaned_renew_approved")
     load_data(renew_committed, "cleaned_renew_committed")   
     load_data(renew_probable, "cleaned_renew_probable")
-
+    
     # Union tables to create facilities table for geocoding
     # facilities = union_tables([nger, renew_approved, renew_committed, renew_probable],
     #                           key_columns = {"facility": ["power_station_name", "project_name", "facility_name"],
@@ -62,7 +61,8 @@ def run_pipeline():
     renewable_projects = transform_renewables(renew_approved, renew_committed, renew_probable, facilities)
     abs_population = transform_abs(abs)
 
-    # Load data into database
+    # Initialize the database with PostGIS extension and schema
+    init_db()
     load_data(facilities, "facilities", geometry=True)
     load_data(entities, "entities")
     load_data(nger, "nger_emissions_generation")
