@@ -21,7 +21,7 @@ We recommend using **conda** to manage dependencies.
 ### 1. Create and activate conda environment
 
 ```bash
-conda create -n comp5339 python=3.11 -y
+conda create -n comp5339 python=3.11 pip -y
 conda activate comp5339
 ```
 
@@ -29,8 +29,6 @@ conda activate comp5339
 
 ```bash
 pip install -r requirements.txt
-# If you encounter issues with geopandas or shapely, use conda-forge:
-conda install -c conda-forge geopandas shapely
 ```
 
 ### 3. Install PostGIS

@@ -8979,7 +8979,7 @@
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Moree Solar Farm' and 'Moree Solar Farm': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'Moree Solar Farm' and 'Moree Solar Farm': 0"
   },
   {
     "facility": "Moura Solar Farm Spv",
@@ -9356,7 +9356,7 @@
         "political"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Chepstowe Wind Farm' and 'Chepstowe': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'Chepstowe Wind Farm' and 'Chepstowe': 0"
   },
   {
     "facility": "Visy Energy - Coolaroo Co-Gen",
@@ -9917,7 +9917,7 @@
         "political"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Blue Rock' and 'Blue Rocks': 34.73684210526315"
+    "fuzzy_score": "Fuzzy match score for 'Blue Rock' and 'Blue Rocks': 0"
   },
   {
     "facility": "Condamine Power Station",
@@ -14192,605 +14192,6 @@
     "fuzzy_score": "Fuzzy match score for 'Cocos Keeling Islands Generation' and 'Western Australia': 55.714285714285715"
   },
   {
-    "facility": "East Rockingham Resource Recovery Facility",
-    "query": "East Rockingham Resource Recovery Facility, WA, Australia",
-    "state_match": "State match for 'WA' and 'WA': True",
-    "postcode_match": "Postcode match for 'nan' and '6168': None",
-    "place_api_result": {
-      "name": "East Rockingham",
-      "formatted_address": "East Rockingham WA 6168, Australia",
-      "lat": -32.2546773,
-      "lng": 115.7653973,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'East Rockingham Resource Recovery Facility' and 'East Rockingham': 100.0"
-  },
-  {
-    "facility": "Mangalore Renewable Energy Project",
-    "query": "Mangalore Renewable Energy Project, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3663': None",
-    "place_api_result": {
-      "name": "Mangalore",
-      "formatted_address": "Mangalore VIC 3663, Australia",
-      "lat": -36.8978497,
-      "lng": 145.1619235,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Mangalore Renewable Energy Project' and 'Mangalore': 100.0"
-  },
-  {
-    "facility": "Orange Community Renewable Energy Park",
-    "query": "Orange Community Renewable Energy Park, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2800': None",
-    "place_api_result": {
-      "name": "Orange Community Renewable Energy Park",
-      "formatted_address": "Q323+VX, Orange NSW 2800, Australia",
-      "lat": -33.24778149999999,
-      "lng": 149.0549392,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Orange Community Renewable Energy Park' and 'Orange Community Renewable Energy Park': 100.0"
-  },
-  {
-    "facility": "Moorebank Logistics Park",
-    "query": "Moorebank Logistics Park, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2170': None",
-    "place_api_result": {
-      "name": "Moorebank Logistics Park",
-      "formatted_address": "400 Moorebank Ave, Moorebank NSW 2170, Australia",
-      "lat": -33.9507233,
-      "lng": 150.9231708,
-      "types": [
-        "establishment",
-        "point_of_interest",
-        "storage"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Moorebank Logistics Park' and 'Moorebank Logistics Park': 100.0"
-  },
-  {
-    "facility": "Wangaratta Solar Farm",
-    "query": "Wangaratta Solar Farm, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3678': None",
-    "place_api_result": {
-      "name": "WANGARATTA SOLAR FARM",
-      "formatted_address": "North Wangaratta VIC 3678, Australia",
-      "lat": -36.3266146,
-      "lng": 146.3699862,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Wangaratta Solar Farm' and 'WANGARATTA SOLAR FARM': 100.0"
-  },
-  {
-    "facility": "Kidston Pumped Hydro Storage Project",
-    "query": "Kidston Pumped Hydro Storage Project, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4871': None",
-    "place_api_result": {
-      "name": "Kidston",
-      "formatted_address": "Kidston, Einasleigh QLD 4871, Australia",
-      "lat": -18.889097,
-      "lng": 144.138785,
-      "types": [
-        "colloquial_area",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Kidston Pumped Hydro Storage Project' and 'Kidston': 100.0"
-  },
-  {
-    "facility": "New England Solar Farm - Stage 2",
-    "query": "New England Solar Farm - Stage 2, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and 'None': None",
-    "place_api_result": {
-      "name": "New England Highway",
-      "formatted_address": "New England Hwy, New South Wales, Australia",
-      "lat": -30.7936196,
-      "lng": 151.3158896,
-      "types": [
-        "route"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'New England Solar Farm - Stage 2' and 'New England Highway': 81.33333333333333"
-  },
-  {
-    "facility": "Bellevue Gold Hybrid Power Station (Wind)",
-    "query": "Bellevue Gold Hybrid Power Station (Wind), WA, Australia",
-    "state_match": "State match for 'WA' and 'WA': True",
-    "postcode_match": "Postcode match for 'nan' and '6005': None",
-    "place_api_result": {
-      "name": "Bellevue Gold",
-      "formatted_address": "Ground Floor, 24 Outram St, West Perth WA 6005, Australia",
-      "lat": -31.9503843,
-      "lng": 115.8391976,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Bellevue Gold Hybrid Power Station (Wind)' and 'Bellevue Gold': 100.0"
-  },
-  {
-    "facility": "Glenellen solar project",
-    "query": "Glenellen solar project, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2642': None",
-    "place_api_result": {
-      "name": "Glenellen Solar Farm",
-      "formatted_address": "3WF5+3M, Jindera NSW 2642, Australia",
-      "lat": -35.9272732,
-      "lng": 146.9091901,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Glenellen solar project' and 'Glenellen Solar Farm': 90.0"
-  },
-  {
-    "facility": "Forest Glen Solar Farm",
-    "query": "Forest Glen Solar Farm, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2157': None",
-    "place_api_result": {
-      "name": "Forest Glen",
-      "formatted_address": "Forest Glen NSW 2157, Australia",
-      "lat": -33.5431875,
-      "lng": 151.0267589,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Forest Glen Solar Farm' and 'Forest Glen': 100.0"
-  },
-  {
-    "facility": "Uungula Wind Farm",
-    "query": "Uungula Wind Farm, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2820': None",
-    "place_api_result": {
-      "name": "Uungula Wind Farm",
-      "formatted_address": "1360 Twelve Mile Rd, Wuuluman NSW 2820, Australia",
-      "lat": -32.4919581,
-      "lng": 149.0942087,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Uungula Wind Farm' and 'Uungula Wind Farm': 100.0"
-  },
-  {
-    "facility": "Munna Creek Solar Farm",
-    "query": "Munna Creek Solar Farm, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4000': None",
-    "place_api_result": {
-      "name": "MUNNA CREEK SOLAR FARM",
-      "formatted_address": "Level 14/167 Eagle St, Brisbane City QLD 4000, Australia",
-      "lat": -27.4659968,
-      "lng": 153.0306249,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Munna Creek Solar Farm' and 'MUNNA CREEK SOLAR FARM': 100.0"
-  },
-  {
-    "facility": "St Ives Gold Solar Farm",
-    "query": "St Ives Gold Solar Farm, WA, Australia",
-    "state_match": "State match for 'WA' and 'WA': True",
-    "postcode_match": "Postcode match for 'nan' and '6443': None",
-    "place_api_result": {
-      "name": "Saint Ives",
-      "formatted_address": "Saint Ives, Widgiemooltha WA 6443, Australia",
-      "lat": -31.383931,
-      "lng": 121.817241,
-      "types": [
-        "colloquial_area",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'St Ives Gold Solar Farm' and 'Saint Ives': 70.0"
-  },
-  {
-    "facility": "Gunsynd Solar Farm",
-    "query": "Gunsynd Solar Farm, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4390': None",
-    "place_api_result": {
-      "name": "Gunsynd Solar Farm",
-      "formatted_address": "Goondiwindi QLD 4390, Australia",
-      "lat": -28.4024326,
-      "lng": 150.3648798,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Gunsynd Solar Farm' and 'Gunsynd Solar Farm': 100.0"
-  },
-  {
-    "facility": "Aldoga Solar Farm",
-    "query": "Aldoga Solar Farm, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4680': None",
-    "place_api_result": {
-      "name": "ACCIONA Energ\u00eda Aldoga Solar Farm Community Hub",
-      "formatted_address": "Level 1/72 Goondoon St, Gladstone Central QLD 4680, Australia",
-      "lat": -23.8413848,
-      "lng": 151.2551924,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Aldoga Solar Farm' and 'ACCIONA Energ\u00eda Aldoga Solar Farm Community Hub': 100.0"
-  },
-  {
-    "facility": "Arnotts Huntingwood Solar Project",
-    "query": "Arnotts Huntingwood Solar Project, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2148': None",
-    "place_api_result": {
-      "name": "Arnott's",
-      "formatted_address": "61 Huntingwood Dr, Huntingwood NSW 2148, Australia",
-      "lat": -33.79690739999999,
-      "lng": 150.8735036,
-      "types": [
-        "establishment",
-        "food",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Arnotts Huntingwood Solar Project' and 'Arnott's': 53.90243902439024"
-  },
-  {
-    "facility": "Quorn Park Solar Hybrid",
-    "query": "Quorn Park Solar Hybrid, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and 'None': None",
-    "place_api_result": {
-      "name": "New South Wales",
-      "formatted_address": "New South Wales, Australia",
-      "lat": -31.2532183,
-      "lng": 146.921099,
-      "types": [
-        "administrative_area_level_1",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Quorn Park Solar Hybrid' and 'New South Wales': 48.421052631578945"
-  },
-  {
-    "facility": "Golden Plains Wind Farm - Stage 2",
-    "query": "Golden Plains Wind Farm - Stage 2, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3330': None",
-    "place_api_result": {
-      "name": "Golden Plains Wind Farm - West (Stage 2) Site Office",
-      "formatted_address": "203 Gilletts Rd, Rokewood VIC 3330, Australia",
-      "lat": -37.9084396,
-      "lng": 143.664887,
-      "types": [
-        "establishment",
-        "general_contractor",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Golden Plains Wind Farm - Stage 2' and 'Golden Plains Wind Farm - West (Stage 2) Site Office': 90.34482758620689"
-  },
-  {
-    "facility": "Lotus Creek Wind Farm",
-    "query": "Lotus Creek Wind Farm, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4705': None",
-    "place_api_result": {
-      "name": "Lotus Creek",
-      "formatted_address": "Lotus Creek QLD 4705, Australia",
-      "lat": -22.4651317,
-      "lng": 149.1650414,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Lotus Creek Wind Farm' and 'Lotus Creek': 100.0"
-  },
-  {
-    "facility": "Goorambat Solar Farm",
-    "query": "Goorambat Solar Farm, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3004': None",
-    "place_api_result": {
-      "name": "Goorambat Solar Farm",
-      "formatted_address": "150 Lonsdale St, Melbourne VIC 3004, Australia",
-      "lat": -37.8103098,
-      "lng": 144.9676801,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Goorambat Solar Farm' and 'Goorambat Solar Farm': 100.0"
-  },
-  {
-    "facility": "Hay Solar Farm",
-    "query": "Hay Solar Farm, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2711': None",
-    "place_api_result": {
-      "name": "Hay Solar Farm",
-      "formatted_address": "Hay NSW 2711, Australia",
-      "lat": -34.512799,
-      "lng": 144.8664339,
-      "types": [
-        "establishment",
-        "park",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Hay Solar Farm' and 'Hay Solar Farm': 100.0"
-  },
-  {
-    "facility": "Broadsound Solar Farm",
-    "query": "Broadsound Solar Farm, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4740': None",
-    "place_api_result": {
-      "name": "Broadsound",
-      "formatted_address": "Broadsound, Queensland 4740, Australia",
-      "lat": -21.240253,
-      "lng": 149.1486825,
-      "types": [
-        "route"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Broadsound Solar Farm' and 'Broadsound': 100.0"
-  },
-  {
-    "facility": "Boulder Creek Wind Farm",
-    "query": "Boulder Creek Wind Farm, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4714': None",
-    "place_api_result": {
-      "name": "Boulder Creek",
-      "formatted_address": "Boulder Creek QLD 4714, Australia",
-      "lat": -23.6767552,
-      "lng": 150.3513992,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Boulder Creek Wind Farm' and 'Boulder Creek': 100.0"
-  },
-  {
-    "facility": "Horsham Solar Farm",
-    "query": "Horsham Solar Farm, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3401': None",
-    "place_api_result": {
-      "name": "Horsham Solar Farm",
-      "formatted_address": "432 Riverside E Rd, Riverside VIC 3401, Australia",
-      "lat": -36.7217049,
-      "lng": 142.2491668,
-      "types": [
-        "establishment",
-        "general_contractor",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Horsham Solar Farm' and 'Horsham Solar Farm': 100.0"
-  },
-  {
-    "facility": "Carwarp Energy Park",
-    "query": "Carwarp Energy Park, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3494': None",
-    "place_api_result": {
-      "name": "Carwarp",
-      "formatted_address": "Carwarp VIC 3494, Australia",
-      "lat": -34.5417166,
-      "lng": 142.2110746,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Carwarp Energy Park' and 'Carwarp': 100.0"
-  },
-  {
-    "facility": "Goulburn River Solar Farm",
-    "query": "Goulburn River Solar Farm, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2329': None",
-    "place_api_result": {
-      "name": "Goulburn River Solar Farm",
-      "formatted_address": "Merriwa NSW 2329, Australia",
-      "lat": -32.2847231,
-      "lng": 150.0712952,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Goulburn River Solar Farm' and 'Goulburn River Solar Farm': 100.0"
-  },
-  {
-    "facility": "Wambo Wind Farm Stage 2",
-    "query": "Wambo Wind Farm Stage 2, QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4410': None",
-    "place_api_result": {
-      "name": "Vestas office Wambo Wind Farm (use Woolletts Rd entrance)",
-      "formatted_address": "Diamondy QLD 4410, Australia",
-      "lat": -26.6361785,
-      "lng": 151.2697887,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Wambo Wind Farm Stage 2' and 'Vestas office Wambo Wind Farm (use Woolletts Rd entrance)': 85.26315789473684"
-  },
-  {
-    "facility": "Warradarge Wind Farm Stage 2",
-    "query": "Warradarge Wind Farm Stage 2, WA, Australia",
-    "state_match": "State match for 'WA' and 'WA': True",
-    "postcode_match": "Postcode match for 'nan' and '6518': None",
-    "place_api_result": {
-      "name": "Warradarge",
-      "formatted_address": "Warradarge WA 6518, Australia",
-      "lat": -30.0578671,
-      "lng": 115.3296682,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Warradarge Wind Farm Stage 2' and 'Warradarge': 100.0"
-  },
-  {
-    "facility": "Bungama Solar Farm (stage 3)",
-    "query": "Bungama Solar Farm (stage 3), SA, Australia",
-    "state_match": "State match for 'SA' and 'SA': True",
-    "postcode_match": "Postcode match for 'nan' and '5540': None",
-    "place_api_result": {
-      "name": "Bungama",
-      "formatted_address": "Bungama SA 5540, Australia",
-      "lat": -33.1965843,
-      "lng": 138.0682053,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Bungama Solar Farm (stage 3)' and 'Bungama': 100.0"
-  },
-  {
-    "facility": "Fulham Solar Farm",
-    "query": "Fulham Solar Farm, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3851': None",
-    "place_api_result": {
-      "name": "Fulham Solar Farm",
-      "formatted_address": "Hopkins Road &, McLarens Rd, Fulham VIC 3851, Australia",
-      "lat": -38.1212824,
-      "lng": 146.9731313,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Fulham Solar Farm' and 'Fulham Solar Farm': 100.0"
-  },
-  {
-    "facility": "Cloudbreak Solar Farm",
-    "query": "Cloudbreak Solar Farm, WA, Australia",
-    "state_match": "State match for 'WA' and 'WA': True",
-    "postcode_match": "Postcode match for 'nan' and '6751': None",
-    "place_api_result": {
-      "name": "Cloudbreak",
-      "formatted_address": "Mulga Downs WA 6751, Australia",
-      "lat": -22.3270529,
-      "lng": 119.3968821,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Cloudbreak Solar Farm' and 'Cloudbreak': 100.0"
-  },
-  {
-    "facility": "Port Latta Wind Farm",
-    "query": "Port Latta Wind Farm, TAS, Australia",
-    "state_match": "State match for 'TAS' and 'TAS': True",
-    "postcode_match": "Postcode match for 'nan' and '7321': None",
-    "place_api_result": {
-      "name": "Port Latta",
-      "formatted_address": "Port Latta TAS 7321, Australia",
-      "lat": -40.8541918,
-      "lng": 145.3808967,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Port Latta Wind Farm' and 'Port Latta': 100.0"
-  },
-  {
-    "facility": "Wandoan South Solar Farm (Stage 2)",
-    "query": "Wandoan South Solar Farm (Stage 2), QLD, Australia",
-    "state_match": "State match for 'QLD' and 'QLD': True",
-    "postcode_match": "Postcode match for 'nan' and '4419': None",
-    "place_api_result": {
-      "name": "Wandoan South Solar Farm Stage 1 - Main Access",
-      "formatted_address": "Woleebee QLD 4419, Australia",
-      "lat": -26.2629642,
-      "lng": 149.772688,
-      "types": [
-        "establishment",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Wandoan South Solar Farm (Stage 2)' and 'Wandoan South Solar Farm Stage 1 - Main Access': 87.93103448275862"
-  },
-  {
-    "facility": "Lancaster Solar Farm",
-    "query": "Lancaster Solar Farm, VIC, Australia",
-    "state_match": "State match for 'VIC' and 'VIC': True",
-    "postcode_match": "Postcode match for 'nan' and '3620': None",
-    "place_api_result": {
-      "name": "Lancaster Solar Farm",
-      "formatted_address": "Lancaster VIC 3620, Australia",
-      "lat": -36.2983221,
-      "lng": 145.1396899,
-      "types": [
-        "establishment",
-        "general_contractor",
-        "point_of_interest"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Lancaster Solar Farm' and 'Lancaster Solar Farm': 100.0"
-  },
-  {
-    "facility": "Mulwala Solar Farm",
-    "query": "Mulwala Solar Farm, NSW, Australia",
-    "state_match": "State match for 'NSW' and 'NSW': True",
-    "postcode_match": "Postcode match for 'nan' and '2647': None",
-    "place_api_result": {
-      "name": "Mulwala",
-      "formatted_address": "Mulwala NSW 2647, Australia",
-      "lat": -35.9864644,
-      "lng": 146.0043042,
-      "types": [
-        "locality",
-        "political"
-      ]
-    },
-    "fuzzy_score": "Fuzzy match score for 'Mulwala Solar Farm' and 'Mulwala': 100.0"
-  },
-  {
     "facility": "Laura Johnson Home, Townview",
     "query": "Laura Johnson Home, Townview, QLD, 4825, Australia",
     "state_match": "State match for 'QLD' and 'QLD': True",
@@ -15052,7 +14453,7 @@
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'The Creeks Pipeline Company Ltd' and 'The Creeks Pipeline Company Ltd': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'The Creeks Pipeline Company Ltd' and 'The Creeks Pipeline Company Ltd': 0"
   },
   {
     "facility": "Lai Industries",
@@ -15488,7 +14889,7 @@
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Symbion' and 'Symbion': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'Symbion' and 'Symbion': 0"
   },
   {
     "facility": "AFS Cadell Balranald",
@@ -15538,7 +14939,7 @@
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'BAE Williamtown' and 'BAE Systems Australia - Williamtown': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'BAE Williamtown' and 'BAE Systems Australia - Williamtown': 0"
   },
   {
     "facility": "Bunnings Greenacre",
@@ -16211,7 +15612,7 @@
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Concord Hospital' and 'Concord Repatriation General Hospital': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'Concord Hospital' and 'Concord Repatriation General Hospital': 0"
   },
   {
     "facility": "CQFMS",
@@ -16245,7 +15646,7 @@
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Mirvac Switchyards Building 2' and 'Mirvac': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'Mirvac Switchyards Building 2' and 'Mirvac': 0"
   },
   {
     "facility": "Seaford Central",
@@ -16841,7 +16242,7 @@
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Agile Energy - T&P 361kW' and 'Agile Energy': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'Agile Energy - T&P 361kW' and 'Agile Energy': 0"
   },
   {
     "facility": "Cairns Colonial Club",
@@ -17603,9 +17004,9 @@
   },
   {
     "facility": "Palmerston Golf & Country Club",
-    "query": "Palmerston Golf & Country Club, NT, 830, Australia",
+    "query": "Palmerston Golf & Country Club, NT, 0830, Australia",
     "state_match": "State match for 'NT' and 'NT': True",
-    "postcode_match": "Postcode match for '830' and '0830': False",
+    "postcode_match": "Postcode match for '0830' and '0830': True",
     "place_api_result": {
       "name": "Palmerston Golf & Country Club",
       "formatted_address": "University Ave &, Dwyer Cct, Palmerston City NT 0830, Australia",
@@ -17619,7 +17020,7 @@
         "restaurant"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Palmerston Golf & Country Club' and 'Palmerston Golf & Country Club': 40.0"
+    "fuzzy_score": "Fuzzy match score for 'Palmerston Golf & Country Club' and 'Palmerston Golf & Country Club': 100.0"
   },
   {
     "facility": "Tip Top Dry Creek",
@@ -17808,17 +17209,17 @@
     "state_match": "State match for 'NSW' and 'NSW': True",
     "postcode_match": "Postcode match for '2526' and '2526': True",
     "place_api_result": {
-      "name": "Uniting Farmborough Grove Unanderra",
-      "formatted_address": "66 Waples Rd, Unanderra NSW 2526, Australia",
-      "lat": -34.4570435,
-      "lng": 150.8313665,
+      "name": "Uniting Farmborough Unanderra",
+      "formatted_address": "91 Waples Rd, Unanderra NSW 2526, Australia",
+      "lat": -34.4563713,
+      "lng": 150.8296356,
       "types": [
         "establishment",
         "health",
         "point_of_interest"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Uniting Farmborough' and 'Uniting Farmborough Grove Unanderra': 100.0"
+    "fuzzy_score": "Fuzzy match score for 'Uniting Farmborough' and 'Uniting Farmborough Unanderra': 100.0"
   },
   {
     "facility": "Synnex Australia",
@@ -18074,7 +17475,7 @@
         "tourist_attraction"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Powerhouse Museum' and 'Powerhouse Ultimo': 16.470588235294116"
+    "fuzzy_score": "Fuzzy match score for 'Powerhouse Museum' and 'Powerhouse Ultimo': 0"
   },
   {
     "facility": "Region Group Kwinana 1",
@@ -19290,7 +18691,7 @@
         "store"
       ]
     },
-    "fuzzy_score": "Fuzzy match score for 'Goodman AU079 Greystanes Laminex' and 'Laminex Prospect Distribution Centre (Trade Only)': -18.02469135802469"
+    "fuzzy_score": "Fuzzy match score for 'Goodman AU079 Greystanes Laminex' and 'Laminex Prospect Distribution Centre (Trade Only)': 0"
   },
   {
     "facility": "DW Coomera",
@@ -19746,6 +19147,605 @@
       ]
     },
     "fuzzy_score": "Fuzzy match score for 'Suprima Bakeries Pty Ltd' and 'Suprima Bakeries': 100.0"
+  },
+  {
+    "facility": "East Rockingham Resource Recovery Facility",
+    "query": "East Rockingham Resource Recovery Facility, WA, Australia",
+    "state_match": "State match for 'WA' and 'WA': True",
+    "postcode_match": "Postcode match for 'nan' and '6168': None",
+    "place_api_result": {
+      "name": "East Rockingham",
+      "formatted_address": "East Rockingham WA 6168, Australia",
+      "lat": -32.2546773,
+      "lng": 115.7653973,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'East Rockingham Resource Recovery Facility' and 'East Rockingham': 100.0"
+  },
+  {
+    "facility": "Mangalore Renewable Energy Project",
+    "query": "Mangalore Renewable Energy Project, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3663': None",
+    "place_api_result": {
+      "name": "Mangalore",
+      "formatted_address": "Mangalore VIC 3663, Australia",
+      "lat": -36.8978497,
+      "lng": 145.1619235,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Mangalore Renewable Energy Project' and 'Mangalore': 100.0"
+  },
+  {
+    "facility": "Orange Community Renewable Energy Park",
+    "query": "Orange Community Renewable Energy Park, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2800': None",
+    "place_api_result": {
+      "name": "Orange Community Renewable Energy Park",
+      "formatted_address": "Q323+VX, Orange NSW 2800, Australia",
+      "lat": -33.24778149999999,
+      "lng": 149.0549392,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Orange Community Renewable Energy Park' and 'Orange Community Renewable Energy Park': 100.0"
+  },
+  {
+    "facility": "Moorebank Logistics Park",
+    "query": "Moorebank Logistics Park, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2170': None",
+    "place_api_result": {
+      "name": "Moorebank Logistics Park",
+      "formatted_address": "400 Moorebank Ave, Moorebank NSW 2170, Australia",
+      "lat": -33.9507233,
+      "lng": 150.9231708,
+      "types": [
+        "establishment",
+        "point_of_interest",
+        "storage"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Moorebank Logistics Park' and 'Moorebank Logistics Park': 100.0"
+  },
+  {
+    "facility": "Wangaratta Solar Farm",
+    "query": "Wangaratta Solar Farm, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3678': None",
+    "place_api_result": {
+      "name": "WANGARATTA SOLAR FARM",
+      "formatted_address": "North Wangaratta VIC 3678, Australia",
+      "lat": -36.3266146,
+      "lng": 146.3699862,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Wangaratta Solar Farm' and 'WANGARATTA SOLAR FARM': 100.0"
+  },
+  {
+    "facility": "Kidston Pumped Hydro Storage Project",
+    "query": "Kidston Pumped Hydro Storage Project, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4871': None",
+    "place_api_result": {
+      "name": "Kidston",
+      "formatted_address": "Kidston, Einasleigh QLD 4871, Australia",
+      "lat": -18.889097,
+      "lng": 144.138785,
+      "types": [
+        "colloquial_area",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Kidston Pumped Hydro Storage Project' and 'Kidston': 100.0"
+  },
+  {
+    "facility": "New England Solar Farm - Stage 2",
+    "query": "New England Solar Farm - Stage 2, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and 'None': None",
+    "place_api_result": {
+      "name": "New England Highway",
+      "formatted_address": "New England Hwy, New South Wales, Australia",
+      "lat": -30.7936196,
+      "lng": 151.3158896,
+      "types": [
+        "route"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'New England Solar Farm - Stage 2' and 'New England Highway': 81.33333333333333"
+  },
+  {
+    "facility": "Bellevue Gold Hybrid Power Station (Wind)",
+    "query": "Bellevue Gold Hybrid Power Station (Wind), WA, Australia",
+    "state_match": "State match for 'WA' and 'WA': True",
+    "postcode_match": "Postcode match for 'nan' and '6005': None",
+    "place_api_result": {
+      "name": "Bellevue Gold",
+      "formatted_address": "Ground Floor, 24 Outram St, West Perth WA 6005, Australia",
+      "lat": -31.9503843,
+      "lng": 115.8391976,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Bellevue Gold Hybrid Power Station (Wind)' and 'Bellevue Gold': 100.0"
+  },
+  {
+    "facility": "Glenellen solar project",
+    "query": "Glenellen solar project, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2642': None",
+    "place_api_result": {
+      "name": "Glenellen Solar Farm",
+      "formatted_address": "3WF5+3M, Jindera NSW 2642, Australia",
+      "lat": -35.9272732,
+      "lng": 146.9091901,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Glenellen solar project' and 'Glenellen Solar Farm': 90.0"
+  },
+  {
+    "facility": "Forest Glen Solar Farm",
+    "query": "Forest Glen Solar Farm, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2157': None",
+    "place_api_result": {
+      "name": "Forest Glen",
+      "formatted_address": "Forest Glen NSW 2157, Australia",
+      "lat": -33.5431875,
+      "lng": 151.0267589,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Forest Glen Solar Farm' and 'Forest Glen': 100.0"
+  },
+  {
+    "facility": "Uungula Wind Farm",
+    "query": "Uungula Wind Farm, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2820': None",
+    "place_api_result": {
+      "name": "Uungula Wind Farm",
+      "formatted_address": "1360 Twelve Mile Rd, Wuuluman NSW 2820, Australia",
+      "lat": -32.4919581,
+      "lng": 149.0942087,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Uungula Wind Farm' and 'Uungula Wind Farm': 100.0"
+  },
+  {
+    "facility": "Munna Creek Solar Farm",
+    "query": "Munna Creek Solar Farm, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4000': None",
+    "place_api_result": {
+      "name": "MUNNA CREEK SOLAR FARM",
+      "formatted_address": "Level 14/167 Eagle St, Brisbane City QLD 4000, Australia",
+      "lat": -27.4659968,
+      "lng": 153.0306249,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Munna Creek Solar Farm' and 'MUNNA CREEK SOLAR FARM': 100.0"
+  },
+  {
+    "facility": "St Ives Gold Solar Farm",
+    "query": "St Ives Gold Solar Farm, WA, Australia",
+    "state_match": "State match for 'WA' and 'WA': True",
+    "postcode_match": "Postcode match for 'nan' and '6443': None",
+    "place_api_result": {
+      "name": "Saint Ives",
+      "formatted_address": "Saint Ives, Widgiemooltha WA 6443, Australia",
+      "lat": -31.383931,
+      "lng": 121.817241,
+      "types": [
+        "colloquial_area",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'St Ives Gold Solar Farm' and 'Saint Ives': 70.0"
+  },
+  {
+    "facility": "Gunsynd Solar Farm",
+    "query": "Gunsynd Solar Farm, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4390': None",
+    "place_api_result": {
+      "name": "Gunsynd Solar Farm",
+      "formatted_address": "Goondiwindi QLD 4390, Australia",
+      "lat": -28.4024326,
+      "lng": 150.3648798,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Gunsynd Solar Farm' and 'Gunsynd Solar Farm': 100.0"
+  },
+  {
+    "facility": "Aldoga Solar Farm",
+    "query": "Aldoga Solar Farm, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4680': None",
+    "place_api_result": {
+      "name": "ACCIONA Energ\u00eda Aldoga Solar Farm Community Hub",
+      "formatted_address": "Level 1/72 Goondoon St, Gladstone Central QLD 4680, Australia",
+      "lat": -23.8413848,
+      "lng": 151.2551924,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Aldoga Solar Farm' and 'ACCIONA Energ\u00eda Aldoga Solar Farm Community Hub': 100.0"
+  },
+  {
+    "facility": "Arnotts Huntingwood Solar Project",
+    "query": "Arnotts Huntingwood Solar Project, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2148': None",
+    "place_api_result": {
+      "name": "Arnott's",
+      "formatted_address": "61 Huntingwood Dr, Huntingwood NSW 2148, Australia",
+      "lat": -33.79690739999999,
+      "lng": 150.8735036,
+      "types": [
+        "establishment",
+        "food",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Arnotts Huntingwood Solar Project' and 'Arnott's': 53.90243902439024"
+  },
+  {
+    "facility": "Quorn Park Solar Hybrid",
+    "query": "Quorn Park Solar Hybrid, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and 'None': None",
+    "place_api_result": {
+      "name": "New South Wales",
+      "formatted_address": "New South Wales, Australia",
+      "lat": -31.2532183,
+      "lng": 146.921099,
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Quorn Park Solar Hybrid' and 'New South Wales': 48.421052631578945"
+  },
+  {
+    "facility": "Golden Plains Wind Farm - Stage 2",
+    "query": "Golden Plains Wind Farm - Stage 2, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3330': None",
+    "place_api_result": {
+      "name": "Golden Plains Wind Farm - West (Stage 2) Site Office",
+      "formatted_address": "203 Gilletts Rd, Rokewood VIC 3330, Australia",
+      "lat": -37.9084396,
+      "lng": 143.664887,
+      "types": [
+        "establishment",
+        "general_contractor",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Golden Plains Wind Farm - Stage 2' and 'Golden Plains Wind Farm - West (Stage 2) Site Office': 90.34482758620689"
+  },
+  {
+    "facility": "Lotus Creek Wind Farm",
+    "query": "Lotus Creek Wind Farm, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4705': None",
+    "place_api_result": {
+      "name": "Lotus Creek",
+      "formatted_address": "Lotus Creek QLD 4705, Australia",
+      "lat": -22.4651317,
+      "lng": 149.1650414,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Lotus Creek Wind Farm' and 'Lotus Creek': 100.0"
+  },
+  {
+    "facility": "Goorambat Solar Farm",
+    "query": "Goorambat Solar Farm, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3004': None",
+    "place_api_result": {
+      "name": "Goorambat Solar Farm",
+      "formatted_address": "150 Lonsdale St, Melbourne VIC 3004, Australia",
+      "lat": -37.8103098,
+      "lng": 144.9676801,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Goorambat Solar Farm' and 'Goorambat Solar Farm': 100.0"
+  },
+  {
+    "facility": "Hay Solar Farm",
+    "query": "Hay Solar Farm, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2711': None",
+    "place_api_result": {
+      "name": "Hay Solar Farm",
+      "formatted_address": "Hay NSW 2711, Australia",
+      "lat": -34.512799,
+      "lng": 144.8664339,
+      "types": [
+        "establishment",
+        "park",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Hay Solar Farm' and 'Hay Solar Farm': 100.0"
+  },
+  {
+    "facility": "Broadsound Solar Farm",
+    "query": "Broadsound Solar Farm, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4740': None",
+    "place_api_result": {
+      "name": "Broadsound",
+      "formatted_address": "Broadsound, Queensland 4740, Australia",
+      "lat": -21.240253,
+      "lng": 149.1486825,
+      "types": [
+        "route"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Broadsound Solar Farm' and 'Broadsound': 100.0"
+  },
+  {
+    "facility": "Boulder Creek Wind Farm",
+    "query": "Boulder Creek Wind Farm, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4714': None",
+    "place_api_result": {
+      "name": "Boulder Creek",
+      "formatted_address": "Boulder Creek QLD 4714, Australia",
+      "lat": -23.6767552,
+      "lng": 150.3513992,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Boulder Creek Wind Farm' and 'Boulder Creek': 100.0"
+  },
+  {
+    "facility": "Horsham Solar Farm",
+    "query": "Horsham Solar Farm, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3401': None",
+    "place_api_result": {
+      "name": "Horsham Solar Farm",
+      "formatted_address": "432 Riverside E Rd, Riverside VIC 3401, Australia",
+      "lat": -36.7217049,
+      "lng": 142.2491668,
+      "types": [
+        "establishment",
+        "general_contractor",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Horsham Solar Farm' and 'Horsham Solar Farm': 100.0"
+  },
+  {
+    "facility": "Carwarp Energy Park",
+    "query": "Carwarp Energy Park, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3494': None",
+    "place_api_result": {
+      "name": "Carwarp",
+      "formatted_address": "Carwarp VIC 3494, Australia",
+      "lat": -34.5417166,
+      "lng": 142.2110746,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Carwarp Energy Park' and 'Carwarp': 100.0"
+  },
+  {
+    "facility": "Goulburn River Solar Farm",
+    "query": "Goulburn River Solar Farm, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2329': None",
+    "place_api_result": {
+      "name": "Goulburn River Solar Farm",
+      "formatted_address": "Merriwa NSW 2329, Australia",
+      "lat": -32.2847231,
+      "lng": 150.0712952,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Goulburn River Solar Farm' and 'Goulburn River Solar Farm': 100.0"
+  },
+  {
+    "facility": "Wambo Wind Farm Stage 2",
+    "query": "Wambo Wind Farm Stage 2, QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4410': None",
+    "place_api_result": {
+      "name": "Vestas office Wambo Wind Farm (use Woolletts Rd entrance)",
+      "formatted_address": "Diamondy QLD 4410, Australia",
+      "lat": -26.6361785,
+      "lng": 151.2697887,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Wambo Wind Farm Stage 2' and 'Vestas office Wambo Wind Farm (use Woolletts Rd entrance)': 85.26315789473684"
+  },
+  {
+    "facility": "Warradarge Wind Farm Stage 2",
+    "query": "Warradarge Wind Farm Stage 2, WA, Australia",
+    "state_match": "State match for 'WA' and 'WA': True",
+    "postcode_match": "Postcode match for 'nan' and '6518': None",
+    "place_api_result": {
+      "name": "Warradarge",
+      "formatted_address": "Warradarge WA 6518, Australia",
+      "lat": -30.0578671,
+      "lng": 115.3296682,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Warradarge Wind Farm Stage 2' and 'Warradarge': 100.0"
+  },
+  {
+    "facility": "Bungama Solar Farm (stage 3)",
+    "query": "Bungama Solar Farm (stage 3), SA, Australia",
+    "state_match": "State match for 'SA' and 'SA': True",
+    "postcode_match": "Postcode match for 'nan' and '5540': None",
+    "place_api_result": {
+      "name": "Bungama",
+      "formatted_address": "Bungama SA 5540, Australia",
+      "lat": -33.1965843,
+      "lng": 138.0682053,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Bungama Solar Farm (stage 3)' and 'Bungama': 100.0"
+  },
+  {
+    "facility": "Fulham Solar Farm",
+    "query": "Fulham Solar Farm, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3851': None",
+    "place_api_result": {
+      "name": "Fulham Solar Farm",
+      "formatted_address": "Hopkins Road &, McLarens Rd, Fulham VIC 3851, Australia",
+      "lat": -38.1212824,
+      "lng": 146.9731313,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Fulham Solar Farm' and 'Fulham Solar Farm': 100.0"
+  },
+  {
+    "facility": "Cloudbreak Solar Farm",
+    "query": "Cloudbreak Solar Farm, WA, Australia",
+    "state_match": "State match for 'WA' and 'WA': True",
+    "postcode_match": "Postcode match for 'nan' and '6751': None",
+    "place_api_result": {
+      "name": "Cloudbreak",
+      "formatted_address": "Mulga Downs WA 6751, Australia",
+      "lat": -22.3270529,
+      "lng": 119.3968821,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Cloudbreak Solar Farm' and 'Cloudbreak': 100.0"
+  },
+  {
+    "facility": "Port Latta Wind Farm",
+    "query": "Port Latta Wind Farm, TAS, Australia",
+    "state_match": "State match for 'TAS' and 'TAS': True",
+    "postcode_match": "Postcode match for 'nan' and '7321': None",
+    "place_api_result": {
+      "name": "Port Latta",
+      "formatted_address": "Port Latta TAS 7321, Australia",
+      "lat": -40.8541918,
+      "lng": 145.3808967,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Port Latta Wind Farm' and 'Port Latta': 100.0"
+  },
+  {
+    "facility": "Wandoan South Solar Farm (Stage 2)",
+    "query": "Wandoan South Solar Farm (Stage 2), QLD, Australia",
+    "state_match": "State match for 'QLD' and 'QLD': True",
+    "postcode_match": "Postcode match for 'nan' and '4419': None",
+    "place_api_result": {
+      "name": "Wandoan South Solar Farm Stage 1 - Main Access",
+      "formatted_address": "Woleebee QLD 4419, Australia",
+      "lat": -26.2629642,
+      "lng": 149.772688,
+      "types": [
+        "establishment",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Wandoan South Solar Farm (Stage 2)' and 'Wandoan South Solar Farm Stage 1 - Main Access': 87.93103448275862"
+  },
+  {
+    "facility": "Lancaster Solar Farm",
+    "query": "Lancaster Solar Farm, VIC, Australia",
+    "state_match": "State match for 'VIC' and 'VIC': True",
+    "postcode_match": "Postcode match for 'nan' and '3620': None",
+    "place_api_result": {
+      "name": "Lancaster Solar Farm",
+      "formatted_address": "Lancaster VIC 3620, Australia",
+      "lat": -36.2983221,
+      "lng": 145.1396899,
+      "types": [
+        "establishment",
+        "general_contractor",
+        "point_of_interest"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Lancaster Solar Farm' and 'Lancaster Solar Farm': 100.0"
+  },
+  {
+    "facility": "Mulwala Solar Farm",
+    "query": "Mulwala Solar Farm, NSW, Australia",
+    "state_match": "State match for 'NSW' and 'NSW': True",
+    "postcode_match": "Postcode match for 'nan' and '2647': None",
+    "place_api_result": {
+      "name": "Mulwala",
+      "formatted_address": "Mulwala NSW 2647, Australia",
+      "lat": -35.9864644,
+      "lng": 146.0043042,
+      "types": [
+        "locality",
+        "political"
+      ]
+    },
+    "fuzzy_score": "Fuzzy match score for 'Mulwala Solar Farm' and 'Mulwala': 100.0"
   },
   {
     "facility": "Barnawartha Solar Farm",
