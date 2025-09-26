@@ -85,5 +85,5 @@ GOOGLE_MAPS_API_KEY=your_google_key
 Run the full pipeline from `src/main.py`:
 
 ```bash
-python main.py
+python src/main.py
 ```
