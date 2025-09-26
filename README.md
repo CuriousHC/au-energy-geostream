@@ -73,12 +73,12 @@ Create a `.env` file in the project root with your DB and API settings:
 # Database config
 DB_NAME=comp5339
 DB_USER=postgres
-DB_PASSWORD=`your_password`
+DB_PASSWORD=your_password
 DB_HOST=localhost
 DB_PORT=5433
 
-# API config
-NOMINATIM_USER_AGENT=comp5339-assignment
+# API config (Optional by default using pre-geocoded data)
+ENABLE_GOOGLE_MAPS_API=FALSE  # `TRUE` to enable Google Maps API geocoding
 GOOGLE_MAPS_API_KEY=your_google_key
 ```
 

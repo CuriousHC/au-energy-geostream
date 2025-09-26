@@ -83,7 +83,7 @@ def check_table_exists(table_name):
     finally:
         engine.dispose()
 
-def load_data(dataframe, table_name,  geometry=False):
+def load_data(dataframe, table_name,  geometry=False, cleaned=False):
     """
     Load data into Postgres.
     If geometry=True → convert lat/lon into Point geometry and use to_postgis.
@@ -111,6 +111,14 @@ def load_data(dataframe, table_name,  geometry=False):
                 index=False
                 )
             print(f"[Database] GeoData inserted into table '{table_name}' successfully.")
+        elif cleaned:
+            dataframe.to_sql(
+                table_name,
+                engine,
+                if_exists="replace",
+                index=False
+            )
+            print(f"[Database] Cleaned data inserted into table '{table_name}' successfully.")
         else:
             dataframe.to_sql(
                 table_name,
