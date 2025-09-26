@@ -298,22 +298,3 @@ def union_tables (tables, key_columns, unique):
     union_table.insert(0, 'facility_id', range(1, len(union_table) + 1))
     print(f"Completed unioning tables.")
     return union_table
-
-# Example usage of the functions
-# df = union_tables(
-#     tables=[
-#         pd.read_csv("data/cleaned/ng.csv"),
-#         pd.read_csv("data/facilities_2.csv"),
-#         pd.read_csv("data/facilities_3.csv")
-#     ],
-#     key_columns={
-#         "facility": ["facility", "name", "facility_name"],
-#         "state": ["state", "region"],
-#         "postcode": ["postcode", "postal_code", "zip"],
-#         "country": ["country"],
-#         "reporting_year_end": ["reporting_year_end", "year"]
-#     },
-#     unique=["facility", "state", "postcode"]
-# )
-# geocoded_df = geocode_facilities(df)
-# geocoded_df.to_csv("src/facilities_geocoded_sample.txt", index=False)
