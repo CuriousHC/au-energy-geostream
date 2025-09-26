@@ -21,6 +21,7 @@ import os
 import requests
 import json
 from datetime import datetime
+from urllib.parse import urljoin
 
 
 def fetch_nger():
@@ -144,7 +145,37 @@ def fetch_nger_api_id():
 
     print(f"Extracted NGER Schemes with Year Ranges and saved to {output_file}")
 
+def fetch_renewables_urls_webscrape(url: str, substring: str) -> list[str]:
+    """
+    Scrapes a web page and returns a list of all absolute URLs whose href
+    contains the specified substring and ends with 'accredited', 'committed', or 'probable'.
 
+    Parameters:
+        url (str): The URL of the web page to scrape.
+        substring (str): The substring to search for within the href.
+
+    Returns:
+        list[str]: A list of absolute URLs for all matching links found.
+    """
+    try:
+        response = requests.get(url, timeout=10)
+        response.raise_for_status()
+
+        soup = BeautifulSoup(response.content, 'html.parser')
+        
+        # Define the allowed endings
+        endings = ['accredited', 'committed', 'probable']
+
+        # Find all <a> tags whose href contains the substring and ends with one of the specified endings
+        matching_links = soup.find_all('a', href=lambda href: href and substring in href and any(href.endswith(e) for e in endings))
+        
+        absolute_urls = [urljoin(url, link.get('href')) for link in matching_links]
+        return absolute_urls
+
+    except requests.exceptions.RequestException as e:
+        print(f"An error occurred while fetching the URL: {e}")
+        return []
+    
 def fetch_renewables():
     """
     Fetch renewable power stations data and save them as CSV files.
@@ -154,23 +185,53 @@ def fetch_renewables():
     Arguments: None 
     Returns: None
     """
+
     # Direct CSV downloads for committed, approved, and probable power stations
     renewables_data_folder= "data/raw/renewables"
-    base_url = "https://cer.gov.au" # found through inspection of the webpage
-    files = {
-        "committed_power_stations.csv": "/document/power-stations-and-projects-committed",
-        "approved_power_stations.csv": "/document/power-stations-and-projects-accredited",
-        "probable_power_stations.csv": "/document/power-stations-and-projects-probable"
-    }
-  
-    for filename, path in files.items():
-        url = base_url + path
-        resp = requests.get(url)
-        resp.raise_for_status()
-        with open(os.path.join(renewables_data_folder, filename), "wb") as f:
-            f.write(resp.content)
-        print(f"[Renewables] Saved {filename}")
 
+    # Fetch all relevant document links
+    absolute_urls = fetch_renewables_urls_webscrape(
+        url="https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data",
+        substring="/document/"
+    )
+
+    if not absolute_urls:
+        print("[Renewables] Error: Could not find any download URLs. The website structure may have changed or requires JavaScript.")
+        return
+
+    # Define a mapping from URL keyword to filename
+    file_mapping = {
+        "accredited": "approved_power_stations.csv",
+        "committed": "committed_power_stations.csv",
+        "probable": "probable_power_stations.csv"
+    }
+
+    # Loop through the scraped URLs and download each one
+    for url in absolute_urls:
+        filename = None
+        # Determine the correct filename based on the URL content
+        for keyword, name in file_mapping.items():
+            if keyword in url:
+                filename = name
+                break
+        
+        if not filename:
+            print(f"[Renewables] Warning: Skipping unknown URL: {url}")
+            continue
+
+        try:
+            # Download the file from the absolute URL
+            resp = requests.get(url)
+            resp.raise_for_status()
+            
+            # Save the file
+            output_path = os.path.join(renewables_data_folder, filename)
+            with open(output_path, "wb") as f:
+                f.write(resp.content)
+            print(f"[Renewables] Saved {filename}.")
+
+        except requests.exceptions.RequestException as e:
+            print(f"[Renewables] Error downloading {url}: {e}")
 
 def fetch_abs(dataset="population and people"):
     """
