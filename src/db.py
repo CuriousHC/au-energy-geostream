@@ -102,7 +102,7 @@ def load_data(dataframe, table_name,  geometry=False, cleaned=False):
             gdf = geographical_points(dataframe)
 
             # Drop the original lat/lon, postcode columns to avoid redundancy
-            gdf = gdf.drop(columns=["postcode", "lat", "lon"])
+            gdf = gdf.drop(columns=["postcode", "lat", "lon", "confidence_score"])
 
             gdf.to_postgis(
                 name=table_name,

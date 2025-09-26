@@ -81,6 +81,10 @@ def transform_nger(df_nger, df_facilities):
     facilities = df_facilities.copy()
     operating_ids = nger["facility_id"].dropna().unique()
     facilities["operating"] = facilities["facility_id"].isin(operating_ids) # If facility_id is in NGER → True. If not → False.
+    # Set lat/lon to None where confidence_score <= 65
+    mask = facilities["confidence_score"] <= 65
+    facilities.loc[mask, "lat"] = None
+    facilities.loc[mask, "lon"] = None
 
     return entities, nger, facilities
 

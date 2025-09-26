@@ -1,1198 +1,1198 @@
-facility_id,facility,state,postcode,fuel_source,lat,lon
-1,Yatpool Solar Farm,VIC,,Solar,-34.3943523,142.1846235
-2,Newport Power Station,VIC,,Gas,-37.8411815,144.8944409
-3,Finley Solar Farm,NSW,,Solar,-35.64421,145.5086444
-4,Exmouth Power Station,WA,,Gas,-21.9464819,114.1249463
-5,Columboola Solar Farm Hold Co,QLD,,Solar,-26.6734642,150.338875
-6,Essential Energy Generation Facility - Broken Hill Gas Turbine,NSW,,Diesel,-31.9595859,141.4608138
-7,Yallourn Power Station,VIC,,Brown Coal,-38.1814386,146.3479385
-8,Virtual Power Plant,VIC,,Solar,-36.9847807,143.3906074
-9,Tallawarra Power Station,NSW,,Gas,-34.5248325,150.8065789
-10,Mt Piper Power Station,NSW,,Black Coal,-33.358008,150.0320006
-11,Oakey 2 Solar Farm,QLD,,Solar,-27.4441771,151.722869
-12,Jeeralang Power Station,VIC,,Gas,-38.3670385,146.4391023
-13,Hallett Power Station,SA,,Gas,-33.3522796,138.7536186
-14,Energyaustralia Virtual Power Plant (Ea Vpp),VIC,,Battery,-37.8205666,144.9515086
-15,York Island,QLD,,Diesel,-9.7516447,143.4081551
-16,Yam Island,QLD,,Diesel,-9.9029808,142.775032
-17,Windorah Remote Generation,QLD,,Diesel,-25.4225397,142.6559128
-18,Water Gardens Shopping Centre Solar Farm,VIC,,Solar,-37.6995475,144.7773828
-19,Solomon Power Station,WA,,Gas,-22.1129862,117.8827311
-20,Jemalong Pv Asset As Trustee For The Jemalong Pv Asset Trust,NSW,,Solar,-33.4071807,147.7234587
-21,Remount Renewable Energy Facility,TAS,,Landfill Gas,-41.4050508,147.1470277
-22,Hawkesdale Windfarm,VIC,,Wind,-38.148008,142.360925
-23,Wyangala B,NSW,,Hydro,-33.9625881,148.9543394
-24,Wyangala A,NSW,,Hydro,-33.9625881,148.9543394
-25,Hughenden Solar Farm,QLD,,Solar,-20.8547938,144.186048
-26,Goonumbla Solar Farm,NSW,,Solar,-33.1064126,148.0992738
-27,Parkeston Power Station,WA,,Gas,-30.7269451,121.4974951
-28,Ryans Corner Windfarm,VIC,,Wind,-38.2711563,142.1400299
-29,Queanbeyan Battery Energy Storage System,ACT,,Battery,-35.18744950000001,149.132684
-30,Cunderdin Solarbess,WA,,Solar,-31.6274639,117.2328498
-31,Kidston Solar One - Solar Qld,QLD,,Solar,-18.889097,144.138785
-32,Crookwell 3 Windfarm,NSW,,Wind,-34.4579714,149.4702764
-33,Crookwell 2 Wind Farm,NSW,,Wind,-34.5411791,149.5954639
-34,Berrybank Wind Farm,VIC,,Wind,-37.9779902,143.4885877
-35,Berrybank 2 Wind Farm,VIC,,Wind,-37.9779902,143.4885877
-36,Millmerran Power Station (Facility),QLD,,Black Coal,-27.963336,151.2767745
-37,Wemen Solar Farm,VIC,,Solar,-34.8025762,142.5444133
-38,Clermont Solar Farm,QLD,,Solar,-22.8284634,147.5887637
-39,Wasaga Remote Generation,QLD,,Diesel,-10.5925609,142.249371
-40,Warraber Island Remote Generation,QLD,,Diesel,-10.2082232,142.8245693
-41,Thursday Island Remote Generation,QLD,,Diesel,-10.5802361,142.2210964
-42,Birdsville Remote Generation,QLD,,Diesel,-25.898242,139.3534879
-43,Dauan Island Remote Generation,QLD,,Diesel,-9.4201831,142.5345281
-44,Darnley Island Remote Generation,QLD,,Diesel,-9.5974691,143.7614205
-45,Coen Remote Generation,QLD,,Diesel,-13.945214,143.198799
-46,Camooweal Remote Generation,QLD,,Diesel,-19.9214739,138.1200749
-47,Burketown Remote Generation,QLD,,Diesel,-17.7422259,139.5479392
-48,Boulia Remote Generation,QLD,,Diesel,-22.9110493,139.9118532
-49,Boigu Island Remote Generation,QLD,,Diesel,-9.2740531,142.223094
-50,Bedourie Remote Generation,QLD,,Diesel,-24.5351302,139.5678767
-51,Stephen Island Remote Generation,QLD,,Diesel,-9.5078041,143.5459797
-52,Barcaldine Power Station Facility,QLD,,Gas,-23.5523795,145.3140957
-53,Bamaga Remote Generation,QLD,,Diesel,-10.892344,142.3871554
-54,Badu Island Remote Generation,QLD,,Diesel,-10.116416,142.1275481
-55,Aurukun Remote Generation,QLD,,Diesel,-13.3550159,141.728558
-56,Warmun Facility,WA,,Diesel,-17.029704,128.2108177
-57,Leonora Facility,WA,,Gas,-28.8815658,121.3308768
-58,Djarindjin Facility,WA,,Diesel,-16.514329,122.895699
-59,Domain Shopping Centre Solar Farm,QLD,,Solar,-22.575197,144.0847926
-60,Doomadgee Remote Generation,QLD,,Diesel,-17.9399667,138.8292283
-61,Energy Impact - Bromelton Peak Generation Plant - Facility,QLD,,Diesel,-27.981644,152.9673844
-62,Energy Impact - Generation - Facility,QLD,,Diesel,-22.575197,144.0847926
-63,Sabai Island Remote Generation,QLD,,Diesel,-9.37806,142.6219811
-64,Robina Shopping Centre Solar Farm,QLD,,Solar,-28.073177,153.3777443
-65,Pormpuraaw,QLD,,Diesel,-14.8999292,141.6190745
-66,Palm Island Remote Generation,QLD,,Diesel,-18.7344761,146.579811
-67,Murray Island Remote Generation,QLD,,Diesel,-9.9146646,144.0410985
-68,Mapoon Remote Generation,QLD,,Diesel,-12.0236898,141.9047365
-69,Mabuig Island Remote Generation,QLD,,Diesel,-9.9553248,142.1832671
-70,Logan Hyperdome Solar Farm,QLD,,Solar,-27.658892,153.1716019
-71,Lockhart River Remote Generation,QLD,,Diesel,-12.7860548,143.3418664
-72,Kubin Island Remote Generation,QLD,,Diesel,-10.170563,142.254972
-73,Kowanyama Remote Generation,QLD,,Diesel,-15.4748788,141.7452429
-74,Jundah Remote Generation,QLD,,Diesel,-24.8316136,143.0589714
-75,Hammond Island,QLD,,Diesel,-10.5585847,142.2071605
-76,Gununa Remote Generation,QLD,,Diesel,-16.6665486,139.1839483
-77,Grand Central Shopping Centre Solar Farm,QLD,,Solar,-27.5615522,151.950838
-78,Hydro Power Station - Bastyan,TAS,,Hydro,-41.7360047,145.5318835
-79,Hydro Power Station - Butlers Gorge Inc Nieterana,TAS,,Hydro,-42.2668876,146.2618396
-80,Hydro Power Station - Catagunya,TAS,,Hydro,-42.4523344,146.5978522
-81,Dakabin Lfge Station,QLD,,Landfill Gas,-27.2267702,152.9825314
-82,Albury Renewable Energy Facility,NSW,,Landfill Gas,-36.0751193,146.9094852
-83,Lincoln Gap Wind Farm Operations,SA,,Wind,-32.5645092,137.5571192
-84,Lilyvale Solar Farm,QLD,,Solar,-23.0872727,148.4384307
-85,Emerald Solar Park,QLD,,Solar,-23.51,148.1299999
-86,Willawong Lfge Station,QLD,,Landfill Gas,-27.594427,153.0047886
-87,Mugga Lane Lfge Station,ACT,,Landfill Gas,-35.3739879,149.1324352
-88,Maryborough Lfge Station,QLD,,Landfill Gas,-25.5384947,152.7034191
-89,Caboolture Lfge Station,QLD,,Landfill Gas,-27.0849748,152.9515862
-90,Ross River Solar Farm,QLD,,Solar,-19.4130191,146.7207946
-91,Bunya Lfge Station,QLD,,Landfill Gas,-27.3741845,152.9304003
-92,Benaraby Lfge Station,QLD,,Landfill Gas,-24.0019387,151.3295843
-93,Tamala Park Lfg Power Station,WA,,Landfill Gas,-31.7077611,115.7266133
-94,Red Hill Lfg Power Station,WA,,Landfill Gas,-31.8548072,116.0538776
-95,Kalamunda Power Station,WA,,Diesel,-31.9733275,116.0604722
-96,Lal Lal Wind Farm,VIC,,Wind,-37.6307776,144.0237521
-97,Bannerton Solar Farm,VIC,,Solar,-34.7507932,142.8038385
-98,Albury Solar Facility,NSW,,Solar,-36.0751193,146.9094852
-99,Awaba Renewable Energy Facility,NSW,,Landfill Gas,-33.0086146,151.5475816
-100,Ballarat Renewable Energy Facility,VIC,,Landfill Gas,-37.5621587,143.8502556
-101,Bendigo Renewable Energy Facility,VIC,,Landfill Gas,-36.75961960000001,144.2785764
-102,Raymond Terrace Renewable Energy Facility,NSW,,Landfill Gas,-32.7573408,151.748173
-103,Newcastle Renewable Energy Facility,NSW,,Landfill Gas,-32.9282712,151.7816802
-104,Nawma Solar Facility,SA,,Solar,-34.7383029,138.6355222
-105,Nawma Renewable Energy Facility,SA,,Landfill Gas,-34.7383029,138.6355222
-106,Mornington Peninsula Renewable Energy Facility,VIC,,Landfill Gas,-38.2854053,145.093449
-107,Mc Robies Gully Renewable Energy Facility,TAS,,Landfill Gas,-42.0409059,146.8087322
-108,Ipswich Renewable Energy Facility,QLD,,Landfill Gas,-27.614614,152.7608421
-109,Henderson Renewable Energy Facility,WA,,Landfill Gas,-32.1544818,115.7752419
-110,Hampton Park Renewable Energy Facility,VIC,,Landfill Gas,-38.032286,145.2678469
-111,Glenorchy Renewable Energy Facility,TAS,,Gas,-42.833056,147.275833
-112,Eastern Creek 2 Renewable Energy Facility,NSW,,Landfill Gas,-33.8102184,150.85064
-113,Drysdale Renewable Energy Facility,VIC,,Landfill Gas,-38.1728207,144.5708508
-114,Darwin Renewable Energy Facility,NT,,Landfill Gas,-12.4637333,130.8444446
-115,Copping Renewable Energy Facility,TAS,,Landfill Gas,-42.8198042,147.8013593
-116,Caloundra Renewable Energy Facility,QLD,,Landfill Gas,-26.8043999,153.1254643
-117,Kennedy Energy Park,QLD,,Wind,-20.8740458,144.4128001
-118,Woodlawn Wind Farm,NSW,,Wind,-35.1878364,149.524134
-119,Hydro Power Station - Cethana,TAS,,Hydro,-41.4798866,146.147545
-120,Hydro Power Station - Lemonthyme,TAS,,Hydro,-42.0409059,146.8087322
-121,Hydro Power Station - Reece,TAS,,Hydro,-42.0409059,146.8087322
-122,Hydro Power Station - Poatina,TAS,,Hydro,-41.7958243,146.9610493
-123,Hydro Power Station - Parangana,TAS,,Hydro,-41.630016,146.2200452
-124,Hydro Power Station - Paloona,TAS,,Hydro,-41.2581401,146.2699943
-125,Hydro Power Station - Meadowbank,TAS,,Hydro,-42.6362629,146.8488872
-126,Hydro Power Station - Mackintosh,TAS,,Hydro,-42.0409059,146.8087322
-127,Hydro Power Station - Liapootah,TAS,,Hydro,-42.3182578,146.4726908
-128,Hydro Power Station - Lake Margaret Upper,TAS,,Hydro,-42.0039252,145.5442864
-129,Smithfield Gas Turbine,NSW,,Gas,-33.8535722,150.9406861
-130,Hydro Power Station - Lake Margaret Lower,TAS,,Hydro,-42.0039252,145.5442864
-131,Hydro Power Station - Lake Echo,TAS,,Hydro,-42.1581419,146.6456158
-132,Hydro Power Station - John Butters,TAS,,Hydro,-42.1548711,145.5345778
-133,Hydro Power Station - Gordon,TAS,,Hydro,-43.26312830000001,147.2389971
-134,Hydro Power Station - Fisher & Rowallan,TAS,,Hydro,-42.0409059,146.8087322
-135,Hydro Power Station - Devils Gate,TAS,,Hydro,-42.0409059,146.8087322
-136,Hydro Power Station - Cluny,TAS,,Hydro,-42.0409059,146.8087322
-137,Hydro Power Station - Repulse,TAS,,Hydro,-42.0409059,146.8087322
-138,Hydro Power Station - Tarraleah,TAS,,Hydro,-42.301225,146.4503471
-139,Hydro Power Station - Tods Corner,TAS,,Hydro,-41.9695227,146.796318
-140,Hydro Power Station - Trevallyn,TAS,,Hydro,-41.42252269999999,147.1121213
-141,Parep Wind,SA,,Wind,-32.5565655,137.8642145
-142,Lake Bonney Stage 12 & 3 Wind Farm,SA,,Wind,-34.2212234,140.4463218
-143,Lake Bonney Bess,SA,,Battery,-34.2212234,140.4463218
-144,Capital Wind Farm,NSW,,Wind,-35.1878487,149.5241353
-145,Bolivar Power Station,SA,,Gas,-34.7772551,138.5826136
-146,Bodangora Wind Farm,NSW,,Wind,-32.4071283,149.04133
-147,Avonlie Solar Farm,NSW,,Solar,-34.9189567,146.609497
-148,Alinta Wind Farm,WA,,Wind,-28.9024923,114.8927165
-149,Power Station - Tamar Valley,TAS,,Gas,-41.2179383,146.912786
-150,Power Station - King Island,TAS,,Diesel,-39.87534770000001,143.9370758
-151,Power Station - Flinders Island,TAS,,Wind,-39.9836386,148.052689
-152,Hydro Power Station - Wilmot,TAS,,Hydro,-41.388836,146.1772087
-153,Hydro Power Station - Wayatinah,TAS,,Hydro,-42.3886455,146.4997426
-154,Hydro Power Station - Tungatinah,TAS,,Hydro,-42.2967833,146.4566074
-155,Hydro Power Station - Tribute,TAS,,Hydro,-42.0409059,146.8087322
-156,Coober Pedy Facility,SA,,Wind,-29.013516,134.7544219
-157,Bidyadanga Facility,WA,,Diesel,-18.6847951,121.7798344
-158,Beagle Bay Facility,WA,,Diesel,-16.9830116,122.6651831
-159,Darling Downs Solar Farm,QLD,,Solar,-27.5299906,150.5820676
-160,Braemar 2 Power Station,QLD,,Coal Seam Methane,-27.113373,150.9055138
-161,Port Hedland Power Station,WA,,Gas,-20.4280016,118.5502998
-162,Newman Power Station,WA,,Gas,-23.3439244,119.7090905
-163,Emu Downs Wind Farm,WA,,Wind,-30.4756515,115.381241
-164,Emu Downs Solar Farm,WA,,Solar,-30.48468,115.415795
-165,Dugald River Solar Farm,QLD,,Solar,-20.24069088855991,140.1855036398917
-166,Diamantina Power Station,QLD,,Gas,-20.7830295,139.4829711
-167,Badgingarra Wind Farm,WA,,Wind,-30.3988319,115.5547078
-168,Alinta Pinjarra Generation Facility,WA,,Gas,-32.6298522,115.8734939
-169,Badgingarra Solar Farm,WA,,Solar,-30.4616528,115.3462526
-170,Molong Solar Farm,NSW,,Solar,-33.0896944,148.9124849
-171,Hillston Sun Farm,NSW,,Solar,-33.519282,145.5288354
-172,Yandin Wind Farm,WA,,Wind,-30.7682763,115.6429709
-173,Wagerup Power Station,WA,,Gas,-32.9169481,115.9171125
-174,Loy Yang B Power Station,VIC,,Brown Coal,-38.2567843,146.5860271
-175,Braemar Power Station,QLD,,Coal Seam Methane,-27.113373,150.9055138
-176,Karratha Power Station,WA,,Gas,-20.7336955,116.8447057
-177,Osborne Facility,SA,,Gas,-34.7963003,138.5015491
-178,Childers Solar Farm,QLD,,Solar,-25.3000679,152.4048832
-179,Susan River Solar Farm,QLD,,Solar,-25.4150161,152.7482407
-180,Bluewaters Power 1,WA,,Black Coal,-31.9535601,115.8517887
-181,Yarnima Power Station,WA,,Gas,-23.3435575,119.7109647
-182,Newtricity Developments Biala,NSW,,Wind,-34.6217632,149.2364477
-183,New Gullen Range Wind Farm,NSW,,Wind,-34.6149361,149.4595745
-184,Gullen Solar,NSW,,Solar,-34.605567,149.4626469
-185,Warradarge Wind Farm,WA,,Wind,-29.9385054,115.5336716
-186,Manildra Solar Farm,NSW,,Solar,-33.1854769,148.689159
-187,Beryl Solar Farm,NSW,,Solar,-32.3580309,149.4680762
-188,Bald Hills Wind Farm,VIC,,Wind,-38.7478299,145.9494813
-189,Facility,VIC,,Wind,-36.9847807,143.3906074
-190,Nevertire Solar Farm,NSW,,Solar,-31.8298168,147.7076416
-191,Kiata Wind Farm,VIC,,Wind,-36.3976929,141.7468272
-192,Karadoc Solar Farm,VIC,,Solar,-34.4161986,142.2521812
-193,The Hayman Solar Farm Trust,QLD,,Solar,-20.4875155,147.7447776
-194,The Daydream Solar Farm Trust,QLD,,Solar,-22.575197,144.0847926
-195,Bairnsdale Power Station,VIC,,Gas,-37.8428384,147.563966
-196,Yarrawonga Hydro,VIC,,Hydro,-36.0260723,146.0003241
-197,Callide B Power Station,QLD,,Black Coal,-24.2927187,150.4933758
-198,Barker Inlet Power Station,SA,,Gas,-34.8043219,138.5249106
-199,Copeton Hydro,NSW,,Hydro,-29.8861564,150.8934134
-200,Coopers Gap Wind Farm,QLD,,Wind,-26.732897,151.4721505
-201,Clover Hydro,VIC,,Hydro,-36.9847807,143.3906074
-202,Burrendong Hydro,NSW,,Hydro,-32.6801776,149.1386215
-203,Broken Hill Solar Plant,NSW,,Solar,-31.9810692,141.3900911
-204,Bogong Power Station,VIC,,Hydro,-36.8057885,147.2281158
-205,Bayswater Power Station,NSW,,Black Coal,-32.3838413,150.9522752
-206,Banimboola Hydro,VIC,,Hydro,-36.5335771,147.4603458
-207,West Kiewa Hydro,VIC,,Hydro,-36.76676391224942,147.1703968224731
-208,Adani Rugby Run Solar Farm,QLD,,Solar,-22.1440625,147.9142556
-209,New England Solar Farm,NSW,,Solar,-31.2532183,146.921099
-210,Waubra Wind Farm,VIC,,Wind,-37.3946388,143.6386011
-211,Mt Gellibrand Wind Farm,VIC,,Wind,-38.2579656,143.7995697
-212,Mortlake South Wind Farm,VIC,,Wind,-38.1273837,142.8574093
-213,Gunning Wind Farm,NSW,,Wind,-34.6905625,149.4270092
-214,Cathedral Rocks Wind Farm,SA,,Wind,-34.8650514,135.5967417
-215,Dartmouth Hydro,VIC,,Hydro,-36.5324694,147.4961766
-216,Eildon Hydro,VIC,,Hydro,-37.2341601,145.9083365
-217,Glenbawn Hydro,NSW,,Hydro,-32.1080329,150.985732
-218,Hallett (Stage 1) Wind Farm,SA,,Wind,-33.4113253,138.8927621
-219,Wattle Point Wind Farm,SA,,Wind,-35.1117422,137.7212617
-220,Torrens Island Power Station,SA,,Gas,-34.8066718,138.5232577
-221,Somerton Power Station,VIC,,Gas,-37.6314781,144.9529872
-222,Silverton Wind Farm,NSW,,Wind,-31.8845633,141.222982
-223,Rubicon Hydro Scheme,VIC,,Hydro,-37.32715779999999,145.8605406
-224,Pindari Hydro,NSW,,Hydro,-31.2532183,146.921099
-225,Oaklands Hill Wind Farm,VIC,,Wind,-37.683252,142.551115
-226,Nyngan Solar Plant,NSW,,Solar,-31.5662057,147.0707349
-227,Mckay Creek Hydro,VIC,,Hydro,-36.8584393,147.2349767
-228,Macarthur Wind Farm,VIC,,Wind,-38.0490795,142.1915163
-229,Loy Yang Power Station And Mine,VIC,,Brown Coal,-38.2537069,146.5756631
-230,Kwinana Swift Power Station,WA,,Gas,-32.2320792,115.7787256
-231,Hallett (Stage 5) Wind Farm,SA,,Wind,-33.4113253,138.8927621
-232,Hallett (Stage 4) Wind Farm,SA,,Wind,-33.4113253,138.8927621
-233,Hallett (Stage 2) Wind Farm,SA,,Wind,-33.4113253,138.8927621
-234,Bluewaters Power 2,WA,,Black Coal,-31.9535601,115.8517887
-235,Callide C Power Station,QLD,,Black Coal,-24.2927187,150.4933758
-236,Ardyaloon Facility,WA,,Diesel,-16.4469782,123.0597129
-237,Pine Creek A Power Station,NT,,Gas,-13.8226918,131.8344229
-238,Grosvenor 2 Wcmg Power Station,QLD,,Waste Coal Mine Gas,-25.4280672,151.1771816
-239,Grosvenor 1 Wcmg Power Station,QLD,,Waste Coal Mine Gas,-25.4280672,151.1771816
-240,Looma Ngd Power Station,WA,,Diesel,-18.0398016,124.1493803
-241,Halls Creek Lng Power Station,WA,,Gas,-18.2229842,127.6701399
-242,Fitzroy Crossing Lng Power Station,WA,,Gas,-18.19797,125.5670892
-243,Derby Lng Power Station,WA,,Gas,-17.309288,123.6401839
-244,Broome Lng Power Station,WA,,Gas,-17.96182,122.236998
-245,Mcarthur River Power Station,NT,,Gas,-16.11427123151219,136.3288903783971
-246,Browns Plains Lfg Power Station,QLD,,Landfill Gas,-27.6624358,153.0527734
-247,Springvale Lfg Power Station,VIC,,Landfill Gas,-37.9487211,145.1529433
-248,Corio Lfg Power Station,VIC,,Landfill Gas,-38.0741708,144.3585808
-249,Clayton Lfg Power Station,VIC,,Landfill Gas,-37.9145479,145.127492
-250,Brooklyn Lfg Power Station,VIC,,Landfill Gas,-37.8173492,144.8465361
-251,Broadmeadows Lfg Power Station,VIC,,Landfill Gas,-37.6858788,144.9246674
-252,Berwick Lfg Power Station,VIC,,Landfill Gas,-38.0309443,145.3437469
-253,Wingfield 2 Lfg Power Station,SA,,Landfill Gas,-34.8413535,138.54613
-254,Moranbah North Cmm Power Station,QLD,,Waste Coal Mine Gas,-21.8853292,147.9657585
-255,Alkimos Beach Community Battery,WA,,Battery,-31.6283614,115.69034
-256,Bremer Bay Wind Diesel Power Station,WA,,Wind,-34.3928168,119.378766
-257,Cockburn Power Station,WA,,Gas,-32.2003779,115.7740725
-258,Cohuna Solar Farm,VIC,,Solar,-35.8806392,144.2214594
-259,Bungala Two Solar Farm,SA,,Solar,-35.44673379682987,138.3113974590745
-260,Bungala One Solar Farm,SA,,Solar,-32.4157497,137.8486525
-261,Ravensthorpe Power Station,WA,,Diesel,-33.5817351,120.0470727
-262,Vpp4S,WA,,Battery,-27.6728168,121.6283098
-263,Pinjar Gas Turbine Station,WA,,Gas,-31.62058739999999,115.8208094
-264,Mungarra Gas Turbine Station,WA,,Gas,-22.6849341,117.7945579
-265,Muja Power Station,WA,,Black Coal,-33.446204,116.3065633
-266,Kwinana Power Station,WA,,Gas,-32.2002686,115.7759049
-267,Kwinana Battery Energy Storage Site,WA,,Battery,-32.1982443,115.7785157
-268,Kalgoorlie Gas Turbine Station,WA,,Gas,-30.749,121.466
-269,Kalbarri Wind Farm,WA,,Wind,-27.8983075,114.1945476
-270,Hopetoun Wind Diesel Power Station,WA,,Diesel,-33.9216173,120.1350156
-271,Coral Bay Wind Diesel Power Station,WA,,Diesel,-23.1422976,113.7723112
-272,Collie Power Station,WA,,Black Coal,-33.341898,116.2622544
-273,Wingfield 1 Lfg Power Station,SA,,Landfill Gas,-34.8413535,138.54613
-274,Lucas Heights 2 Lfg Power Station,NSW,,Landfill Gas,-34.0506403,150.9872444
-275,Chinchilla Bess,QLD,,Battery,-26.7458787,150.6271468
-276,Clare Solar Farm,QLD,,Solar,-19.8396942,147.2103537
-277,Royalla Solar Farm,ACT,,Solar,-35.4897929,149.1430018
-278,Collgar Wind Farm,WA,,Wind,-31.9509006,115.8496117
-279,Cullerin Range Wind Farm,NSW,,Wind,-34.8180225,149.399069
-280,Wivenhoe Power Station,QLD,,Hydro,-22.575197,144.0847926
-281,Swanbank E Power Station,QLD,,Gas,-27.6541138,152.8165514
-282,Kareeya Power Station,QLD,,Hydro,-17.767023,145.5780181
-283,Barron Gorge Power Station,QLD,,Hydro,-16.8509999,145.6468624
-284,Glenrowan Solar Farm,VIC,,Solar,-36.4734501,146.1763697
-285,Lucas Heights 1 Lfg Power Station,NSW,,Landfill Gas,-34.0506403,150.9872444
-286,Cherry Tree Wind Farm,VIC,,Wind,-37.0820599,145.2761434
-287,White Rock Wind Farm,NSW,,Wind,-29.7624218,151.5447433
-288,Condong Power Plant,NSW,,Wood,-28.3117883,153.4363815
-289,Broadwater Power Plant,NSW,,Wood,-29.0145838,153.4300366
-290,Canunda Wind Farm,SA,,Wind,-37.6613687,140.2531151
-291,Kogan Creek Power Station,QLD,,Black Coal,-26.9146137,150.746994
-292,Dundonnell Wind Farm,VIC,,Wind,-37.8411508,142.8755802
-293,Darlington Point Solar Farm,NSW,,Solar,-34.6473191,146.0357394
-294,Gannawarra Solar Farm,VIC,,Solar,-35.7350558,143.7794624
-295,Gess Projectco,VIC,,Battery,-36.9847807,143.3906074
-296,Jacks Gully Lfg Power Station,NSW,,Landfill Gas,-30.77061538644708,152.4718795408291
-297,Grange Avenue Lfg Power Station,NSW,,Landfill Gas,-33.701442,150.8513512
-298,Eastern Creek Lfg Power Station,NSW,,Landfill Gas,-33.8102184,150.85064
-299,Jabiru Power Station,NT,,Diesel,-12.6532148,132.8532785
-300,German Creek Cmm Power Station,QLD,,Waste Coal Mine Gas,-25.47614107456473,152.8968730508393
-301,Tower Csm Power Station,NSW,,Waste Coal Mine Gas,-31.2532183,146.921099
-302,Appin Csm Power Station,NSW,,Waste Coal Mine Gas,-34.200914,150.7874904
-303,Tahmoor Wcmg Power Station,NSW,,Waste Coal Mine Gas,-34.2246566,150.5929466
-304,Oaky Creek Wcmg Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365
-305,Oaky Creek Ii Wcmg Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365
-306,Glennies Creek Wcmg Power Station,NSW,,Waste Coal Mine Gas,-32.4612156,151.1069328
-307,The Ress 2 Trust,NSW,,Battery,-31.2532183,146.921099
-308,The Ress 1 Trust,NSW,,Battery,-31.2532183,146.921099
-309,The Dpess Trust,NSW,,Battery,-31.2532183,146.921099
-310,Hamilton Solar Farm,NT,,Solar,-19.4914108,132.5509603
-311,Reedy Creek Renewable Energy Facility,QLD,,Landfill Gas,-28.1099597,153.4055706
-312,Coconut Island Remote Generation,QLD,,Diesel,-10.0499406,143.0676416
-313,Rochedale Renewable Energy Facility,QLD,,Landfill Gas,-27.56924,153.1164813
-314,Wyndham Power Station & Distribution Network,WA,,Diesel,-15.4869187,128.1221728
-315,Limondale Solar Farm,NSW,,Solar,-34.7705042,143.5128948
-316,Yarranlea Solar Farm,QLD,,Solar,-27.7240394,151.5311005
-317,Wonthaggi Wind Farm,VIC,,Wind,-38.6073719,145.547975
-318,Yungngora Power Station & Yungngora Distribution Network,WA,,Diesel,-18.5015925,124.8277277
-319,Yiyili Power Station & Distribution Network,WA,,Diesel,-27.6728168,121.6283098
-320,Yandeyarra Power Station & Distribution Network,WA,,Diesel,-21.2836251,118.4015132
-321,Yakanarra Power Station & Distribution Network,WA,,Diesel,-18.6712817,125.2980961
-322,Wurreranginy Power Station & Distribution Network,WA,,Diesel,-17.2754566,128.0508176
-323,Wilga Park Power Station,NSW,,Coal Seam Methane,-30.3634841,149.6771233
-324,Woolah Power Station & Distribution Network,WA,,Diesel,-32.59026,115.7752229
-325,Wirrimanu Power Station & Distribution Network,WA,,Diesel,-20.1433191,127.982559
-326,Wingellina (Irrunytju) Power Station & Distribution Network,WA,,Diesel,-26.066893,128.9305375
-327,Warralong Power Station & Distribution Network,WA,,Diesel,-20.6488601,119.5904529
-328,Warburton Power Station & Distribution Network,WA,,Diesel,-26.1350046,126.5791676
-329,Warakurna Power Station & Distribution Network,WA,,Diesel,-25.0012239,128.287707
-330,Wangkatjungka Power Station & Distribution Network,WA,,Diesel,-18.8837606,125.9274063
-331,Salt Creek Wind Farm,VIC,,Wind,-37.9338859,142.7878918
-332,Sebastopol Solar Farm,NSW,,Solar,-34.602951,147.5548858
-333,Ywf,VIC,,Wind,-36.9847807,143.3906074
-334,Oakey Power Station,QLD,,Gas,-27.4182658,151.6810198
-335,Hez Power Station,NSW,,Gas,-32.8360221,151.4503083
-336,Colongra Power Station,NSW,,Gas,-33.2094402,151.5457289
-337,Angaston Power Station,SA,,Diesel,-34.5035074,139.0228902
-338,Snowtown Wind Farm,SA,,Wind,-33.7140884,138.1408256
-339,Woolnorth Studland Bay Wind Farm,TAS,,Wind,-40.7848399,144.7294621
-340,Woolnorth Bluff Point Wind Farm,TAS,,Wind,-40.7396138,144.6893962
-341,Musselroe Wind Farm,TAS,,Wind,-40.7803916,148.0104827
-342,Newgen Neerabup Power Station,WA,,Gas,-31.6711775,115.801039
-343,Baking Board Solar Farm,QLD,,Solar,-26.7211656,150.5541702
-344,Gangarri Solar Farm,QLD,,Solar,-26.2690166,149.7643865
-345,Vales Point Power Station,NSW,,Black Coal,-33.1620493,151.5407221
-346,Williamsdale Solar Farm,ACT,,Solar,-35.5711406,149.1285092
-347,Swan Hill Solar Farm,VIC,,Solar,-35.3444511,143.5224671
-348,Mount Majura Solar Farm,ACT,,Solar,-35.236124,149.1968059
-349,Maryrorough Solar Farm,QLD,,Solar,-22.575197,144.0847926
-350,Karratha Solar Farm,WA,,Solar,-20.7336955,116.8447057
-351,Wanarn Power Station & Distribution Network,WA,,Diesel,-25.2832476,127.5420315
-352,Wakathuni Power Station & Distribution Network,WA,,Diesel,-22.8677898,117.8312575
-353,Tjuntjuntjara Power Station & Distribution Network,WA,,Diesel,-29.339985,127.097397
-354,Burringurrah Power Station & Distribution Network,WA,,Diesel,-24.6494703,116.9327978
-355,Jigalong Power Station & Distribution Network,WA,,Diesel,-23.3589749,120.781313
-356,Jarlmadangah Power Station & Distribution Network,WA,,Diesel,-18.0120348,124.0089038
-357,Jameson Power Station & Distribution Network,WA,,Diesel,-25.8634431,127.6717073
-358,Gascoyne Junction Power Station & Distribution Network,WA,,Diesel,-25.0497212,115.2097733
-359,Denham Power Station & Denham Distribution Network,WA,,Diesel,-25.9282531,113.5398582
-360,Cosmo Newberry Power Station & Distribution Network,WA,,Diesel,-27.9924254,122.9014324
-361,Carnarvon Power Station & Distribution Network,WA,,Gas,-24.8838363,113.6570584
-362,Blackstone Power Station & Distribution Network,WA,,Diesel,-27.6728168,121.6283098
-363,Ringer Soak Power Station & Distribution Network,WA,,Diesel,-18.7939033,128.6153259
-364,Windy Hill Wind Farm,QLD,,Wind,-17.5945918,145.5313612
-365,Townsville Power Station,QLD,,Coal Seam Methane,-19.20158,146.6183471
-366,Toora Wind Farm,VIC,,Wind,-38.6534438,146.3402295
-367,Starfish Hill Wind Farm,SA,,Wind,-35.5787555,138.1302294
-368,Ratch-Australia Collinsville Solar Pv,QLD,,Solar,-20.5530632,147.8442539
-369,Mount Emerald Wind Farm,QLD,,Wind,-17.1332484,145.3800374
-370,Kemerton Power Station,WA,,Gas,-33.1633786,115.7807467
-371,Kalumburu Power Station & Distribution Network,WA,,Diesel,-14.2917439,126.646165
-372,Karratha Temporary Generation Power Station,WA,,Diesel,-20.7336955,116.8447057
-373,Kiwirrkurra Power Station & Distribution Network,WA,,Diesel,-22.9051872,126.3850706
-374,Kunawarritji Power Station & Distribution Network,WA,,Diesel,-22.3286556,124.7269678
-375,Punmu Power Station & Distribution Network,WA,,Diesel,-22.0439359,123.1213566
-376,Parnngurr Power Station & Distribution Network,WA,,Diesel,-22.8172976,122.5976261
-377,Pandanus Park Power Station & Distribution Network,WA,,Diesel,-17.7361373,123.6585083
-378,Onslow Power Station & Onslow Distribution Network,WA,,Gas,-21.6671744,115.105188
-379,Nullagine Power Station & Nullagine Distribution Network,WA,,Diesel,-21.8864147,120.1080446
-380,Murchison Radio Astronomy Power Station And Distribution Network,WA,,Diesel,-26.7030592,116.6705579
-381,Muludja Power Station & Distribution Network,WA,,Diesel,-18.1598284,125.7608283
-382,Mulan Power Station & Distribution Network,WA,,Diesel,-27.6728168,121.6283098
-383,Mount Margaret Power Station & Distribution Network,WA,,Diesel,-28.8313889,122.1905556
-384,Mindibungu Power Station & Distribution Network,WA,,Diesel,-19.559601,127.664299
-385,Menzies Power Station & Distribution Network,WA,,Diesel,-29.6935942,121.0289555
-386,Marble Bar Power Station & Marble Bar Distribution Network,WA,,Diesel,-21.1713985,119.7441577
-387,Laverton Power Station & Distribution Network,WA,,Diesel,-28.6257407,122.4018661
-388,Kupungarri Power Station & Distribution Network,WA,,Diesel,-16.7160081,125.9272598
-389,Kununurra Power Station & Kununurra Distribution Network,WA,,Diesel,-15.7783483,128.7439001
-390,Laverton North Power Station,VIC,,Gas,-37.8415283,144.787944
-391,Lonsdaleport Stanvac Power Station,SA,,Diesel,-35.1102132,138.4909081
-392,Snowy Hydro Ltd,NSW,,Hydro,-31.2532183,146.921099
-393,Stanhope Solar Project No 4,VIC,,Solar,-36.4481015,144.9822237
-394,Kiamal Solar Farm,VIC,,Solar,-35.0181236,142.3029207
-395,Snowtown Wind Farm Stage 2,SA,,Wind,-33.7140884,138.1408256
-396,Snowtown South Wind Farm,SA,,Wind,-33.7809175,138.2149099
-397,Suntop Solar Farm,NSW,,Solar,-32.5799598,148.8382415
-398,Wunghnu Project,VIC,,Solar,-36.1531794,145.4317883
-399,Stanhope Solar Project,VIC,,Solar,-36.4481015,144.9822237
-400,Stanhope Solar Project No 5,VIC,,Solar,-36.4481015,144.9822237
-401,Stanhope Solar Project No 3,VIC,,Solar,-36.4481015,144.9822237
-402,Girgarre Project,VIC,,Solar,-36.3987738,144.9807442
-403,Stanhope Solar Project No 2,VIC,,Solar,-36.4481015,144.9822237
-404,Numurkah Project,VIC,,Solar,-36.0884314,145.4422436
-405,Numurkah Project No 2,VIC,,Solar,-36.0933163,145.4355487
-406,Katamatite Project,VIC,,Solar,-36.0760805,145.6871835
-407,Greentech 6,VIC,,Solar,-36.9847807,143.3906074
-408,Greentech 5,VIC,,Solar,-36.9847807,143.3906074
-409,Greentech 3,VIC,,Solar,-36.9847807,143.3906074
-410,Kalgoorlie Power Station,WA,,Gas,-30.749,121.466
-411,Kambalda Power Station,WA,,Gas,-31.1919033,121.6740952
-412,Leinster Power Station,WA,,Gas,-27.9160232,120.6991024
-413,Mt Keith Power Station,WA,,Gas,-27.281731,120.501701
-414,Woolooga Sf,QLD,,Solar,-25.989681,152.4022865
-415,Glenrowan West Solar Farm,VIC,,Solar,-36.4881172,146.1454925
-416,Winton Solar Farm,VIC,,Solar,-36.4997641,146.1142323
-417,Willogoleche Wind Farm,SA,,Wind,-33.4495523,138.7973036
-418,Wild Cattle Hill Wind Farm,TAS,,Wind,-42.0409059,146.8087322
-419,White Rock Solar Farm,NSW,,Solar,-29.7632925,151.5524023
-420,West Wyalong Sf,NSW,,Solar,-33.9223568,147.2026202
-421,Weipa Solar Power Station,QLD,,Solar,-12.6492936,141.8469901
-422,Cocos Keeling Islands - West Island Generation,WA,,Diesel,-16.8562618,122.1135665
-423,Cocos Keeling Islands - Home Island Generation,WA,,Diesel,-27.6728168,121.6283098
-424,Rocky Point Sugar Mill Cogeneration,QLD,,Bagasse,-27.7347049,153.327423
-425,Wandoan Solar Farm 1,QLD,,Solar,-26.1216493,149.9609375
-426,Rockingham Renewable Energy Facility,WA,,Landfill Gas,-32.2780969,115.7351399
-427,Tailem Bend 2 Hybrid Renewable Power Station,SA,,Solar,-35.252887,139.4534849
-428,South Hedland Power Station,WA,,Gas,-20.4293262,118.5442718
-429,Greentech 2,VIC,,Solar,-36.9847807,143.3906074
-430,Girgarre Project 2,VIC,,Solar,-36.3987738,144.9807442
-431,Valley Power,VIC,,Gas,-36.9847807,143.3906074
-432,Ord Hydro,WA,,Hydro,-16.1200015,128.738173
-433,Bango Wind Farm,NSW,,Wind,-34.5517015,148.7322235
-434,Yambuk Wind Farm,VIC,,Wind,-38.2991878,142.0269704
-435,Yaloak South Wind Farm,VIC,,Wind,-37.7164742,144.2419466
-436,William Hovell Hydro,VIC,,Hydro,-36.9252158,146.3894175
-437,The Drop Hydro,NSW,,Hydro,-35.7764688,145.7529468
-438,Taralga Wind Farm,NSW,,Wind,-34.4237104,149.8258649
-439,Portland Wind Farms,VIC,,Wind,-38.3644104,141.6251525
-440,Haughton Solar Farm,QLD,,Solar,-19.736582,147.0414676
-441,Echuca Solar Project,VIC,,Solar,-36.1404431,144.7511231
-442,Glenmaggie Hydro,VIC,,Hydro,-37.8758087,146.7174832
-443,Eildon Pondage Hydro,VIC,,Hydro,-37.2425444,145.906002
-444,Dromana Battery Energy Storage System,VIC,,Battery,-38.3361633,144.9740524
-445,Crowlands Wind Farm,VIC,,Wind,-37.1263843,143.1559074
-446,Codrington Wind Farm,VIC,,Wind,-38.2727138,141.9730619
-447,Clements Gap Wind Farm,SA,,Wind,-33.4809608,138.0987163
-448,Challicum Hills Wind Farm,VIC,,Wind,-37.3887311,143.0775131
-449,Boco Rock Wind Farm,NSW,,Wind,-36.5769554,149.125867
-450,Clarke Creek Wind Farm,QLD,,Wind,-22.8504461,149.4532524
-451,Crudine Ridge Wind Farm,NSW,,Wind,-32.8994051,149.6484026
-452,Murra Warra 1 Wind Farm,VIC,,Wind,-36.43748310000001,142.2256038
-453,Gunnedah Solar Farm,NSW,,Solar,-30.9618656,150.3398437
-454,Midlands Power Station,TAS,,Hydro,-42.1543445,147.4038321
-455,Snuggery Power Station,SA,,Diesel,-37.6641762,140.4157615
-456,Port Lincoln Power Station,SA,,Diesel,-34.7226381,135.8597449
-457,Mintaro Power Station,SA,,Gas,-33.9181674,138.7232044
-458,Dry Creek Power Station,SA,,Gas,-34.8474939,138.5818169
-459,Sunraysia Solar Farm,NSW,,Solar,-34.8215156,143.5087952
-460,Merredin Solar Farm,WA,,Solar,-31.5450952,118.2272246
-461,Bomen Solar Farm,NSW,,Solar,-35.0492632,147.4441281
-462,Stockyard Wind Farm,VIC,,Wind,-37.5518417,143.3142547
-463,Tarong Power Stations,QLD,,Black Coal,-26.7813053,151.9144592
-464,Stanwell Power Station,QLD,,Black Coal,-23.5091325,150.3208166
-465,Greenough River Solar Farm,WA,,Solar,-28.9038103,115.1115641
-466,Albany Windfarm,WA,,Wind,-35.0658656,117.7996621
-467,Sapphire Wind Farm,NSW,,Wind,-29.7045538,151.4240714
-468,Collector Wind Farm,NSW,,Wind,-33.839887,151.2083929
-469,Tailem Bend Solar Farm,SA,,Solar,-35.252887,139.4534849
-470,Twwf,VIC,,Wind,-36.9847807,143.3906074
-471,Origin Energy Eraring Battery,NSW,,Battery,-33.0653926,151.5196425
-472,Rye Park Wind Farm,NSW,,Wind,-34.6330637,148.9532541
-473,Waterloo Wind Farm,SA,,Wind,-34.00106030000001,138.9110041
-474,Granville Harbour Wind Farm,TAS,,Wind,-41.8078417,145.0351942
-475,Uranquinty Power Station,NSW,,Gas,-35.1793949,147.2149902
-476,Shoalhaven Scheme,NSW,,Hydro,-35.0810677,150.4892292
-477,Roma Power Station,QLD,,Gas,-26.5771878,148.8400888
-478,Quarantine Power Station,SA,,Gas,-34.7801689,138.5221239
-479,Mt Stuart Power Station,QLD,,Diesel,-19.35,146.7833333
-480,Oakey 1 Solar Farm,QLD,,Solar,-27.4441771,151.722869
-481,Mortlake Power Station,VIC,,Gas,-38.06297259999999,142.6678811
-482,Ladbroke Grove Power Station,SA,,Gas,-37.4567796,140.7829467
-483,La Trobe,VIC,,Gas,-38.255603,146.4719928
-484,Eraring Power Station,NSW,,Black Coal,-33.0653926,151.5196425
-485,Darling Downs Power Station,QLD,,Gas,-27.1164455,150.8954925
-486,Bendigo Solar Park,VIC,,Solar,-36.75961960000001,144.2785764
-487,Ballarat Solar Park,VIC,,Solar,-37.5621587,143.8502556
-488,Burrinjuck Hydro,NSW,,Hydro,-34.9814802,148.6176478
-489,Hume Hydro,NSW,,Hydro,-34.8372594,149.0145631
-490,Keepit Hydro,NSW,,Hydro,-30.8941167,150.5036412
-491,Mt Mercer Wind Farm,VIC,,Wind,-37.8318698,143.8884633
-492,Borroloola Generation,NT,,Diesel,-16.070278,136.307222
-493,Atitjere (Harts Range),NT,,Diesel,-22.985241,134.9315766
-494,Areyonga (Utju),NT,,Diesel,-24.0734509,132.2690068
-495,Aputula (Finke),NT,,Diesel,-25.5821522,134.5779806
-496,Amunturangu (Mount Liebig),NT,,Diesel,-23.2659591,131.2722316
-497,Ampilatwatja (Alparra Ammaroo),NT,,Diesel,-21.6579548,135.2265754
-498,Amanbidgi (Kildurk),NT,,Diesel,-16.1852745,129.6407049
-499,Alpurrurulam (Lake Nash),NT,,Diesel,-20.9841916,137.847666
-500,Snapper Point Power Station,SA,,Gas,-34.764415,138.507737
-501,Yurralyi Maya Power Station,WA,,Gas,-20.7637215,116.7427853
-502,West Angelas Power Station,WA,,Gas,-23.153984,118.7241516
-503,Paraburdoo Power Station,WA,,Gas,-23.223817,117.6136942
-504,Cape Lambert Power Station,WA,,Gas,-27.6728168,121.6283098
-505,Pelican Point Power Station,SA,,Gas,-34.7646862,138.5051512
-506,Mt Millar Wind Farm,SA,,Wind,-30.0002315,136.2091547
-507,Dulacca Wind Farm,QLD,,Wind,-26.6375429,149.8710871
-508,Gladstone Power Station,QLD,,Black Coal,-23.8487488,151.2183353
-509,Bulman,NT,,Diesel,-13.663028,134.3317308
-510,Wyndham Renewable Energy Facility,VIC,,Landfill Gas,-37.9119003,144.6533747
-511,Moorabool Wind Farm,VIC,,Wind,-37.7394582,144.1715885
-512,Metz Solar Farm,NSW,,Solar,-31.2532183,146.921099
-513,Wagga Wagga North Solar Farm,NSW,,Solar,-35.067067,147.4350063
-514,Junee Solar Farm,NSW,,Solar,-34.8111341,147.572842
-515,Corowa Solar Farm,NSW,,Solar,-35.9852523,146.3604583
-516,Wellington Solar Farm,NSW,,Solar,-32.5134503,148.9721397
-517,Wyong Renewable Energy Facility,NSW,,Landfill Gas,-33.2843475,151.4249427
-518,Woy Woy Renewable Energy Facility,NSW,,Landfill Gas,-33.4887953,151.3259426
-519,Kwinana Gas Fired Power Station,WA,,Gas,-32.2320792,115.7787256
-520,Swanbank Renewable Energy Facility,QLD,,Landfill Gas,-27.6646733,152.8205871
-521,Stapylton Renewable Energy Facility,QLD,,Landfill Gas,-27.7295742,153.2388459
-522,South Cardup Renewable Energy Facility,WA,,Landfill Gas,-32.2577875,115.9963935
-523,Shepparton Renewable Energy Facility,VIC,,Landfill Gas,-36.3811027,145.3993137
-524,Seaford Heights Solar Facility,SA,,Solar,-35.1932154,138.4949854
-525,Seaford Heights Renewable Energy Facility,SA,,Landfill Gas,-35.1932154,138.4949854
-526,Pap1,SA,,Solar,-30.0002315,136.2091547
-527,Moorabool South Wind Farm,VIC,,Wind,-38.0666212,144.2921636
-528,Moree Solar Farm,SA,,Solar,-29.56119339999999,149.8624335
-529,Moura Solar Farm Spv,QLD,,Solar,-24.5096478,150.0766799
-530,Mumbida Wind Farm,WA,,Wind,-29.0110631,114.9684225
-531,Western Downs Green Power Hub,QLD,,Solar,-22.575197,144.0847926
-532,Victorian Big Battery,VIC,,Battery,-36.9847807,143.3906074
-533,Parkes Solar Farm,NSW,,Solar,-33.1202708,148.0761678
-534,Numurkah Solar Farm,VIC,,Solar,-36.1596789,145.4738272
-535,Kaban Wind Farm,QLD,,Wind,-17.5216586,145.4123575
-536,Hwf3,SA,,Wind,-30.0002315,136.2091547
-537,Hwf2,SA,,Wind,-30.0002315,136.2091547
-538,Hwf1,SA,,Wind,-30.0002315,136.2091547
-539,Hornsdale Power Reserve,SA,,Battery,-33.085897,138.5183516
-540,Griffith Solar Farm,NSW,,Solar,-34.3134445,146.1164474
-541,Dubbo Solar Hub,NSW,,Solar,-32.2443908,148.614418
-542,Degrussa Solar Project,WA,,Solar,-30.6345323,116.9967707
-543,Coleambally Solar,NSW,,Solar,-34.8041228,145.8796545
-544,Bulgana Green Power Hub,VIC,,Wind,-37.03921589999999,142.9826272
-545,Murra Warra Ii Wind Farm,VIC,,Wind,-36.43748310000001,142.2256038
-546,Bulla Camp,NT,,Diesel,-15.7688748,130.0393456
-547,Wollert Renewable Energy Facility,VIC,,Landfill Gas,-37.6085118,145.0313459
-548,Daly Waters Generation,NT,,Diesel,-16.253333,133.369167
-549,Kings Canyon,NT,,Diesel,-24.2552941,131.5700131
-550,Chepstowe Wind Farm,ACT,,Wind,-37.5883172,143.5017139
-551,Visy Energy - Coolaroo Co-Gen,VIC,,Biofuel,-37.6612312,144.9370304
-552,Yulara Power Station,NT,,Gas,-25.2320231,130.9913732
-553,Weddell Power Station,NT,,Gas,-12.5772143,130.9502033
-554,Tennant Creek Power Station,NT,,Gas,-19.64591,134.1909565
-555,Ron Goodin Power Station,NT,,Gas,-19.4914108,132.5509603
-556,Owen Springs Power Station,NT,,Gas,-23.8632482,133.8253457
-557,Katherine Power Station,NT,,Gas,-14.4584827,132.244431
-558,Umbakumba,NT,,Diesel,-13.8616879,136.8117295
-559,Channel Island Power Station,NT,,Gas,-12.5550166,130.8663184
-560,Yuendumu,NT,,Diesel,-22.2539566,131.7953883
-561,Yarralin,NT,,Diesel,-16.4474276,130.8837408
-562,Wirliyatjarrayi (Willowra),NT,,Diesel,-21.2471627,132.6105377
-563,Wilora (Stirling),NT,,Diesel,-21.7404613,133.7311459
-564,Warruwi (Goulburn Is),NT,,Diesel,-11.6511842,133.3885099
-565,Walungurru (Kintore),NT,,Diesel,-23.2756448,129.3893238
-566,Diapur Wind Farm,ACT,,Wind,-35.4734679,149.0123679
-567,Ferguson Wind Farm,ACT,,Wind,-35.4734679,149.0123679
-568,Maroona Wind Farm,VIC,,Wind,-37.4187499,142.8243398
-569,Mortons Lane Wind Farm,ACT,,Wind,-35.4734679,149.0123679
-570,Msf,SA,,Solar,-30.0002315,136.2091547
-571,Elliot Generation,NT,,Gas,-17.5535633,133.5450973
-572,Yalgoo Town Power Station,WA,,Diesel,-28.3508702,116.7658255
-573,Wiluna Town Power Station,WA,,Diesel,-26.5943011,120.227356
-574,Sandstone Town Power Station,WA,,Diesel,-27.9879426,119.2979738
-575,Norseman Power Station,WA,,Diesel,-32.1976369,121.7789566
-576,Mt Magnet Town Power Station,WA,,Gas,-28.0652329,117.8487476
-577,Meekatharra Town Power Station,WA,,Diesel,-26.5956611,118.4935984
-578,Meekatharra Solar Farm,WA,,Solar,-26.5956611,118.4935984
-579,Esperance Town Power Station,WA,,Gas,-33.8613953,121.8912724
-580,Cue Town Power Station,WA,,Diesel,-27.4245191,117.8969772
-581,Cue Hub,WA,,Battery,-27.4245191,117.8969772
-582,Cardinia,VIC,,Hydro,-38.1461234,145.4246426
-583,Blue Rock,VIC,,Hydro,-40.0582001,147.953158
-584,Condamine Power Station,QLD,,Gas,-26.6681504,150.270009
-585,Wadeye (Port Keats),NT,,Gas,-14.250637,129.549659
-586,Nova Power Station,VIC,,Gas,-36.9847807,143.3906074
-587,Titjikala (Maryvale),NT,,Diesel,-24.674782,134.0764527
-588,Minjilang (Croker Island),NT,,Diesel,-11.1492952,132.5785263
-589,Milingimbi,NT,,Diesel,-12.1029214,134.9186015
-590,Milikapiti (Snake Bay),NT,,Diesel,-11.4227161,130.6530109
-591,Maningrida,NT,,Diesel,-12.0551674,134.2313799
-592,Laramba (Napperby),NT,,Diesel,-22.5372946,132.7712369
-593,Lajamanu (Hooker Creek),NT,,Diesel,-18.3365,130.636993
-594,Kaltukatjara (Docker River),NT,,Diesel,-24.8736576,129.082823
-595,Kalkaringi (Wave Hill),NT,,Diesel,-17.4480442,130.8310031
-596,Imanpa (Mount Ebenezer),NT,,Diesel,-25.1019444,132.5716667
-597,Imangara (Murray Downs),NT,,Diesel,-21.2735001,134.9491643
-598,Ikuntji (Haasts Bluff),NT,,Diesel,-23.4471526,131.8822091
-599,Gunbalanya (Oenpelli),NT,,Diesel,-12.3320023,133.0417802
-600,Engawala (Alcoota),NT,,Diesel,-22.8036906,134.4554661
-601,Gapuwiyak (Lake Evella),NT,,Diesel,-12.5125,135.8025
-602,Eva Valley,NT,,Diesel,-13.1298444,131.0142497
-603,Timber Creek,NT,,Diesel,-15.6458527,130.4668349
-604,Milyakburra (Bickerton Island),NT,,Diesel,-13.7832463,136.1961739
-605,Galiwinku (Elcho Island),NT,,Diesel,-12.0277682,135.5650377
-606,Minyerri (Hodgson Downs),NT,,Diesel,-15.2254373,134.0797815
-607,Peppimenarti,NT,,Diesel,-14.1501858,130.0762599
-608,Ti Tree Generation,NT,,Diesel,-22.1291783,133.4161598
-609,Nauiyu Nambiyu (Daly River),NT,,Diesel,-13.7503914,130.6895874
-610,Tara (Neutral Junction),NT,,Diesel,-21.5114312,133.950626
-611,Robinson River,NT,,Diesel,-16.7579406,136.9838656
-612,Ramingining,NT,,Diesel,-12.3285681,134.9280587
-613,Pirlangimpi (Garden Point),NT,,Diesel,-11.4055918,130.422919
-614,Pidgeon Hole,NT,,Diesel,-16.8148579,131.2196946
-615,Epenarra (Wutunugurra),NT,,Diesel,-20.4626041,135.2512773
-616,Papunya,NT,,Diesel,-23.2053323,131.9112738
-617,Nyirripi (Waite Creek),NT,,Diesel,-22.6499244,130.5524637
-618,Ngukurr (Roper River),NT,,Diesel,-14.733834,134.7322863
-619,Numbulwar (Rose River),NT,,Diesel,-14.2770418,135.7210604
-620,Nguiu (Bathurst Island),NT,,Diesel,-11.7619224,130.6317999
-621,Palumpa,NT,,Diesel,-14.3523927,129.8822501
-622,Orwaitilla (Canteen Creek),NT,,Diesel,-20.6440035,135.587927
-623,Peg Power Station,WA,,Gas,-27.6728168,121.6283098
-624,Kidston Solar One - Solar - Qld,QLD,,Solar,-18.889097,144.138785
-625,Mica Creek Power Station,QLD,,Gas,-20.7784961,139.489875
-626,Barcaldine Remote Community Solar Farm,QLD,,Solar,-23.5559218,145.2882741
-627,Liddell Power Station,NSW,,Black Coal,-32.4115859,150.9970294
-628,Belrose Lfg Power Station,NSW,,Landfill Gas,-33.72828990000001,151.2179132
-629,Lake Argyle Power Station & Lake Argyle Distribution Network,WA,,Hydro,-16.7208378,128.4130625
-630,Moranbah Power Station,QLD,,Coal Seam Methane,-22.0060858,148.0398332
-631,Mackay Gas Turbine,QLD,,Diesel,-21.1446265,149.1589441
-632,Ypf Utilities Production And Supply,WA,,Gas,-27.6728168,121.6283098
-633,Murra Warra Wind Farm,VIC,,Wind,-36.43748310000001,142.2256038
-634,Birkdale Renewable Energy Facility,QLD,,Landfill Gas,-27.4935931,153.2137869
-635,Sims Gillman Solar Facility,SA,,Solar,-34.84037,138.5274611
-636,Mount,NSW,,Gas,-31.2532183,146.921099
-637,Exhibition Street,VIC,,Gas,-37.8116895,144.9704421
-638,Ferguson Wind Farm,VIC,,Wind,-38.6109313,143.1793518
-639,Esperance Power Station,WA,,Gas,-33.8613953,121.8912724
-640,Tods Corner Hydro Power Station,TAS,,Hydro,-41.9695227,146.796318
-641,Kwinana Cogeneration Plant,WA,,Gas,-31.9505048,115.8604867
-642,Iberdola Australia Sagt,SA,,Gas,-30.0002315,136.2091547
-643,Wilmot Hydro Power Station,TAS,,Hydro,-41.388836,146.1772087
-644,Wayatinah Hydro Power Station,TAS,,Hydro,-42.3886455,146.4997426
-645,Tungatinah Hydro Power Station,TAS,,Hydro,-42.2967833,146.4566074
-646,Tribute Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322
-647,Catagunya Hydro Power Station,TAS,,Hydro,-42.4523344,146.5978522
-648,Gordon Hydro Power Station,TAS,,Hydro,-43.26312830000001,147.2389971
-649,Flinders Island Power Station,TAS,,Wind,-40.1163649,148.0288719
-650,Fisher Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322
-651,Devils Gate Hydro Power Station,TAS,,Hydro,-41.3429983,146.2686841
-652,Cluny Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322
-653,Cethana Hydro Power Station,TAS,,Hydro,-41.4798866,146.147545
-654,Butlers Gorge Hydro Power Station,TAS,,Hydro,-42.28059469999999,146.3151456
-655,Trevallyn Hydro Power Station,TAS,,Hydro,-41.43540950000001,147.1197143
-656,Bastyan Hydro Power Station,TAS,,Hydro,-41.7360047,145.5318835
-657,John Butters Hydro Power Station,TAS,,Hydro,-42.1548711,145.5345778
-658,King Island Power Station,TAS,,Wind,-39.87534770000001,143.9370758
-659,Lake Echo Hydro Power Station,TAS,,Hydro,-42.1581419,146.6456158
-660,Lake Margaret Lower Hydro Power Station,TAS,,Hydro,-42.004734,145.5437696
-661,Lake Margaret Upper Hydro Power Station,TAS,,Hydro,-42.0039252,145.5442864
-662,Lemonthyme Hydro Power Station,TAS,,Hydro,-41.5198249,146.0996551
-663,Liapootah Hydro Power Station,TAS,,Hydro,-42.3182578,146.4726908
-664,Mackintosh Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322
-665,Meadowbank Hydro Power Station,TAS,,Hydro,-42.6362629,146.8488872
-666,Paloona Hydro Power Station,TAS,,Hydro,-41.2581401,146.2699943
-667,Parangana Hydro Power Station,TAS,,Hydro,-41.630016,146.2200452
-668,Poatina Hydro Power Station,TAS,,Hydro,-41.7958243,146.9610493
-669,Reece Hydro Power Station,TAS,,Hydro,-41.725106,145.1349868
-670,Repulse Hydro Power Station,TAS,,Hydro,-42.528477,146.5060043
-671,Rowallan Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322
-672,Tamar Valley Power Station,TAS,,Gas,-41.1399392,146.9056309
-673,Tarraleah Hydro Power Station,TAS,,Hydro,-42.301225,146.4503471
-674,Esperance Wind Farm,WA,,Wind,-33.8613953,121.8912724
-675,Daandine Power Station,QLD,,Coal Seam Methane,-27.0862544,150.9425973
-676,Hamilton Solar Farm,QLD,,Solar,-20.5166818,147.685613
-677,Whitsunday Solar Farm Pty,QLD,,Solar,-20.4948646,147.7481529
-678,Gascoyne Facility,WA,,Diesel,-24.5453479,115.2837585
-679,Laverton Facility,WA,,Diesel,-28.6257407,122.4018661
-680,Menzies Facility,WA,,Diesel,-29.6935942,121.0289555
-681,Fpc Green Energy,QLD,,Bagasse,-27.7353228,153.3278212
-682,Glenorchy Landfill,TAS,,Landfill Gas,-42.833056,147.275833
-683,Woy Woy Landfill,NSW,,Landfill Gas,-33.4887953,151.3259426
-684,Rockingham Landfill,WA,,Landfill Gas,-32.2780969,115.7351399
-685,Kincumber Landfill,NSW,,Landfill Gas,-33.4689844,151.3898882
-686,Hobart Landfill,TAS,,Landfill Gas,-42.8826055,147.3257196
-687,Coopers Cogeneration,SA,,Gas,-30.0002315,136.2091547
-688,Moree Solar Farm,NSW,,Solar,-29.56119339999999,149.8624335
-689,St Vincents Hospital Cogeneration Plant,VIC,,Gas,-37.8080931,144.97254
-690,Mortons Lane Windfarm,VIC,,Wind,-37.83531900000001,142.4662279
-691,Moree Solar Farm From 15 June 2022,NSW,,Solar,-33.8956547,151.2495903
-692,Royal Melbourne Hospital Cogeneration Plant,VIC,,Gas,-37.7986657,144.955973
-693,Geelong Hospital Cogeneration Plant,VIC,,Gas,-38.1521039,144.3654034
-694,Dandenong Hospital Cogeneration Plant,VIC,,Gas,-37.9770059,145.2185119
-695,Alfred Hospital Cogeneration Plant,VIC,,Gas,-37.8457479,144.9818979
-696,Longreach Solar Farm,QLD,,Solar,-23.4471611,144.359354
-697,Bond,NSW,,Gas,-31.2532183,146.921099
-698,Chifley Square,NSW,,Gas,-33.8661092,151.2109354
-699,University Of Nsw,NSW,,Gas,-33.917347,151.2312675
-700,Kent Street,NSW,,Gas,-33.8668273,151.2043526
-701,Drapac,VIC,,Gas,-37.8097085,144.9579359
-702,Cue Town Powerstation,WA,,Diesel,-27.4245191,117.8969772
-703,Esperance Town Powerstation,WA,,Gas,-33.8613953,121.8912724
-704,Yalgoo Town Powerstation,WA,,Diesel,-28.3508702,116.7658255
-705,Norseman Gold Power Station,WA,,Diesel,-32.1976369,121.7789566
-706,Wiluna Town Powerstation,WA,,Diesel,-26.5943011,120.227356
-707,Mt Magnet Town Powerstation,WA,,Gas,-28.0652329,117.8487476
-708,Meekatharra Town Powerstation,WA,,Diesel,-26.5956611,118.4935984
-709,Sandstone Town Powerstation,WA,,Diesel,-27.9879426,119.2979738
-710,Denham Wind Farm,WA,,Wind,-25.9282531,113.5398582
-711,Karratha Solar Power No 1,WA,,Solar,-20.7336955,116.8447057
-712,Hunter Valley Gas Turbines,NSW,,Gas,-32.1932173,151.700565
-713,Mugga Lane Lfg Power Station,ACT,,Landfill Gas,-35.3739879,149.1324352
-714,Kemps Creek Landfill,NSW,,Landfill Gas,-33.8805637,150.7927925
-715,Werribee Biogas,VIC,,Sludge Biogas,-37.89971970000001,144.6642029
-716,Warwick Solar Farm,QLD,,Solar,-28.1828975,152.0671539
-717,Longreach Sf,QLD,,Solar,-23.4403125,144.2506199
-718,Fs Nsw Project No 1 At As Trustee For Fs Nsw Project No 1 Asset Trust,NSW,,Solar,-31.2532183,146.921099
-719,Manildra Prop As Trustee For Manildra Asset Trust,NSW,,Solar,-33.1854769,148.689159
-720,Stockland Headquarters,NSW,,Gas,-31.2532183,146.921099
-721,Swf 1 Operations Holdings,NSW,,Wind,-31.2532183,146.921099
-722,Australand,NSW,,Gas,-31.2532183,146.921099
-723,Blackmores,NSW,,Gas,-31.2532183,146.921099
-724,Mirvac,NSW,,Gas,-33.86255,151.207935
-725,Albany Wind Farm,WA,,Wind,-35.0658656,117.7996621
-726,Rockingham Landfill Generation,WA,,Landfill Gas,-32.2780969,115.7351399
-727,Werribee Biogas Generator,VIC,,Sludge Biogas,-37.89971970000001,144.6642029
-728,Wilpena Pound Solar Generation,SA,,Solar,-31.5606299,138.57523
-729,Woy Woy Landfill Generation,NSW,,Landfill Gas,-33.4887953,151.3259426
-730,Glenorchy Landfill Generation,TAS,,Landfill Gas,-42.833056,147.275833
-731,Hobart Landfill Generation,TAS,,Landfill Gas,-42.8826055,147.3257196
-732,Kemps Creek Landfill Generation,NSW,,Landfill Gas,-33.8805637,150.7927925
-733,Kincumber Landfill Generation,NSW,,Landfill Gas,-33.4689844,151.3898882
-734,Enwave Central Park,NSW,,Gas,-31.2532183,146.921099
-735,Roghan Road Lfg Power Station,QLD,,Landfill Gas,-27.3408691,153.0398998
-736,West Belconnen Lfg Power Station,ACT,,Landfill Gas,-35.2400016,149.0672995
-737,Enwave Mascot,NSW,,Gas,-33.9285775,151.1871697
-738,Visy Power Generation - Smithfield Energy Facility,NSW,,Gas,-33.8535722,150.9406861
-739,Capital East Solar Farm,NSW,,Solar,-31.2532183,146.921099
-740,Atlas Renewable Energy Facility,WA,,Landfill Gas,-27.6728168,121.6283098
-741,Shoalhaven Landfill Generation,NSW,,Landfill Gas,-35.0810677,150.4892292
-742,Smithfield Power Partnership,NSW,,Gas,-33.8535722,150.9406861
-743,Onslow Power Station Horizon Power Back-Up & Onslow Distribtion Network,WA,,Gas,-21.7765045,115.0831642
-744,Onslow Power Station,WA,,Gas,-21.6671744,115.105188
-745,Dandenong,VIC,,Gas,-37.9847811,145.2139907
-746,Tahmoor Power Station,NSW,,Waste Coal Mine Gas,-34.2473218,150.5772402
-747,Tamala Park Power Station,WA,,Landfill Gas,-31.704321,115.7349162
-748,Warmun Remote Power Station,WA,,Liquid Fuel,-17.029704,128.2108177
-749,Essential Energy Generation Facilities,NSW,,Solar,-31.2532183,146.921099
-750,Burrinjuck Power Station,NSW,,Hydro,-35.0012722,148.5828538
-751,Hume Power Station,NSW,,Hydro,-34.8372594,149.0145631
-752,Keepit Power Station,NSW,,Hydro,-30.8813898,150.4909994
-753,Red Hill Power Station,WA,,Landfill Gas,-31.8548072,116.0538776
-754,Oaky Creek Ii Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365
-755,Oaky Creek I Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365
-756,Alinta Wagerup Generation Facility,WA,,Gas,-32.9266817,115.9020851
-757,Djarindjin Remote Power Station,WA,,Liquid Fuel,-16.514329,122.895699
-758,Gascoyne Junction Remote Power Station,WA,,Liquid Fuel,-25.0497212,115.2097733
-759,Glennies Creek Power Station,NSW,,Waste Coal Mine Gas,-32.4612156,151.1069328
-760,Grosvenor I Wcmg Power Station,QLD,,Waste Coal Mine Gas,-25.4280672,151.1771816
-761,Laverton Remote Power Station,WA,,Liquid Fuel,-28.6257407,122.4018661
-762,Leonora Remote Power Station,WA,,Gas,-28.8815658,121.3308768
-763,Looma Power Station,WA,,Diesel,-18.0398016,124.1493803
-764,Menzies Remote Power Station,WA,,Liquid Fuel,-29.6935942,121.0289555
-765,Coober Pedy Remote Power Station,SA,,Diesel,-29.013516,134.7544219
-766,Ardyaloon Remote Power Station,WA,,Liquid Fuel,-16.4469782,123.0597129
-767,Beagle Bay Remote Power Station,WA,,Liquid Fuel,-16.9830116,122.6651831
-768,Bidyadanga Remote Power Station,WA,,Liquid Fuel,-18.6847951,121.7798344
-769,South Hedland Temporary Generation Power Station,WA,,Gas,-20.4072579,118.5965289
-770,Utilities Production And Supply,WA,,Gas,-27.6728168,121.6283098
-771,Hazelwood Power Station,VIC,,Brown Coal,-38.272468,146.3919257
-772,Cullerin Wind Farm,NSW,,Wind,-34.7580548,149.3251101
-773,Merredin Energy Power Station,WA,,Gas,-31.4843818,118.2755299
-774,Karumba Power Station,QLD,,Diesel,-17.4855733,140.8461782
-775,Oaky Creek Power Station,QLD,,Coal Seam Methane,-28.1913043,152.9375365
-776,Pedler Creek Lfg Power Station,SA,,Landfill Gas,-35.20716240575924,138.5012301905941
-777,Highbury Lfg Power Station,SA,,Landfill Gas,-34.8525528,138.7023795
-778,Tea Tree Gully Lfg Power Station,SA,,Landfill Gas,-34.825415,138.7269016
-779,Bidyadanga Remote Power Staiton,WA,,Liquid Fuel,-18.6847951,121.7798344
-780,Century Power Station,QLD,,Diesel,-22.575197,144.0847926
-781,Djarandjin Remote Power Station,WA,,Liquid Fuel,-16.514329,122.895699
-782,Energy Impact - Generation,QLD,,Liquid Fuel,-22.575197,144.0847926
-783,Que River (Temp Diesel),TAS,,Diesel,-41.6105017763475,145.5443053814421
-784,George Town (Temp Diesel),TAS,,Diesel,-41.1057764,146.8264353
-785,Port Latta (Temp Diesel),TAS,,Diesel,-40.8541918,145.3808967
-786,Bell Bay Thermal Power Station,TAS,,Gas,-41.1306121,146.8674313
-787,Brewer Power Station,NT,,Gas,-19.4914108,132.5509603
-788,Blayney Wind Farm,NSW,,Wind,-33.619909,149.1888872
-789,Crookwell Wind Farm,NSW,,Wind,-34.5411791,149.5954639
-790,Energy Impact - Bromelton Peak Generation Plant,QLD,,Liquid Fuel,-27.981644,152.9673844
-791,South West Cogeneration Joint Venture,WA,,Gas,-34.0556829,116.0413889
-792,Anglesea Power Station,VIC,,Brown Coal,-38.3879685,144.1815487
-793,Augusta Power Stations,SA,,Brown Coal,-33.2459478,138.1264315
-794,Brown Mountain Power Station,NSW,,Hydro,-36.6098991,149.4800741
-795,Biep - Cogen,QLD,,Gas,-13.945214,143.198799
-796,Gx Energy,NSW,,Gas,-31.2532183,146.921099
-797,Fmg Cloud Break Mine Site Power Station,WA,,Diesel,-22.3270529,119.3968821
-798,Timber Creek Generation,NT,,Diesel,-15.6458527,130.4668349
-799,Epenarra,NT,,Diesel,-20.446159,135.258804
-800,Carnarvon Power Station,WA,,Gas,-24.8838363,113.6570584
-801,Horizon Power Aggregated Minor Power Stations,WA,,Diesel,-27.6728168,121.6283098
-802,Suntown Renewable Energy Facility,QLD,,Landfill Gas,-22.575197,144.0847926
-803,Tweed Shire Renewable Energy Facility,NSW,,Landfill Gas,-28.3541283,153.3446649
-804,Amunturangu,NT,,Diesel,-19.4914108,132.5509603
-805,Cue Remote Power Station,WA,,Liquid Fuel,-27.4245191,117.8969772
-806,Edl Lfg (Vic),VIC,,Landfill Gas,-36.9847807,143.3906074
-807,Highbury And Tea Tree Gully Power Stations,SA,,Landfill Gas,-34.825415,138.7269016
-808,Kalbarri Photovoltaic,WA,,Solar,-27.7112189,114.1661361
-809,Belrose And Grange Avenue Lfg Power Stations,NSW,,Landfill Gas,-33.72828990000001,151.2179132
-810,Meekatharra Remote Power Station,WA,,Liquid Fuel,-26.5956611,118.4935984
-811,Energy Brix Australia Corporation,VIC,,Brown Coal,-36.9847807,143.3906074
-812,Geraldton Gas Turbine Station,WA,,Gas,-28.7761346,114.611295
-813,Yalgoo Remote Power Station,WA,,Liquid Fuel,-28.3508702,116.7658255
-814,Mt Magnet Remote Power Station,WA,,Gas,-28.0652329,117.8487476
-815,Sandstone Remote Power Station,WA,,Liquid Fuel,-27.9879426,119.2979738
-816,Teralba Power Station,NSW,,Coal Seam Methane,-32.963111,151.6014534
-817,Wiluna Remote Power Station,WA,,Liquid Fuel,-26.5943011,120.227356
-818,Hopetoun Wind Diesel System,WA,,Wind/Diesel,-33.9216173,120.1350156
-819,Suncoast Biomass Generation Plant,QLD,,Macadamia Nut Shells,-26.6527751,153.0895855
-820,Colongra Ps,NSW,,Gas,-33.2075171,151.5402519
-821,Bremer Bay Wind Diesel System,WA,,Wind/Diesel,-34.3928168,119.378766
-822,Coral Bay Wind Diesel System,WA,,Wind/Diesel,-23.1422976,113.7723112
-823,Callide A Power Station,QLD,,Black Coal,-24.2927187,150.4933758
-824,Lgp Belmont Administration & Kalamunda Facility,WA,,Liquid Fuel,-31.9497631,115.9297417
-825,Lgp Canning Vale Facility,WA,,Landfill Gas,-32.0887424,115.9177846
-826,Lgp Red Hill Facility,WA,,Landfill Gas,-31.8548072,116.0538776
-827,Lgp Tamala Park Facility,WA,,Landfill Gas,-31.704321,115.7349162
-828,Yarnima Power Station Iop,WA,,Gas,-23.3435575,119.7109647
-829,Brookfield District Energy (Gx),NSW,,Gas,-32.5210974,151.7601388
-830,Katherine Region,NT,,Multiple sources,-14.4519683,132.2698623
-831,Northern (Darwin) Region,NT,,Multiple sources,-12.4637333,130.8444446
-832,Remote Centres Generation,NT,,Multiple sources,-19.4914108,132.5509603
-833,Southern Region,NT,,Multiple sources,-19.4914108,132.5509603
-834,Cocos Keeling Islands Generation,WA,,Liquid Fuel,-27.6728168,121.6283098
-835,East Rockingham Resource Recovery Facility,WA,,Biomass,-32.2546773,115.7653973
-836,Mangalore Renewable Energy Project,VIC,,Solar,-36.8978497,145.1619235
-837,Orange Community Renewable Energy Park,NSW,,Solar,-33.24778149999999,149.0549392
-838,Moorebank Logistics Park,NSW,,Solar,-33.9507233,150.9231708
-839,Wangaratta Solar Farm,VIC,,Solar,-36.3266146,146.3699862
-840,Kidston Pumped Hydro Storage Project,QLD,,Hydro,-18.889097,144.138785
-841,New England Solar Farm - Stage 2,NSW,,Solar,-30.7936196,151.3158896
-842,Bellevue Gold Hybrid Power Station (Wind),WA,,Wind,-31.9503843,115.8391976
-843,Glenellen solar project,NSW,,Solar,-35.9272732,146.9091901
-844,Forest Glen Solar Farm,NSW,,Solar,-33.5431875,151.0267589
-845,Uungula Wind Farm,NSW,,Wind,-32.4919581,149.0942087
-846,Munna Creek Solar Farm,QLD,,Solar,-27.4659968,153.0306249
-847,St Ives Gold Solar Farm,WA,,Wind,-31.383931,121.817241
-848,Gunsynd Solar Farm,QLD,,Solar,-28.4024326,150.3648798
-849,Aldoga Solar Farm,QLD,,Solar,-23.8413848,151.2551924
-850,Arnotts Huntingwood Solar Project,NSW,,Solar,-33.79690739999999,150.8735036
-851,Quorn Park Solar Hybrid,NSW,,Solar,-31.2532183,146.921099
-852,Golden Plains Wind Farm - Stage 2,VIC,,Wind,-37.9084396,143.664887
-853,Lotus Creek Wind Farm,QLD,,Wind,-22.4651317,149.1650414
-854,Goorambat Solar Farm,VIC,,Solar,-37.8103098,144.9676801
-855,Hay Solar Farm,NSW,,Solar,-34.512799,144.8664339
-856,Broadsound Solar Farm,QLD,,Solar,-21.240253,149.1486825
-857,Boulder Creek Wind Farm,QLD,,Wind,-23.6767552,150.3513992
-858,Horsham Solar Farm,VIC,,Solar,-36.7217049,142.2491668
-859,Carwarp Energy Park,VIC,,Solar,-34.5417166,142.2110746
-860,Goulburn River Solar Farm,NSW,,Solar,-32.2847231,150.0712952
-861,Wambo Wind Farm Stage 2,QLD,,Wind,-26.6361785,151.2697887
-862,Warradarge Wind Farm Stage 2,WA,,Wind,-30.0578671,115.3296682
-863,Bungama Solar Farm (stage 3),SA,,Solar,-33.1965843,138.0682053
-864,Fulham Solar Farm,VIC,,Solar,-38.1212824,146.9731313
-865,Cloudbreak Solar Farm,WA,,Solar,-22.3270529,119.3968821
-866,Port Latta Wind Farm,TAS,,Wind,-40.8541918,145.3808967
-867,Wandoan South Solar Farm (Stage 2),QLD,,Solar,-26.2629642,149.772688
-868,Lancaster Solar Farm,VIC,,Solar,-36.2983221,145.1396899
-869,Mulwala Solar Farm,NSW,,Solar,-35.9864644,146.0043042
-870,"Laura Johnson Home, Townview",QLD,4825.0,Solar,-20.7342326,139.5034862
-871,Leppington,NSW,2179.0,Solar,-33.9773022,150.7834354
-872,Quakers Hillside Care Community,NSW,2763.0,Solar,-33.719511,150.891607
-873,Rest Nominees,VIC,3008.0,Solar,-37.8170652,144.9419122
-874,Retail First Mt Ommaney,QLD,4074.0,Solar,-27.5452429,152.9319813
-875,Woolworths HCFDC Heathwood,QLD,4110.0,Solar,-27.6348312,152.9917087
-876,Woolworths Kings Meadow 7210,TAS,7249.0,Solar,-41.464775,147.1601562
-877,CLAYTON CHURCH HOMES INC- ELIZABETH PARK,SA,5113.0,Solar,-34.7160917,138.6842769
-878,Dalwood Children's Home,NSW,2092.0,Solar,-32.6274801,151.4200826
-879,Haighs Proprietary Limited - Salisbury South,SA,5106.0,Solar,-34.77772849999999,138.6377423
-880,Lindt & Sprungli (Australia) Pty Ltd,NSW,2765.0,Solar,-33.6496795,150.8725666
-881,Midfield Trading,SA,5010.0,Solar,-34.8551209,138.5695031
-882,Wilandra Farms Clydebank,VIC,3851.0,Solar,-38.0413887,147.1644309
-883,Balickera WPS,NSW,2324.0,Solar,-32.660033,151.7971305
-884,The Creeks Pipeline Company Ltd,SA,5259.0,Solar,-35.2964192,139.0414808
-885,Lai Industries,SA,5010.0,Solar,-34.8741899,138.5656277
-886,CLAYTON CHURCH HOMES INC- Prospect,SA,5082.0,Solar,-34.8852572,138.6026189
-887,Kerang Solar Plant,VIC,3579.0,Solar,-35.773884,143.9367801
-888,Red Valley Farms,QLD,4871.0,Solar,-15.8501908,144.8558809
-889,Region Group Warnbro Central,WA,6169.0,Solar,-32.3352786,115.759399
-890,Southern Steel-Dandenong South,VIC,3175.0,Solar,-38.0316959,145.2120596
-891,Southern Steel-Pooraka,SA,5095.0,Solar,-34.8243145,138.6278705
-892,CLAYTON CHURCH HOMES INC- Magill,SA,5072.0,Solar,-34.9130409,138.6760638
-893,AU186 Oakdale West 5B,NSW,2178.0,Solar,-33.8769426,150.8027952
-894,Carosue,WA,6440.0,Solar,-27.6728168,121.6283098
-895,Linfox Regency Park,SA,5010.0,Solar,-34.8556017,138.574467
-896,PWR Hybrid Cataby,WA,6507.0,Solar,-30.7358429,115.5402388
-897,Blacktown Warehouse 1,NSW,2148.0,Solar,-33.7660982,150.9126927
-898,Blacktown Warehouse 2,NSW,2148.0,Solar,-33.7660982,150.9126927
-899,HCS,QLD,4014.0,Solar,-27.3743379,153.0912986
-900,Intertek Townsville,QLD,4818.0,Solar,-19.2508005,146.7366226
-901,ISLHD-Bulli Hospital,NSW,2516.0,Solar,-34.3358137,150.9083036
-902,Region Group Treendale,WA,6233.0,Solar,-33.2767614,115.7249058
-903,Woolworths DC Moorebank RDC 7950,NSW,2170.0,Solar,-33.9343989,150.9347027
-904,Bunnings Padstow,NSW,2211.0,Solar,-33.942003,151.035989
-905,Five Star Seafoods,SA,5291.0,Solar,-38.0521157,140.7014793
-906,Morgan Sawmill,SA,5491.0,Solar,-33.2022303,138.5729349
-907,Northpoint Shopping Centre,QLD,4350.0,Solar,-27.5409914,151.9534338
-908,Ormeau,QLD,4208.0,Solar,-27.7861892,153.2591207
-909,Symbion,NSW,2178.0,Solar,-33.8769426,150.8027952
-910,AFS Cadell Balranald,NSW,2715.0,Solar,-34.72095760000001,143.4989926
-911,AU544 Interlink Estate,NSW,2759.0,Solar,-33.8060826,150.7853574
-912,BAE Williamtown,NSW,2318.0,Solar,-32.805961,151.837434
-913,Bunnings Greenacre,NSW,2190.0,Solar,-33.90131909999999,151.0664275
-914,Caloundra NMI 31173199012,QLD,4551.0,Solar,-26.8043999,153.1254643
-915,HMC Capital Marsden Park,NSW,2765.0,Solar,-33.7121004,150.841952
-916,HMC Glenmore Park Shopping Centre,NSW,2745.0,Solar,-33.7890704,150.668613
-917,Lambert Estate Wines Pty Ltd,SA,5353.0,Solar,-34.5140317,139.0357497
-918,Martin Brower Dandenong,VIC,3175.0,Solar,-38.0052446,145.2457329
-919,Mt Annan Christian College,NSW,2567.0,Solar,-34.0487556,150.7760467
-920,Scalabrini Chipping Norton,NSW,2170.0,Solar,-33.9222641,150.9515568
-921,Woolworths Darra 2695,QLD,4076.0,Solar,-27.5613337,152.9568256
-922,Woolworths Ingham 2723,QLD,4850.0,Solar,-18.6510538,146.1568444
-923,Woolworths Seaford 5646,SA,5169.0,Solar,-35.1870338,138.4801681
-924,MNCLHD Coffs Harbour Health Campus,NSW,2450.0,Solar,-30.3179835,153.0940034
-925,Tip Top Chullora,NSW,2190.0,Solar,-33.8939895,151.0449829
-926,OZLEMFOODSWA,QLD,4207.0,Solar,-27.7319516,153.2061661
-927,Somerville Gardens Care Community,VIC,3912.0,Solar,-38.224962,145.1669677
-928,Big W Mildura 560,VIC,3500.0,Solar,-34.2084827,142.1421312
-929,Bunnings Maitland,NSW,2320.0,Solar,-32.725282,151.54119
-930,Clean Peak Energy - Goulburn Marketplace,NSW,2580.0,Solar,-34.7567489,149.713629
-931,Covenant Christian School,NSW,2085.0,Solar,-33.7141672,151.21495
-932,EWH Food Services Kingsgrove,NSW,2208.0,Solar,-33.944212,151.0928129
-933,Frasers Woolworths Liquor Warehouse,QLD,4207.0,Solar,-27.7319516,153.2061661
-934,Scalabrini 'The Village' Drummoyne,NSW,2047.0,Solar,-33.8577411,151.1472001
-935,Woolworths Katoomba 1787,NSW,2780.0,Solar,-33.7124469,150.3117701
-936,Agile Energy - BWY,QLD,4208.0,Solar,-27.7674471,153.2857165
-937,Aussie Pride Produce,VIC,3634.0,Solar,-36.2712003,145.432345
-938,Campari,VIC,3026.0,Solar,-37.7987213,144.760437
-939,Chep Pallets,SA,5110.0,Solar,-34.7304381,138.56876
-940,"Heidke St, Avoca",QLD,4670.0,Solar,-24.886416,152.3194594
-941,HNELHD Tamworth,NSW,2340.0,Solar,-31.09003839999999,150.9293323
-942,ISLHD Shoalhaven Hospital,NSW,2541.0,Solar,-35.0810677,150.4892292
-943,Kingspan Insulated Panels Pty Limited,NSW,2760.0,Solar,-31.2532183,146.921099
-944,Ornatas Tasmanian Lobster Hatchery,QLD,4816.0,Solar,-21.1851758,145.1375834
-945,Goyder South Wind Farm 1B,SA,5417.0,Wind,-33.6511494,139.1221414
-946,Agile Energy - ECB,NSW,2250.0,Solar,-33.8666739,151.2096645
-947,ATCO Gas Australia Jandakot Microgrid,WA,6164.0,Solar,-32.1144409,115.8585662
-948,Caloundra NMI 3117361486,QLD,4551.0,Solar,-26.8043999,153.1254643
-949,City of Stirling (Administration Centre),WA,6021.0,Solar,-31.89062779999999,115.816684
-950,Concord Hospital,NSW,2138.0,Solar,-33.8371192,151.0941647
-951,CQFMS,QLD,4740.0,Solar,-22.575197,144.0847926
-952,Mirvac Switchyards Building 2,NSW,2144.0,Solar,-33.8485157,151.0296696
-953,Seaford Central,SA,5169.0,Solar,-35.1892961,138.4791679
-954,Stockland Rockhampton Shopping Centre,QLD,4701.0,Solar,-23.3544543,150.5224655
-955,The Good Shepherd Home,QLD,4814.0,Solar,-19.3099296,146.7633243
-956,Waverley Valley Care Community,VIC,3150.0,Solar,-37.869459,145.1589778
-957,B&J Greenacre,NSW,2190.0,Solar,-33.9041635,151.072249
-958,Bunnings Eastgardens,NSW,2036.0,Solar,-33.9491679,151.2247949
-959,CH3059 Midwest Logistics Hub (INGH1),VIC,3029.0,Solar,-37.822881,144.7534421
-960,"Macaulay Rd, Kensington",VIC,3031.0,Solar,-37.794511,144.9307387
-961,MF Logistics Bvd,WA,6107.0,Solar,-32.0093962,115.9786633
-962,Mirvac Switchyards Building 6,NSW,2144.0,Solar,-33.86255,151.207935
-963,Oxley Grove Care Community,QLD,4077.0,Solar,-27.5782642,152.983536
-964,Stubbo,NSW,2852.0,Solar,-32.2970664,149.5332444
-965,123 Sippy Downs,QLD,4556.0,Solar,-26.7139704,153.0617915
-966,Agile Energy - RetireVerge 152kW,QLD,4220.0,Solar,-22.575197,144.0847926
-967,Baked Provisions Sydney,NSW,2170.0,Solar,-33.9365718,150.8856378
-968,Chadstone Freshfood,VIC,3145.0,Solar,-37.88784649999999,145.082586
-969,Mcdonald College,NSW,2137.0,Solar,-33.8584442,151.0866883
-970,Moe Newborough,VIC,3825.0,Solar,-38.1774738,146.2594033
-971,Nepean Hospital - Kingswood,NSW,2747.0,Solar,-33.7592973,150.7137103
-972,PFI Darra,QLD,4076.0,Solar,-27.5757932,152.9560492
-973,REMONDIS-Tomago,NSW,2322.0,Solar,-32.8266118,151.728715
-974,Story Fresh Produce,QLD,4358.0,Solar,-27.7134338,151.8781146
-975,TIP TOP Carrara,QLD,4211.0,Solar,-28.0354868,153.3564211
-976,Truganina,VIC,3029.0,Solar,-37.8282806,144.7082568
-977,UPS SCS Australia,NSW,2175.0,Solar,-33.848126,150.8493059
-978,Petstock DC Avalon,VIC,3212.0,Solar,-38.0356657,144.4312353
-979,REMONDIS-Wingfield,SA,5013.0,Solar,-34.8413141,138.5570341
-980,BAE Systems Edinburgh Parks,SA,5111.0,Solar,-34.738053,138.6332525
-981,Latrobe Leisure Morwell,VIC,3840.0,Solar,-38.2332555,146.4051695
-982,Acacia Ridge,QLD,4110.0,Solar,-27.5873761,153.0270551
-983,GPE_LYKA WELLNESS,VIC,3175.0,Solar,-38.0191689,145.2148736
-984,Greenlink 7,VIC,3977.0,Solar,-38.0915685,145.240645
-985,IBIS Care,NSW,2223.0,Solar,-33.9635689,151.079085
-986,Agile Energy - T&P 361kW,NSW,2015.0,Solar,-33.8666739,151.2096645
-987,Cairns Colonial Club,QLD,4870.0,Solar,-16.9115466,145.7480236
-988,CALABRIA FAMILY WINES PTY LTD,NSW,2680.0,Solar,-34.2769501,146.0286805
-989,Pikes Wines Pty Ltd,SA,5453.0,Solar,-33.8873634,138.674942
-990,Region Group Currambine,WA,6028.0,Solar,-31.7350917,115.7451643
-991,Cubbie,QLD,4486.0,Solar,-28.6115386,148.0320659
-992,DHL Skyline,NSW,2171.0,Solar,-31.2532183,146.921099
-993,Hendys Road Numurkah,VIC,3636.0,Solar,-36.0667307,145.4784347
-994,Woolworths Golden Grove (The Stables) 5632,SA,5125.0,Solar,-34.7904698,138.6975102
-995,Gregory Hills Hotel,NSW,2557.0,Solar,-34.0225391,150.7655018
-996,Moyhall,SA,5271.0,Solar,-37.0326147,140.6661117
-997,AU371 -Lytton Industry U3 & U4,QLD,4178.0,Solar,-27.4252559,153.1530995
-998,Kerarbury Station Almond Orchard,NSW,2706.0,Solar,-34.5682529,145.9987084
-999,Steel Building Systems,SA,5113.0,Solar,-30.0002315,136.2091547
-1000,Temperzone,NSW,2148.0,Solar,-33.7530051,150.9035105
-1001,Cowboys HQ,QLD,4810.0,Solar,-19.259016,146.8170013
-1002,DUX MANUFACTURING LIMITED,NSW,2577.0,Solar,-34.524662,150.3752746
-1003,GPT Highpoint DJ,VIC,3032.0,Solar,-37.77376539999999,144.8896643
-1004,Mercy Place Cairns,QLD,4870.0,Solar,-16.929982,145.7492566
-1005,Mirani Water Recycling Facility,QLD,4754.0,Solar,-21.1586195,148.8623419
-1006,OPAL Bankstown Terrace Care Community,NSW,2200.0,Solar,-33.9329353,151.02629
-1007,OPAL Berkeley Care Community,NSW,2261.0,Solar,-34.476942,150.838983
-1008,UCS Pakenham,VIC,3810.0,Solar,-38.0947162,145.470796
-1009,Armadale Shopping Centre 576kW,WA,6112.0,Solar,-32.1515645,116.0140386
-1010,Armadale Shopping Centre 700kW,WA,6112.0,Solar,-32.1515645,116.0140386
-1011,AU876 Rosehill Industrial Estate - Buildings C & D,NSW,2142.0,Solar,-33.828907,151.0292358
-1012,Mayfield Aged Care,NSW,2304.0,Solar,-32.8950287,151.7406396
-1013,Westrac Tomago,NSW,2322.0,Solar,-32.8216733,151.753303
-1014,Wollar Solar Farm,NSW,2850.0,Solar,-32.407631,149.9407365
-1015,NEUMANN STEEL 1,QLD,4223.0,Solar,-28.1480302,153.4690662
-1016,St Gregory's College Hall,NSW,2557.0,Solar,-34.0396755,150.7871124
-1017,St Marys Sewage Treatment - Cogeneration Plant,NSW,2760.0,Sewage Gas and Biomass-Based Components of Sewage,-33.769979,150.7734575
-1018,Wentworthville Leagues Club Ltd,NSW,2145.0,Solar,-33.811363,150.963181
-1019,Wentworthville Leagues Club Ltd System 2,NSW,2145.0,Solar,-33.811363,150.963181
-1020,Westpork (Moora) - Agricultural Waste,WA,6507.0,Agricultural Waste,-30.4974591,115.8798905
-1021,Across The Waves Sports Club Bundaberg,QLD,4670.0,Solar,-24.890253,152.3469848
-1022,HomeCo Toowoomba,QLD,4350.0,Solar,-27.5979538,151.9504709
-1023,HomeCo Upper Coomera,QLD,4209.0,Solar,-27.8508866,153.2985409
-1024,PLASTIC SOLUTIONS,VIC,3179.0,Solar,-37.9042587,145.220397
-1025,Big Dog Pet Foods,QLD,4504.0,Solar,-27.1955182,152.9994427
-1026,Doomadgee Solar Farm Stage 2,QLD,4830.0,Solar,-17.9399667,138.8292283
-1027,MOKOAN SOLAR FARM,VIC,3673.0,Solar,-36.4875195,146.1226338
-1028,Plainland,QLD,4341.0,Solar,-27.5679729,152.4220619
-1029,Homeco Tingalpa,QLD,4173.0,Solar,-27.4772349,153.1397085
-1030,Palmerston Golf & Country Club,NT,830.0,Solar,-12.4803879,130.9758522
-1031,Tip Top Dry Creek,SA,5094.0,Solar,-34.840884,138.5914251
-1032,Woolworths Kingston 7003,TAS,7050.0,Solar,-42.9757956,147.3078991
-1033,Americold Hemmant 2,QLD,4174.0,Solar,-27.4445601,153.1170123
-1034,Brisbane Lions,QLD,4300.0,Solar,-22.575197,144.0847926
-1035,Cairns Aquarium,QLD,4870.0,Solar,-16.9184171,145.7738313
-1036,Clean Peak Energy - Coles Dubbo Square,NSW,2830.0,Solar,-32.2443908,148.614418
-1037,CSIRO,ACT,2620.0,Solar,-35.4734679,149.0123679
-1038,HomeCo Keysborough,VIC,3173.0,Solar,-37.99228340000001,145.1467055
-1039,STM Smeaton Grange,NSW,2567.0,Solar,-34.0321106,150.7522053
-1040,The Big Banana Coffs Harbour,NSW,2450.0,Solar,-30.2748938,153.1337285
-1041,Uniting Farmborough,NSW,2526.0,Solar,-34.4570435,150.8313665
-1042,Synnex Australia,NSW,2141.0,Solar,-31.2532183,146.921099
-1043,Associated Grains Dalby,QLD,4405.0,Solar,-27.1836391,151.2309802
-1044,Clean Peak Energy - Moama,NSW,2731.0,Solar,-36.1069329,144.7559834
-1045,Kootingal Solar Farm,NSW,2352.0,Solar,-31.057358,151.0541094
-1046,IBIS,QLD,4876.0,Solar,-10.8500975,142.369048
-1047,Puopolo Smallgoods,VIC,3026.0,Solar,-37.8252276,144.7866402
-1048,Alsco Salisbury,QLD,4107.0,Solar,-27.5480816,153.0265229
-1049,Bunnings Penrith,NSW,2750.0,Solar,-33.7698099,150.6685482
-1050,Cherry Lane,VIC,3026.0,Solar,-37.8372157,144.7964256
-1051,Coolaroo,VIC,3048.0,Solar,-37.6612312,144.9370304
-1052,"CVAS, Clarenza",NSW,2460.0,Solar,-29.717931,152.9659068
-1053,DMK - 27 Alacrity Place,WA,6166.0,Solar,-32.1667873,115.7795253
-1054,Macathur Square,NSW,2560.0,Solar,-34.0748527,150.7979477
-1055,Powerhouse Museum,NSW,2154.0,Solar,-33.878518,151.1995418
-1056,Region Group Kwinana 1,WA,6167.0,Solar,-32.2320792,115.7787256
-1057,Riverwood CCP,NSW,2210.0,Solar,-33.94538,151.0534022
-1058,Sydney City Toyota Waterloo,NSW,2017.0,Solar,-33.8998657,151.2108116
-1059,Timberjack 10 International Square,VIC,3043.0,Solar,-37.6950384,144.8696538
-1060,Timberjack 11 International Square,VIC,3043.0,Solar,-37.6950519,144.8706294
-1061,Timberjack Bliss Court Derrimut,VIC,3026.0,Solar,-37.8022288,144.7811265
-1062,Uppal Produce,VIC,3616.0,Solar,-36.4459892,145.2917087
-1063,Koorelah Farms,QLD,4805.0,Solar,-19.9871737,148.2173483
-1064,Woolworths Norwest Circa 1422,NSW,2153.0,Solar,-33.746369,150.952183
-1065,Ashburton Aboriginal Corporation,WA,6751.0,Solar,-27.6728168,121.6283098
-1066,Bunnings Nunawading,VIC,3131.0,Solar,-37.8192782,145.1668845
-1067,Eastern Creek - LFG,NSW,2766.0,Landfill Gas,-33.8102184,150.85064
-1068,Gunnedah 2A Solar Farm,NSW,2380.0,Solar,-30.97943189999999,150.2565037
-1069,Hemmant 1+3 Lineage Logistics,QLD,4174.0,Solar,-27.4447063,153.1295793
-1070,Raymond Terrace,NSW,2324.0,Solar,-32.7573408,151.748173
-1071,Scalabrini Griffith,NSW,2680.0,Solar,-34.3007412,146.0772835
-1072,Wambo Wind Farm Stage 1,QLD,4410.0,Wind,-26.6361785,151.2697887
-1073,Woolworths Merimbula 1250,NSW,2548.0,Solar,-36.8864025,149.9094561
-1074,SH LEASEHOLD PTY LTD,SA,5096.0,Solar,-34.8068805,138.6539268
-1075,GPE_DB Santasalo,NSW,2516.0,Solar,-34.3369407,150.9150085
-1076,Kwinana WTE,WA,6167.0,Biomass-Based Components of Municipal Solid Waste,-32.2320792,115.7787256
-1077,Murrumbidgee,NSW,2716.0,Solar,-35.1438001,145.7133909
-1078,PCCS,NSW,2486.0,Solar,-28.2187657,153.4744054
-1079,Region Group Kwinana 2,WA,6167.0,Solar,-32.2320792,115.7787256
-1080,Bunnings Mentone,VIC,3194.0,Solar,-37.976882,145.069535
-1081,Equinex SY9,NSW,2142.0,Solar,-31.2532183,146.921099
-1082,HomeCo Braybrook,VIC,3019.0,Solar,-37.7781337,144.8509028
-1083,HomeCo Bundall,QLD,4217.0,Solar,-28.0053912,153.412885
-1084,Bunnings Lawnton,QLD,4501.0,Solar,-27.288078,152.9853359
-1085,Omya Bajool,QLD,4699.0,Solar,-23.8102576,150.6475451
-1086,Bunnings Alexandria,NSW,2015.0,Solar,-33.9057744,151.1936904
-1087,"Chisholm Rd, Auburn",NSW,2144.0,Solar,-33.8637456,151.0185357
-1088,Hillwood Berries,QLD,4670.0,Solar,-24.745633,152.158959
-1089,Bunnings Hoppers Crossing,VIC,3029.0,Solar,-37.875053,144.7132612
-1090,Energy Bay - Leppington BP - WH2,NSW,2179.0,Solar,-33.970587,150.8129851
-1091,GPE SURYA ENTERPRISES GOLD COAST,VIC,3925.0,Solar,-36.9847807,143.3906074
-1092,Greentech 7 Solar Farm & BESS,VIC,3380.0,Solar,-36.9847807,143.3906074
-1093,Minter Magic Packing Shed Iraak,VIC,3494.0,Solar,-34.4119394,142.3077203
-1094,Seventh-Day Adventist Aged Care Greater Sydney Ltd,NSW,2147.0,Solar,-33.742272,150.918751
-1095,Treeby Parklands Care Community,WA,6164.0,Solar,-32.1217002,115.8786468
-1096,Western Port Bay Care Community,VIC,3913.0,Solar,-38.263925,145.193554
-1097,Bunnings Ballarat,VIC,3350.0,Solar,-37.5916214,143.8076827
-1098,Goodman AU702 Axle West,NSW,2766.0,Solar,-33.8072744,150.8493059
-1099,Pillow Talk Darra,QLD,4076.0,Solar,-27.5644875,152.9621083
-1100,SOC Osborne Park,WA,6017.0,Solar,-31.9078253,115.8107681
-1101,Temora 1C Solar Farm,NSW,2666.0,Solar,-34.4468114,147.533896
-1102,Harvey Norman Maroochydore Homemaker,QLD,4558.0,Solar,-26.6604162,153.0839286
-1103,Spreyton,TAS,7310.0,Solar,-41.2175876,146.3450276
-1104,AU254 M7 BH,NSW,2766.0,Solar,-33.7922894,150.8555178
-1105,House Power North Maroochydore Homemaker,QLD,4558.0,Solar,-26.6602963,153.0837537
-1106,House Power South Maroochydore Homemaker,QLD,4558.0,Solar,-26.6602963,153.0837537
-1107,Culcairn Solar Farm,NSW,2660.0,Solar,-35.7095923,146.9817606
-1108,Domayne Maroochydore Homemaker,QLD,4558.0,Solar,-26.6602963,153.0837537
-1109,GRAC,VIC,3844.0,Solar,-38.2728501,146.5840737
-1110,Greenlink 6,VIC,3977.0,Solar,-38.1347885,145.2811778
-1111,HomeCo Hawthorn East,VIC,3123.0,Solar,-37.8456763,145.0418097
-1112,Joyce Mayne Maroochydore Homemaker,QLD,4558.0,Solar,-26.6602963,153.0837537
-1113,Morgan Sawmill Dublin,SA,5501.0,Solar,-34.4756096,138.391561
-1114,Nhill Renewable Energy Facility,VIC,3418.0,Solar,-36.33278,141.6503408
-1115,Woolworths Eagle Vale 1091,NSW,2558.0,Solar,-34.0386678,150.8131919
-1116,Greenacres Joint Venture,SA,5086.0,Solar,-34.8695296,138.6278607
-1117,Moorebank,NSW,2170.0,Solar,-33.9343989,150.9347027
-1118,Redmud Green Energy 197 Pty Ltd,NSW,2386.0,Solar,-31.2532183,146.921099
-1119,Stanhope Leisure Centre,NSW,2768.0,Solar,-33.7195019,150.9213557
-1120,UA Mornington,TAS,7018.0,Solar,-42.85833299999999,147.403889
-1121,Harvey Norman Warragul,VIC,3820.0,Solar,-38.1673098,145.9510755
-1122,Goodman AU079 Greystanes Laminex,NSW,2145.0,Solar,-33.8126925,150.9215177
-1123,DW Coomera,QLD,4209.0,Solar,-27.852293,153.2992885
-1124,Mackay Christian College Senior Campus,QLD,4740.0,Solar,-21.1424956,149.1821469
-1125,Team Medical Supplies,NSW,2147.0,Solar,-33.7632936,150.9365521
-1126,Americold Hemmant 3,QLD,4174.0,Solar,-27.4445601,153.1170123
-1127,Brothers Sports Club,QLD,4670.0,Solar,-24.89116,152.3189313
-1128,Dungog WTP,NSW,2420.0,Solar,-32.3998565,151.7579471
-1129,Wollongong WRRF,NSW,2505.0,Solar,-34.4744767,150.8900145
-1130,Canally Microgrid,NSW,2715.0,Solar,-34.734699,143.352402
-1131,Coffs Harbour Grange Care Community,NSW,2450.0,Solar,-30.3063396,153.0924204
-1132,Munno Para Foodland,SA,5114.0,Solar,-34.68780539999999,138.687965
-1133,Tronox,NSW,2715.0,Solar,-33.7309634,143.2180495
-1134,Elements of Byron,NSW,2481.0,Solar,-28.6258964,153.5869699
-1135,FABCOT Chermside,QLD,4032.0,Solar,-27.3858322,153.0310009
-1136,Altona Inlet Pump Station,VIC,3018.0,Solar,-37.8645245,144.8309509
-1137,Bunnings Keysborough,VIC,3173.0,Solar,-37.9898832,145.1469757
-1138,Ignatius Park College,QLD,4814.0,Solar,-19.3001636,146.7589341
-1139,Ambassador Industrial Pty Ltd,VIC,3803.0,Solar,-38.0150051,145.2622939
-1140,Dexus Dulux Dandenong,VIC,3175.0,Solar,-38.0110455,145.1974048
-1141,Harbourside Townsville,QLD,4810.0,Solar,-19.2687693,146.8333644
-1142,KQF Newheath Dr,QLD,4214.0,Solar,-27.9459382,153.3427432
-1143,Liuzzi 25 Eton St,VIC,3072.0,Solar,-37.5308071,143.8358074
-1144,Liuzzi 71 Gower St,VIC,3072.0,Solar,-37.743696,145.0246844
-1145,Mercy Community,QLD,4014.0,Solar,-27.3643436,153.0946502
-1146,Norther Airfield,VIC,3045.0,Solar,-37.6679317,144.8401227
-1147,Rose Farms,WA,6220.0,Solar,-27.6728168,121.6283098
-1148,Suprima Bakeries Pty Ltd,NSW,2566.0,Solar,-34.0408771,150.8397467
-1149,Barnawartha Solar Farm,VIC,,Solar,-36.0959962,146.6965122
-1150,Barwon solar farm,VIC,,Solar,-36.9847807,143.3906074
-1151,Boddington Giga Energy,WA,,Solar,-32.8055466,116.4724334
-1152,Bulli Creek Solar project Stage 1,QLD,,Solar,-28.0220901,150.8962921
-1153,Bullyard Solar Farm,QLD,,Solar,-24.9509441,152.0610284
-1154,Bungaban Wind Farm,QLD,,Wind,-25.8843272,150.1855352
-1155,Byford Solar Project,WA,,Solar,-32.221722,116.0073374
-1156,Campbells Forest Solar Farm,VIC,,Solar,-36.6129509,144.1404184
-1157,Coppabella Wind Farm,NSW,,Wind,-34.7397648,148.5073926
-1158,Derby Solar Farm & Battery,VIC,,Solar,-36.9847807,143.3906074
-1159,Elaine Solar Farm,VIC,,Solar,-37.7776253,144.0284933
-1160,Eurimbula Solar Farm,QLD,,Solar,-24.1606594,151.7601202
-1161,Frasers Solar Farm,VIC,,Solar,-38.0827672,146.5962113
-1162,Ganymirra Solar Power Station,QLD,,Solar,-22.575197,144.0847926
-1163,Glanmire Solar Farm,NSW,,Solar,-33.4183397,149.7058388
-1164,Goyder North Wind Farm Stage 1,SA,,Wind,-33.6511494,139.1221414
-1165,Hopeland Solar Farm,QLD,,Solar,-26.9277686,150.7111728
-1166,Junction Rivers Wind Farm,NSW,,Wind,-31.2532183,146.921099
-1167,Kalbarri Microgrid Project,WA,,Solar,-27.7112189,114.1661361
-1168,Kentbruck Green Power Hub,VIC,,Wind,-38.15,141.28
-1169,Kiamal Solar Farm - Stage 2,VIC,,Solar,-35.0181236,142.3029207
-1170,Kidston Stage 3 Wind Project,QLD,,Wind,-18.889097,144.138785
-1171,Lake Wells high renewable energy fraction microgrid -Solar,WA,,Solar,-27.184601,123.4477664
-1172,Lake Wells high renewable energy fraction microgrid -Wind,WA,,Wind,-27.184601,123.4477664
-1173,Lakeland Wind Farm,QLD,,Wind,-15.858871,144.857159
-1174,Majors Creek Solar Farm,QLD,,Solar,-19.61177,146.9435763
-1175,Manilla Community Solar,NSW,,Solar,-30.746533,150.7240407
-1176,Mount Hopeful Wind Farm,QLD,,Wind,-23.7333333,150.5333333
-1177,Northern Midlands Solar Farm,TAS,,Solar,-41.7743261,147.4229874
-1178,Palmer Wind Farm,SA,,Wind,-34.8517377,139.1593299
-1179,Planet Ark Power - Schneider Electricity PV and Battery Project,SA,,Solar,-30.0002315,136.2091547
-1180,Port Augusta Energy Park Stage 2,SA,,Solar,-32.5565655,137.8642145
-1181,Sandy Creek Solar Farm,NSW,,Solar,-31.9155912,145.4584664
-1182,Sapphire Solar Farm,NSW,,Solar,-31.2532183,146.921099
-1183,Silverleaf Solar Farm,NSW,,Solar,-31.2532183,146.921099
-1184,Smoky Creek and Guthrie's Gap Solar Farm,QLD,,Solar,-24.113871392095,150.5059587305891
-1185,Snowtown North Solar Farm,SA,,Solar,-33.7809175,138.2149099
-1186,Spicers Creek Wind Farm,NSW,,Wind,-32.3876753,149.1599339
-1187,Theodore Wind Farm,QLD,,Wind,-24.9474548,150.0755894
-1188,Thunderbolt Wind Farm stage 1,NSW,,Wind,-30.7454926,151.2775848
-1189,Upper Calliope Solar Farm,QLD,,Solar,-24.0062017,151.2011287
-1190,Vales Point Solar Farm,NSW,,Solar,-33.1437815,151.5373285
-1191,Valley of the Winds,NSW,,Wind,-31.2532183,146.921099
-1192,Vast Solar Facility - VS1,SA,,Solar,-32.3207707,137.6267813
-1193,Walgett Solar Farm,NSW,,Solar,-30.0215209,148.1167617
-1194,Waroona Solar Fam,WA,,Solar,-32.8429333,115.9214559
-1195,West Mokoan Solar Farm,VIC,,Solar,-36.38,146.03
-1196,Winton North Solar Farm,VIC,,Solar,-36.4997641,146.1142323
-1197,Woolsthorpe Wind Farm,VIC,,Wind,-38.1600531,142.3765783
+facility_id,facility,state,postcode,fuel_source,lat,lon,confidence_score
+1,Yatpool Solar Farm,VIC,,Solar,-34.3943523,142.1846235,100.0
+2,Newport Power Station,VIC,,Gas,-37.8411815,144.8944409,100.0
+3,Finley Solar Farm,NSW,,Solar,-35.64421,145.5086444,100.0
+4,Exmouth Power Station,WA,,Gas,-21.9464819,114.1249463,100.0
+5,Columboola Solar Farm Hold Co,QLD,,Solar,-26.6734642,150.338875,100.0
+6,Essential Energy Generation Facility - Broken Hill Gas Turbine,NSW,,Diesel,-31.9595859,141.4608138,100.0
+7,Yallourn Power Station,VIC,,Brown Coal,-38.1814386,146.3479385,100.0
+8,Virtual Power Plant,VIC,,Solar,-36.9847807,143.3906074,55.925925925925924
+9,Tallawarra Power Station,NSW,,Gas,-34.5248325,150.8065789,100.0
+10,Mt Piper Power Station,NSW,,Black Coal,-33.358008,150.0320006,95.53191489361703
+11,Oakey 2 Solar Farm,QLD,,Solar,-27.4441771,151.722869,100.0
+12,Jeeralang Power Station,VIC,,Gas,-38.3670385,146.4391023,100.0
+13,Hallett Power Station,SA,,Gas,-33.3522796,138.7536186,100.0
+14,Energyaustralia Virtual Power Plant (Ea Vpp),VIC,,Battery,-37.8205666,144.9515086,100.0
+15,York Island,QLD,,Diesel,-9.7516447,143.4081551,79.41176470588235
+16,Yam Island,QLD,,Diesel,-9.9029808,142.775032,100.0
+17,Windorah Remote Generation,QLD,,Diesel,-25.4225397,142.6559128,100.0
+18,Water Gardens Shopping Centre Solar Farm,VIC,,Solar,-37.6995475,144.7773828,81.47058823529412
+19,Solomon Power Station,WA,,Gas,-22.1129862,117.8827311,100.0
+20,Jemalong Pv Asset As Trustee For The Jemalong Pv Asset Trust,NSW,,Solar,-33.4071807,147.7234587,100.0
+21,Remount Renewable Energy Facility,TAS,,Landfill Gas,-41.4050508,147.1470277,81.57894736842105
+22,Hawkesdale Windfarm,VIC,,Wind,-38.148008,142.360925,83.84615384615384
+23,Wyangala B,NSW,,Hydro,-33.9625881,148.9543394,100.0
+24,Wyangala A,NSW,,Hydro,-33.9625881,148.9543394,100.0
+25,Hughenden Solar Farm,QLD,,Solar,-20.8547938,144.186048,100.0
+26,Goonumbla Solar Farm,NSW,,Solar,-33.1064126,148.0992738,100.0
+27,Parkeston Power Station,WA,,Gas,-30.7269451,121.4974951,100.0
+28,Ryans Corner Windfarm,VIC,,Wind,-38.2711563,142.1400299,83.33333333333333
+29,Queanbeyan Battery Energy Storage System,ACT,,Battery,-35.18744950000001,149.132684,73.75
+30,Cunderdin Solarbess,WA,,Solar,-31.6274639,117.2328498,100.0
+31,Kidston Solar One - Solar Qld,QLD,,Solar,-18.889097,144.138785,100.0
+32,Crookwell 3 Windfarm,NSW,,Wind,-34.4579714,149.4702764,100.0
+33,Crookwell 2 Wind Farm,NSW,,Wind,-34.5411791,149.5954639,100.0
+34,Berrybank Wind Farm,VIC,,Wind,-37.9779902,143.4885877,100.0
+35,Berrybank 2 Wind Farm,VIC,,Wind,-37.9779902,143.4885877,100.0
+36,Millmerran Power Station (Facility),QLD,,Black Coal,-27.963336,151.2767745,100.0
+37,Wemen Solar Farm,VIC,,Solar,-34.8025762,142.5444133,100.0
+38,Clermont Solar Farm,QLD,,Solar,-22.8284634,147.5887637,100.0
+39,Wasaga Remote Generation,QLD,,Diesel,-10.5925609,142.249371,100.0
+40,Warraber Island Remote Generation,QLD,,Diesel,-10.2082232,142.8245693,53.33333333333333
+41,Thursday Island Remote Generation,QLD,,Diesel,-10.5802361,142.2210964,100.0
+42,Birdsville Remote Generation,QLD,,Diesel,-25.898242,139.3534879,100.0
+43,Dauan Island Remote Generation,QLD,,Diesel,-9.4201831,142.5345281,100.0
+44,Darnley Island Remote Generation,QLD,,Diesel,-9.5974691,143.7614205,79.41176470588235
+45,Coen Remote Generation,QLD,,Diesel,-13.945214,143.198799,100.0
+46,Camooweal Remote Generation,QLD,,Diesel,-19.9214739,138.1200749,100.0
+47,Burketown Remote Generation,QLD,,Diesel,-17.7422259,139.5479392,100.0
+48,Boulia Remote Generation,QLD,,Diesel,-22.9110493,139.9118532,100.0
+49,Boigu Island Remote Generation,QLD,,Diesel,-9.2305459,142.2196134,100.0
+50,Bedourie Remote Generation,QLD,,Diesel,-24.5351302,139.5678767,100.0
+51,Stephen Island Remote Generation,QLD,,Diesel,-9.5078041,143.5459797,69.56521739130434
+52,Barcaldine Power Station Facility,QLD,,Gas,-23.5523795,145.3140957,100.0
+53,Bamaga Remote Generation,QLD,,Diesel,-10.892344,142.3871554,100.0
+54,Badu Island Remote Generation,QLD,,Diesel,-10.116416,142.1275481,100.0
+55,Aurukun Remote Generation,QLD,,Diesel,-13.3550159,141.728558,100.0
+56,Warmun Facility,WA,,Diesel,-17.029704,128.2108177,100.0
+57,Leonora Facility,WA,,Gas,-28.8815658,121.3308768,100.0
+58,Djarindjin Facility,WA,,Diesel,-16.514329,122.895699,100.0
+59,Domain Shopping Centre Solar Farm,QLD,,Solar,-22.575197,144.0847926,49.53488372093024
+60,Doomadgee Remote Generation,QLD,,Diesel,-17.9399667,138.8292283,100.0
+61,Energy Impact - Bromelton Peak Generation Plant - Facility,QLD,,Diesel,-27.981644,152.9673844,100.0
+62,Energy Impact - Generation - Facility,QLD,,Diesel,-22.575197,144.0847926,45.55555555555556
+63,Sabai Island Remote Generation,QLD,,Diesel,-9.37806,142.6219811,74.21052631578948
+64,Robina Shopping Centre Solar Farm,QLD,,Solar,-28.073177,153.3777443,79.1891891891892
+65,Pormpuraaw,QLD,,Diesel,-14.8999292,141.6190745,100.0
+66,Palm Island Remote Generation,QLD,,Diesel,-18.7344761,146.579811,100.0
+67,Murray Island Remote Generation,QLD,,Diesel,-9.9146646,144.0410985,82.5
+68,Mapoon Remote Generation,QLD,,Diesel,-12.0236898,141.9047365,100.0
+69,Mabuig Island Remote Generation,QLD,,Diesel,-9.9553248,142.1832671,72.0
+70,Logan Hyperdome Solar Farm,QLD,,Solar,-27.658892,153.1716019,68.43137254901961
+71,Lockhart River Remote Generation,QLD,,Diesel,-12.7860548,143.3418664,100.0
+72,Kubin Island Remote Generation,QLD,,Diesel,-10.170563,142.254972,82.5
+73,Kowanyama Remote Generation,QLD,,Diesel,-15.4748788,141.7452429,100.0
+74,Jundah Remote Generation,QLD,,Diesel,-24.8316136,143.0589714,100.0
+75,Hammond Island,QLD,,Diesel,-10.5585847,142.2071605,100.0
+76,Gununa Remote Generation,QLD,,Diesel,-16.6665486,139.1839483,100.0
+77,Grand Central Shopping Centre Solar Farm,QLD,,Solar,-27.5615522,151.950838,100.0
+78,Hydro Power Station - Bastyan,TAS,,Hydro,-41.7360047,145.5318835,100.0
+79,Hydro Power Station - Butlers Gorge Inc Nieterana,TAS,,Hydro,-42.2668876,146.2618396,100.0
+80,Hydro Power Station - Catagunya,TAS,,Hydro,-42.4523344,146.5978522,100.0
+81,Dakabin Lfge Station,QLD,,Landfill Gas,-27.2267702,152.9825314,100.0
+82,Albury Renewable Energy Facility,NSW,,Landfill Gas,-36.0751193,146.9094852,100.0
+83,Lincoln Gap Wind Farm Operations,SA,,Wind,-32.5645092,137.5571192,91.6
+84,Lilyvale Solar Farm,QLD,,Solar,-23.0872727,148.4384307,100.0
+85,Emerald Solar Park,QLD,,Solar,-23.51,148.1299999,100.0
+86,Willawong Lfge Station,QLD,,Landfill Gas,-27.594427,153.0047886,100.0
+87,Mugga Lane Lfge Station,ACT,,Landfill Gas,-35.3739879,149.1324352,100.0
+88,Maryborough Lfge Station,QLD,,Landfill Gas,-25.5384947,152.7034191,100.0
+89,Caboolture Lfge Station,QLD,,Landfill Gas,-27.0849748,152.9515862,100.0
+90,Ross River Solar Farm,QLD,,Solar,-19.4130191,146.7207946,100.0
+91,Bunya Lfge Station,QLD,,Landfill Gas,-27.3741845,152.9304003,100.0
+92,Benaraby Lfge Station,QLD,,Landfill Gas,-24.0019387,151.3295843,100.0
+93,Tamala Park Lfg Power Station,WA,,Landfill Gas,-31.7077611,115.7266133,100.0
+94,Red Hill Lfg Power Station,WA,,Landfill Gas,-31.8548072,116.0538776,100.0
+95,Kalamunda Power Station,WA,,Diesel,-31.9733275,116.0604722,100.0
+96,Lal Lal Wind Farm,VIC,,Wind,-37.6307776,144.0237521,100.0
+97,Bannerton Solar Farm,VIC,,Solar,-34.7507932,142.8038385,100.0
+98,Albury Solar Facility,NSW,,Solar,-36.0751193,146.9094852,100.0
+99,Awaba Renewable Energy Facility,NSW,,Landfill Gas,-33.0086146,151.5475816,100.0
+100,Ballarat Renewable Energy Facility,VIC,,Landfill Gas,-37.5621587,143.8502556,100.0
+101,Bendigo Renewable Energy Facility,VIC,,Landfill Gas,-36.75961960000001,144.2785764,100.0
+102,Raymond Terrace Renewable Energy Facility,NSW,,Landfill Gas,-32.7573408,151.748173,100.0
+103,Newcastle Renewable Energy Facility,NSW,,Landfill Gas,-32.9282712,151.7816802,100.0
+104,Nawma Solar Facility,SA,,Solar,-34.7383029,138.6355222,49.090909090909086
+105,Nawma Renewable Energy Facility,SA,,Landfill Gas,-34.7383029,138.6355222,56.868686868686865
+106,Mornington Peninsula Renewable Energy Facility,VIC,,Landfill Gas,-38.2854053,145.093449,90.86956521739131
+107,Mc Robies Gully Renewable Energy Facility,TAS,,Landfill Gas,-42.0409059,146.8087322,41.42857142857142
+108,Ipswich Renewable Energy Facility,QLD,,Landfill Gas,-27.614614,152.7608421,100.0
+109,Henderson Renewable Energy Facility,WA,,Landfill Gas,-32.1544818,115.7752419,100.0
+110,Hampton Park Renewable Energy Facility,VIC,,Landfill Gas,-38.032286,145.2678469,100.0
+111,Glenorchy Renewable Energy Facility,TAS,,Gas,-42.833056,147.275833,100.0
+112,Eastern Creek 2 Renewable Energy Facility,NSW,,Landfill Gas,-33.8102184,150.85064,100.0
+113,Drysdale Renewable Energy Facility,VIC,,Landfill Gas,-38.1728207,144.5708508,100.0
+114,Darwin Renewable Energy Facility,NT,,Landfill Gas,-12.4637333,130.8444446,100.0
+115,Copping Renewable Energy Facility,TAS,,Landfill Gas,-42.8198042,147.8013593,100.0
+116,Caloundra Renewable Energy Facility,QLD,,Landfill Gas,-26.8043999,153.1254643,100.0
+117,Kennedy Energy Park,QLD,,Wind,-20.8740458,144.4128001,100.0
+118,Woodlawn Wind Farm,NSW,,Wind,-35.1878364,149.524134,100.0
+119,Hydro Power Station - Cethana,TAS,,Hydro,-41.4798866,146.147545,100.0
+120,Hydro Power Station - Lemonthyme,TAS,,Hydro,-42.0409059,146.8087322,44.0
+121,Hydro Power Station - Reece,TAS,,Hydro,-42.0409059,146.8087322,42.0
+122,Hydro Power Station - Poatina,TAS,,Hydro,-41.7958243,146.9610493,100.0
+123,Hydro Power Station - Parangana,TAS,,Hydro,-41.630016,146.2200452,100.0
+124,Hydro Power Station - Paloona,TAS,,Hydro,-41.2581401,146.2699943,100.0
+125,Hydro Power Station - Meadowbank,TAS,,Hydro,-42.6362629,146.8488872,100.0
+126,Hydro Power Station - Mackintosh,TAS,,Hydro,-42.0409059,146.8087322,44.0
+127,Hydro Power Station - Liapootah,TAS,,Hydro,-42.3830736,146.5080064,84.78260869565217
+128,Hydro Power Station - Lake Margaret Upper,TAS,,Hydro,-42.0039252,145.5442864,100.0
+129,Smithfield Gas Turbine,NSW,,Gas,-33.8535722,150.9406861,100.0
+130,Hydro Power Station - Lake Margaret Lower,TAS,,Hydro,-42.0039252,145.5442864,100.0
+131,Hydro Power Station - Lake Echo,TAS,,Hydro,-42.1581419,146.6456158,100.0
+132,Hydro Power Station - John Butters,TAS,,Hydro,-42.1548711,145.5345778,90.66666666666666
+133,Hydro Power Station - Gordon,TAS,,Hydro,-43.26312830000001,147.2389971,100.0
+134,Hydro Power Station - Fisher & Rowallan,TAS,,Hydro,-42.0409059,146.8087322,41.91489361702128
+135,Hydro Power Station - Devils Gate,TAS,,Hydro,-42.0409059,146.8087322,43.65853658536585
+136,Hydro Power Station - Cluny,TAS,,Hydro,-42.0409059,146.8087322,42.0
+137,Hydro Power Station - Repulse,TAS,,Hydro,-42.0409059,146.8087322,41.35135135135135
+138,Hydro Power Station - Tarraleah,TAS,,Hydro,-42.301225,146.4503471,100.0
+139,Hydro Power Station - Tods Corner,TAS,,Hydro,-41.9695227,146.796318,100.0
+140,Hydro Power Station - Trevallyn,TAS,,Hydro,-41.42252269999999,147.1121213,89.70588235294117
+141,Parep Wind,SA,,Wind,-32.5565655,137.8642145,48.84615384615384
+142,Lake Bonney Stage 12 & 3 Wind Farm,SA,,Wind,-34.2212234,140.4463218,78.125
+143,Lake Bonney Bess,SA,,Battery,-34.2212234,140.4463218,87.03703703703704
+144,Capital Wind Farm,NSW,,Wind,-35.1878487,149.5241353,100.0
+145,Bolivar Power Station,SA,,Gas,-34.7772551,138.5826136,100.0
+146,Bodangora Wind Farm,NSW,,Wind,-32.4071283,149.04133,100.0
+147,Avonlie Solar Farm,NSW,,Solar,-34.9189567,146.609497,100.0
+148,Alinta Wind Farm,WA,,Wind,-28.9024923,114.8927165,83.52941176470588
+149,Power Station - Tamar Valley,TAS,,Gas,-41.2179383,146.912786,100.0
+150,Power Station - King Island,TAS,,Diesel,-39.87534770000001,143.9370758,100.0
+151,Power Station - Flinders Island,TAS,,Wind,-39.9836386,148.052689,100.0
+152,Hydro Power Station - Wilmot,TAS,,Hydro,-41.388836,146.1772087,100.0
+153,Hydro Power Station - Wayatinah,TAS,,Hydro,-42.3886455,146.4997426,100.0
+154,Hydro Power Station - Tungatinah,TAS,,Hydro,-42.2967833,146.4566074,100.0
+155,Hydro Power Station - Tribute,TAS,,Hydro,-42.0409059,146.8087322,45.13513513513514
+156,Coober Pedy Facility,SA,,Wind,-29.013516,134.7544219,100.0
+157,Bidyadanga Facility,WA,,Diesel,-18.6847951,121.7798344,83.84615384615384
+158,Beagle Bay Facility,WA,,Diesel,-16.9830116,122.6651831,83.84615384615384
+159,Darling Downs Solar Farm,QLD,,Solar,-27.5299906,150.5820676,100.0
+160,Braemar 2 Power Station,QLD,,Coal Seam Methane,-27.113373,150.9055138,100.0
+161,Port Hedland Power Station,WA,,Gas,-20.4280016,118.5502998,100.0
+162,Newman Power Station,WA,,Gas,-23.3439244,119.7090905,100.0
+163,Emu Downs Wind Farm,WA,,Wind,-30.4756515,115.381241,100.0
+164,Emu Downs Solar Farm,WA,,Solar,-30.48468,115.415795,100.0
+165,Dugald River Solar Farm,QLD,,Solar,-20.24069088855991,140.1855036398917,100.0
+166,Diamantina Power Station,QLD,,Gas,-20.7830295,139.4829711,100.0
+167,Badgingarra Wind Farm,WA,,Wind,-30.3988319,115.5547078,100.0
+168,Alinta Pinjarra Generation Facility,WA,,Gas,-32.6298522,115.8734939,100.0
+169,Badgingarra Solar Farm,WA,,Solar,-30.4616528,115.3462526,100.0
+170,Molong Solar Farm,NSW,,Solar,-33.0896944,148.9124849,100.0
+171,Hillston Sun Farm,NSW,,Solar,-33.519282,145.5288354,90.66666666666666
+172,Yandin Wind Farm,WA,,Wind,-30.7682763,115.6429709,79.6774193548387
+173,Wagerup Power Station,WA,,Gas,-32.9169481,115.9171125,100.0
+174,Loy Yang B Power Station,VIC,,Brown Coal,-38.2567843,146.5860271,100.0
+175,Braemar Power Station,QLD,,Coal Seam Methane,-27.113373,150.9055138,100.0
+176,Karratha Power Station,WA,,Gas,-20.7336955,116.8447057,100.0
+177,Osborne Facility,SA,,Gas,-34.7963003,138.5015491,100.0
+178,Childers Solar Farm,QLD,,Solar,-25.3000679,152.4048832,100.0
+179,Susan River Solar Farm,QLD,,Solar,-25.4150161,152.7482407,100.0
+180,Bluewaters Power 1,WA,,Black Coal,-31.9535601,115.8517887,100.0
+181,Yarnima Power Station,WA,,Gas,-23.3435575,119.7109647,100.0
+182,Newtricity Developments Biala,NSW,,Wind,-34.6217632,149.2364477,100.0
+183,New Gullen Range Wind Farm,NSW,,Wind,-34.6149361,149.4595745,94.16666666666667
+184,Gullen Solar,NSW,,Solar,-34.605567,149.4626469,100.0
+185,Warradarge Wind Farm,WA,,Wind,-29.9385054,115.5336716,100.0
+186,Manildra Solar Farm,NSW,,Solar,-33.1854769,148.689159,100.0
+187,Beryl Solar Farm,NSW,,Solar,-32.3580309,149.4680762,100.0
+188,Bald Hills Wind Farm,VIC,,Wind,-38.7478299,145.9494813,100.0
+189,Facility,VIC,,Wind,-36.9847807,143.3906074,47.5
+190,Nevertire Solar Farm,NSW,,Solar,-31.8298168,147.7076416,100.0
+191,Kiata Wind Farm,VIC,,Wind,-36.3976929,141.7468272,100.0
+192,Karadoc Solar Farm,VIC,,Solar,-34.4161986,142.2521812,100.0
+193,The Hayman Solar Farm Trust,QLD,,Solar,-20.4875155,147.7447776,100.0
+194,The Daydream Solar Farm Trust,QLD,,Solar,-22.575197,144.0847926,44.35897435897436
+195,Bairnsdale Power Station,VIC,,Gas,-37.8428384,147.563966,100.0
+196,Yarrawonga Hydro,VIC,,Hydro,-36.0260723,146.0003241,100.0
+197,Callide B Power Station,QLD,,Black Coal,-24.2927187,150.4933758,100.0
+198,Barker Inlet Power Station,SA,,Gas,-34.8043219,138.5249106,100.0
+199,Copeton Hydro,NSW,,Hydro,-29.8861564,150.8934134,100.0
+200,Coopers Gap Wind Farm,QLD,,Wind,-26.732897,151.4721505,100.0
+201,Clover Hydro,VIC,,Hydro,-36.9847807,143.3906074,51.0
+202,Burrendong Hydro,NSW,,Hydro,-32.68234,149.169464,78.46153846153845
+203,Broken Hill Solar Plant,NSW,,Solar,-31.9810692,141.3900911,100.0
+204,Bogong Power Station,VIC,,Hydro,-36.8057885,147.2281158,100.0
+205,Bayswater Power Station,NSW,,Black Coal,-32.3838413,150.9522752,100.0
+206,Banimboola Hydro,VIC,,Hydro,-36.5335771,147.4603458,83.84615384615384
+207,West Kiewa Hydro,VIC,,Hydro,-36.76676391224942,147.1703968224731,83.84615384615384
+208,Adani Rugby Run Solar Farm,QLD,,Solar,-22.1440625,147.9142556,88.33333333333333
+209,New England Solar Farm,NSW,,Solar,-31.2532183,146.921099,56.486486486486484
+210,Waubra Wind Farm,VIC,,Wind,-37.3946388,143.6386011,100.0
+211,Mt Gellibrand Wind Farm,VIC,,Wind,-38.2579656,143.7995697,95.71428571428571
+212,Mortlake South Wind Farm,VIC,,Wind,-38.1273837,142.8574093,86.59574468085106
+213,Gunning Wind Farm,NSW,,Wind,-34.6905625,149.4270092,100.0
+214,Cathedral Rocks Wind Farm,SA,,Wind,-34.8650514,135.5967417,100.0
+215,Dartmouth Hydro,VIC,,Hydro,-36.5324694,147.4961766,100.0
+216,Eildon Hydro,VIC,,Hydro,-37.2341601,145.9083365,100.0
+217,Glenbawn Hydro,NSW,,Hydro,-32.1080329,150.985732,100.0
+218,Hallett (Stage 1) Wind Farm,SA,,Wind,-33.4113253,138.8927621,100.0
+219,Wattle Point Wind Farm,SA,,Wind,-35.1117422,137.7212617,100.0
+220,Torrens Island Power Station,SA,,Gas,-34.8066718,138.5232577,100.0
+221,Somerton Power Station,VIC,,Gas,-37.6314781,144.9529872,88.94736842105263
+222,Silverton Wind Farm,NSW,,Wind,-31.8845633,141.222982,100.0
+223,Rubicon Hydro Scheme,VIC,,Hydro,-37.32715779999999,145.8605406,67.5609756097561
+224,Pindari Hydro,NSW,,Hydro,-31.2532183,146.921099,45.0
+225,Oaklands Hill Wind Farm,VIC,,Wind,-37.683252,142.551115,100.0
+226,Nyngan Solar Plant,NSW,,Solar,-31.5662057,147.0707349,100.0
+227,Mckay Creek Hydro,VIC,,Hydro,-36.8584393,147.2349767,85.0
+228,Macarthur Wind Farm,VIC,,Wind,-38.0490795,142.1915163,100.0
+229,Loy Yang Power Station And Mine,VIC,,Brown Coal,-38.2537069,146.5756631,96.95652173913044
+230,Kwinana Swift Power Station,WA,,Gas,-32.2320792,115.7787256,79.0
+231,Hallett (Stage 5) Wind Farm,SA,,Wind,-33.4113253,138.8927621,100.0
+232,Hallett (Stage 4) Wind Farm,SA,,Wind,-33.4113253,138.8927621,100.0
+233,Hallett (Stage 2) Wind Farm,SA,,Wind,-33.4113253,138.8927621,100.0
+234,Bluewaters Power 2,WA,,Black Coal,-31.9535601,115.8517887,100.0
+235,Callide C Power Station,QLD,,Black Coal,-24.2927187,150.4933758,100.0
+236,Ardyaloon Facility,WA,,Diesel,-16.4469782,123.0597129,100.0
+237,Pine Creek A Power Station,NT,,Gas,-13.8226918,131.8344229,100.0
+238,Grosvenor 2 Wcmg Power Station,QLD,,Waste Coal Mine Gas,-25.4280672,151.1771816,100.0
+239,Grosvenor 1 Wcmg Power Station,QLD,,Waste Coal Mine Gas,-25.4280672,151.1771816,100.0
+240,Looma Ngd Power Station,WA,,Diesel,-18.0398016,124.1493803,100.0
+241,Halls Creek Lng Power Station,WA,,Gas,-18.2229842,127.6701399,100.0
+242,Fitzroy Crossing Lng Power Station,WA,,Gas,-18.19797,125.5670892,100.0
+243,Derby Lng Power Station,WA,,Gas,-17.309288,123.6401839,100.0
+244,Broome Lng Power Station,WA,,Gas,-17.96182,122.236998,100.0
+245,Mcarthur River Power Station,NT,,Gas,-16.11427123151219,136.3288903783971,100.0
+246,Browns Plains Lfg Power Station,QLD,,Landfill Gas,-27.6624358,153.0527734,100.0
+247,Springvale Lfg Power Station,VIC,,Landfill Gas,-37.9487211,145.1529433,100.0
+248,Corio Lfg Power Station,VIC,,Landfill Gas,-38.0741708,144.3585808,100.0
+249,Clayton Lfg Power Station,VIC,,Landfill Gas,-37.9145479,145.127492,100.0
+250,Brooklyn Lfg Power Station,VIC,,Landfill Gas,-37.8173492,144.8465361,100.0
+251,Broadmeadows Lfg Power Station,VIC,,Landfill Gas,-37.6858788,144.9246674,100.0
+252,Berwick Lfg Power Station,VIC,,Landfill Gas,-38.0309443,145.3437469,100.0
+253,Wingfield 2 Lfg Power Station,SA,,Landfill Gas,-34.8413535,138.54613,100.0
+254,Moranbah North Cmm Power Station,QLD,,Waste Coal Mine Gas,-21.8853292,147.9657585,76.66666666666666
+255,Alkimos Beach Community Battery,WA,,Battery,-31.6283614,115.69034,100.0
+256,Bremer Bay Wind Diesel Power Station,WA,,Wind,-34.3928168,119.378766,100.0
+257,Cockburn Power Station,WA,,Gas,-32.2003779,115.7740725,100.0
+258,Cohuna Solar Farm,VIC,,Solar,-35.8806392,144.2214594,100.0
+259,Bungala Two Solar Farm,SA,,Solar,-35.44673379682987,138.3113974590745,79.0
+260,Bungala One Solar Farm,SA,,Solar,-32.4157497,137.8486525,96.3157894736842
+261,Ravensthorpe Power Station,WA,,Diesel,-33.5817351,120.0470727,100.0
+262,Vpp4S,WA,,Battery,-27.6728168,121.6283098,36.36363636363637
+263,Pinjar Gas Turbine Station,WA,,Gas,-31.62058739999999,115.8208094,100.0
+264,Mungarra Gas Turbine Station,WA,,Gas,-22.6849341,117.7945579,78.69565217391303
+265,Muja Power Station,WA,,Black Coal,-33.446204,116.3065633,100.0
+266,Kwinana Power Station,WA,,Gas,-32.2002686,115.7759049,52.272727272727266
+267,Kwinana Battery Energy Storage Site,WA,,Battery,-32.1982443,115.7785157,96.1111111111111
+268,Kalgoorlie Gas Turbine Station,WA,,Gas,-30.749,121.466,76.66666666666666
+269,Kalbarri Wind Farm,WA,,Wind,-27.8983075,114.1945476,100.0
+270,Hopetoun Wind Diesel Power Station,WA,,Diesel,-33.9216173,120.1350156,100.0
+271,Coral Bay Wind Diesel Power Station,WA,,Diesel,-23.1422976,113.7723112,100.0
+272,Collie Power Station,WA,,Black Coal,-33.341898,116.2622544,100.0
+273,Wingfield 1 Lfg Power Station,SA,,Landfill Gas,-34.8413535,138.54613,100.0
+274,Lucas Heights 2 Lfg Power Station,NSW,,Landfill Gas,-34.0506403,150.9872444,100.0
+275,Chinchilla Bess,QLD,,Battery,-26.7458787,150.6271468,100.0
+276,Clare Solar Farm,QLD,,Solar,-19.8396942,147.2103537,100.0
+277,Royalla Solar Farm,ACT,,Solar,-35.4897929,149.1430018,100.0
+278,Collgar Wind Farm,WA,,Wind,-31.9509006,115.8496117,70.83333333333334
+279,Cullerin Range Wind Farm,NSW,,Wind,-34.8180225,149.399069,100.0
+280,Wivenhoe Power Station,QLD,,Hydro,-22.575197,144.0847926,47.5
+281,Swanbank E Power Station,QLD,,Gas,-27.6541138,152.8165514,100.0
+282,Kareeya Power Station,QLD,,Hydro,-17.767023,145.5780181,100.0
+283,Barron Gorge Power Station,QLD,,Hydro,-16.8509999,145.6468624,100.0
+284,Glenrowan Solar Farm,VIC,,Solar,-36.4734501,146.1763697,100.0
+285,Lucas Heights 1 Lfg Power Station,NSW,,Landfill Gas,-34.0506403,150.9872444,100.0
+286,Cherry Tree Wind Farm,VIC,,Wind,-37.0820599,145.2761434,100.0
+287,White Rock Wind Farm,NSW,,Wind,-29.7624218,151.5447433,100.0
+288,Condong Power Plant,NSW,,Wood,-28.3117883,153.4363815,100.0
+289,Broadwater Power Plant,NSW,,Wood,-29.0145838,153.4300366,100.0
+290,Canunda Wind Farm,SA,,Wind,-37.6613687,140.2531151,100.0
+291,Kogan Creek Power Station,QLD,,Black Coal,-26.9146137,150.746994,100.0
+292,Dundonnell Wind Farm,VIC,,Wind,-37.8411508,142.8755802,98.29268292682926
+293,Darlington Point Solar Farm,NSW,,Solar,-34.6473191,146.0357394,100.0
+294,Gannawarra Solar Farm,VIC,,Solar,-35.7350558,143.7794624,100.0
+295,Gess Projectco,VIC,,Battery,-36.9847807,143.3906074,49.090909090909086
+296,Jacks Gully Lfg Power Station,NSW,,Landfill Gas,-30.77061538644708,152.4718795408291,100.0
+297,Grange Avenue Lfg Power Station,NSW,,Landfill Gas,-33.701442,150.8513512,100.0
+298,Eastern Creek Lfg Power Station,NSW,,Landfill Gas,-33.8102184,150.85064,100.0
+299,Jabiru Power Station,NT,,Diesel,-12.6532148,132.8532785,100.0
+300,German Creek Cmm Power Station,QLD,,Waste Coal Mine Gas,-25.47614107456473,152.8968730508393,100.0
+301,Tower Csm Power Station,NSW,,Waste Coal Mine Gas,-31.2532183,146.921099,55.78947368421053
+302,Appin Csm Power Station,NSW,,Waste Coal Mine Gas,-34.200914,150.7874904,100.0
+303,Tahmoor Wcmg Power Station,NSW,,Waste Coal Mine Gas,-34.2246566,150.5929466,100.0
+304,Oaky Creek Wcmg Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365,100.0
+305,Oaky Creek Ii Wcmg Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365,100.0
+306,Glennies Creek Wcmg Power Station,NSW,,Waste Coal Mine Gas,-32.4612156,151.1069328,100.0
+307,The Ress 2 Trust,NSW,,Battery,-31.2532183,146.921099,57.096774193548384
+308,The Ress 1 Trust,NSW,,Battery,-31.2532183,146.921099,57.096774193548384
+309,The Dpess Trust,NSW,,Battery,-31.2532183,146.921099,58.0
+310,Hamilton Solar Farm,NT,,Solar,-19.4914108,132.5509603,52.7027027027027
+311,Reedy Creek Renewable Energy Facility,QLD,,Landfill Gas,-28.1099597,153.4055706,100.0
+312,Coconut Island Remote Generation,QLD,,Diesel,-10.0499406,143.0676416,74.21052631578948
+313,Rochedale Renewable Energy Facility,QLD,,Landfill Gas,-27.56924,153.1164813,100.0
+314,Wyndham Power Station & Distribution Network,WA,,Diesel,-15.4869187,128.1221728,100.0
+315,Limondale Solar Farm,NSW,,Solar,-34.7705042,143.5128948,100.0
+316,Yarranlea Solar Farm,QLD,,Solar,-27.7240394,151.5311005,100.0
+317,Wonthaggi Wind Farm,VIC,,Wind,-38.6073719,145.547975,100.0
+318,Yungngora Power Station & Yungngora Distribution Network,WA,,Diesel,-18.5015925,124.8277277,100.0
+319,Yiyili Power Station & Distribution Network,WA,,Diesel,-27.6728168,121.6283098,53.33333333333333
+320,Yandeyarra Power Station & Distribution Network,WA,,Diesel,-21.2836251,118.4015132,52.10526315789474
+321,Yakanarra Power Station & Distribution Network,WA,,Diesel,-18.6712817,125.2980961,100.0
+322,Wurreranginy Power Station & Distribution Network,WA,,Diesel,-17.2754566,128.0508176,57.096774193548384
+323,Wilga Park Power Station,NSW,,Coal Seam Methane,-30.3634841,149.6771233,100.0
+324,Woolah Power Station & Distribution Network,WA,,Diesel,-32.59026,115.7752229,76.66666666666666
+325,Wirrimanu Power Station & Distribution Network,WA,,Diesel,-20.1433191,127.982559,38.23529411764706
+326,Wingellina (Irrunytju) Power Station & Distribution Network,WA,,Diesel,-26.066893,128.9305375,100.0
+327,Warralong Power Station & Distribution Network,WA,,Diesel,-20.6488601,119.5904529,100.0
+328,Warburton Power Station & Distribution Network,WA,,Diesel,-26.1350046,126.5791676,100.0
+329,Warakurna Power Station & Distribution Network,WA,,Diesel,-25.0012239,128.287707,100.0
+330,Wangkatjungka Power Station & Distribution Network,WA,,Diesel,-18.8837606,125.9274063,80.55555555555556
+331,Salt Creek Wind Farm,VIC,,Wind,-37.9338859,142.7878918,100.0
+332,Sebastopol Solar Farm,NSW,,Solar,-34.602951,147.5548858,100.0
+333,Ywf,VIC,,Wind,-36.9847807,143.3906074,30.0
+334,Oakey Power Station,QLD,,Gas,-27.4182658,151.6810198,100.0
+335,Hez Power Station,NSW,,Gas,-32.8360221,151.4503083,100.0
+336,Colongra Power Station,NSW,,Gas,-33.2094402,151.5457289,100.0
+337,Angaston Power Station,SA,,Diesel,-34.5035074,139.0228902,100.0
+338,Snowtown Wind Farm,SA,,Wind,-33.7140884,138.1408256,100.0
+339,Woolnorth Studland Bay Wind Farm,TAS,,Wind,-40.7848399,144.7294621,100.0
+340,Woolnorth Bluff Point Wind Farm,TAS,,Wind,-40.7396138,144.6893962,100.0
+341,Musselroe Wind Farm,TAS,,Wind,-40.7803916,148.0104827,100.0
+342,Newgen Neerabup Power Station,WA,,Gas,-31.6711775,115.801039,100.0
+343,Baking Board Solar Farm,QLD,,Solar,-26.7211656,150.5541702,100.0
+344,Gangarri Solar Farm,QLD,,Solar,-26.2690166,149.7643865,100.0
+345,Vales Point Power Station,NSW,,Black Coal,-33.1620493,151.5407221,100.0
+346,Williamsdale Solar Farm,ACT,,Solar,-35.5711406,149.1285092,100.0
+347,Swan Hill Solar Farm,VIC,,Solar,-35.3444511,143.5224671,100.0
+348,Mount Majura Solar Farm,ACT,,Solar,-35.236124,149.1968059,100.0
+349,Maryrorough Solar Farm,QLD,,Solar,-22.575197,144.0847926,47.5
+350,Karratha Solar Farm,WA,,Solar,-20.7336955,116.8447057,100.0
+351,Wanarn Power Station & Distribution Network,WA,,Diesel,-25.2832476,127.5420315,100.0
+352,Wakathuni Power Station & Distribution Network,WA,,Diesel,-22.8677898,117.8312575,100.0
+353,Tjuntjuntjara Power Station & Distribution Network,WA,,Diesel,-29.339985,127.097397,100.0
+354,Burringurrah Power Station & Distribution Network,WA,,Diesel,-24.6494703,116.9327978,100.0
+355,Jigalong Power Station & Distribution Network,WA,,Diesel,-23.3589749,120.781313,100.0
+356,Jarlmadangah Power Station & Distribution Network,WA,,Diesel,-18.0120348,124.0089038,86.0
+357,Jameson Power Station & Distribution Network,WA,,Diesel,-25.8634431,127.6717073,100.0
+358,Gascoyne Junction Power Station & Distribution Network,WA,,Diesel,-25.0497212,115.2097733,100.0
+359,Denham Power Station & Denham Distribution Network,WA,,Diesel,-25.9282531,113.5398582,100.0
+360,Cosmo Newberry Power Station & Distribution Network,WA,,Diesel,-27.9924254,122.9014324,68.88888888888889
+361,Carnarvon Power Station & Distribution Network,WA,,Gas,-24.8838363,113.6570584,100.0
+362,Blackstone Power Station & Distribution Network,WA,,Diesel,-27.6728168,121.6283098,54.0625
+363,Ringer Soak Power Station & Distribution Network,WA,,Diesel,-18.7939033,128.6153259,57.096774193548384
+364,Windy Hill Wind Farm,QLD,,Wind,-17.5945918,145.5313612,100.0
+365,Townsville Power Station,QLD,,Coal Seam Methane,-19.20158,146.6183471,100.0
+366,Toora Wind Farm,VIC,,Wind,-38.6534438,146.3402295,100.0
+367,Starfish Hill Wind Farm,SA,,Wind,-35.5787555,138.1302294,100.0
+368,Ratch-Australia Collinsville Solar Pv,QLD,,Solar,-20.5530632,147.8442539,100.0
+369,Mount Emerald Wind Farm,QLD,,Wind,-17.1332484,145.3800374,100.0
+370,Kemerton Power Station,WA,,Gas,-33.1633786,115.7807467,100.0
+371,Kalumburu Power Station & Distribution Network,WA,,Diesel,-14.2917439,126.646165,100.0
+372,Karratha Temporary Generation Power Station,WA,,Diesel,-20.7336955,116.8447057,100.0
+373,Kiwirrkurra Power Station & Distribution Network,WA,,Diesel,-22.9051872,126.3850706,87.03703703703704
+374,Kunawarritji Power Station & Distribution Network,WA,,Diesel,-22.3286556,124.7269678,100.0
+375,Punmu Power Station & Distribution Network,WA,,Diesel,-22.0439359,123.1213566,100.0
+376,Parnngurr Power Station & Distribution Network,WA,,Diesel,-22.8172976,122.5976261,75.0
+377,Pandanus Park Power Station & Distribution Network,WA,,Diesel,-17.7361373,123.6585083,80.55555555555556
+378,Onslow Power Station & Onslow Distribution Network,WA,,Gas,-21.6671744,115.105188,100.0
+379,Nullagine Power Station & Nullagine Distribution Network,WA,,Diesel,-21.8864147,120.1080446,100.0
+380,Murchison Radio Astronomy Power Station And Distribution Network,WA,,Diesel,-26.7030592,116.6705579,66.03960396039604
+381,Muludja Power Station & Distribution Network,WA,,Diesel,-18.1598284,125.7608283,70.83333333333334
+382,Mulan Power Station & Distribution Network,WA,,Diesel,-27.6728168,121.6283098,56.101694915254235
+383,Mount Margaret Power Station & Distribution Network,WA,,Diesel,-28.8313889,122.1905556,100.0
+384,Mindibungu Power Station & Distribution Network,WA,,Diesel,-19.559601,127.664299,45.272727272727266
+385,Menzies Power Station & Distribution Network,WA,,Diesel,-29.6935942,121.0289555,100.0
+386,Marble Bar Power Station & Marble Bar Distribution Network,WA,,Diesel,-21.1713985,119.7441577,100.0
+387,Laverton Power Station & Distribution Network,WA,,Diesel,-28.6257407,122.4018661,100.0
+388,Kupungarri Power Station & Distribution Network,WA,,Diesel,-16.7160081,125.9272598,76.66666666666666
+389,Kununurra Power Station & Kununurra Distribution Network,WA,,Diesel,-15.7783483,128.7439001,100.0
+390,Laverton North Power Station,VIC,,Gas,-37.8415283,144.787944,91.6
+391,Lonsdaleport Stanvac Power Station,SA,,Diesel,-35.1102132,138.4909081,92.5531914893617
+392,Snowy Hydro Ltd,NSW,,Hydro,-31.2532183,146.921099,48.66666666666667
+393,Stanhope Solar Project No 4,VIC,,Solar,-36.4481015,144.9822237,100.0
+394,Kiamal Solar Farm,VIC,,Solar,-35.0181236,142.3029207,100.0
+395,Snowtown Wind Farm Stage 2,SA,,Wind,-33.7140884,138.1408256,100.0
+396,Snowtown South Wind Farm,SA,,Wind,-33.7809175,138.2149099,100.0
+397,Suntop Solar Farm,NSW,,Solar,-32.5799598,148.8382415,100.0
+398,Wunghnu Project,VIC,,Solar,-36.1531794,145.4317883,100.0
+399,Stanhope Solar Project,VIC,,Solar,-36.4481015,144.9822237,100.0
+400,Stanhope Solar Project No 5,VIC,,Solar,-36.4481015,144.9822237,100.0
+401,Stanhope Solar Project No 3,VIC,,Solar,-36.4481015,144.9822237,100.0
+402,Girgarre Project,VIC,,Solar,-36.3987738,144.9807442,100.0
+403,Stanhope Solar Project No 2,VIC,,Solar,-36.4481015,144.9822237,100.0
+404,Numurkah Project,VIC,,Solar,-36.0884314,145.4422436,100.0
+405,Numurkah Project No 2,VIC,,Solar,-36.0933163,145.4355487,63.93939393939394
+406,Katamatite Project,VIC,,Solar,-36.0760805,145.6871835,100.0
+407,Greentech 6,VIC,,Solar,-36.9847807,143.3906074,37.368421052631575
+408,Greentech 5,VIC,,Solar,-36.9847807,143.3906074,37.368421052631575
+409,Greentech 3,VIC,,Solar,-36.9847807,143.3906074,37.368421052631575
+410,Kalgoorlie Power Station,WA,,Gas,-30.749,121.466,76.66666666666666
+411,Kambalda Power Station,WA,,Gas,-31.1919033,121.6740952,100.0
+412,Leinster Power Station,WA,,Gas,-27.9160232,120.6991024,100.0
+413,Mt Keith Power Station,WA,,Gas,-27.281731,120.501701,73.75
+414,Woolooga Sf,QLD,,Solar,-25.989681,152.4022865,100.0
+415,Glenrowan West Solar Farm,VIC,,Solar,-36.4881172,146.1454925,100.0
+416,Winton Solar Farm,VIC,,Solar,-36.4997641,146.1142323,100.0
+417,Willogoleche Wind Farm,SA,,Wind,-33.4495523,138.7973036,100.0
+418,Wild Cattle Hill Wind Farm,TAS,,Wind,-42.0409059,146.8087322,46.470588235294116
+419,White Rock Solar Farm,NSW,,Solar,-29.7632925,151.5524023,100.0
+420,West Wyalong Sf,NSW,,Solar,-33.9223568,147.2026202,100.0
+421,Weipa Solar Power Station,QLD,,Solar,-12.6492936,141.8469901,76.66666666666666
+422,Cocos Keeling Islands - West Island Generation,WA,,Diesel,-16.8562618,122.1135665,100.0
+423,Cocos Keeling Islands - Home Island Generation,WA,,Diesel,-27.6728168,121.6283098,52.22222222222222
+424,Rocky Point Sugar Mill Cogeneration,QLD,,Bagasse,-27.7347049,153.327423,100.0
+425,Wandoan Solar Farm 1,QLD,,Solar,-26.1216493,149.9609375,100.0
+426,Rockingham Renewable Energy Facility,WA,,Landfill Gas,-32.2780969,115.7351399,100.0
+427,Tailem Bend 2 Hybrid Renewable Power Station,SA,,Solar,-35.252887,139.4534849,100.0
+428,South Hedland Power Station,WA,,Gas,-20.4293262,118.5442718,100.0
+429,Greentech 2,VIC,,Solar,-36.9847807,143.3906074,37.368421052631575
+430,Girgarre Project 2,VIC,,Solar,-36.3987738,144.9807442,100.0
+431,Valley Power,VIC,,Gas,-36.9847807,143.3906074,51.0
+432,Ord Hydro,WA,,Hydro,-16.1200015,128.738173,100.0
+433,Bango Wind Farm,NSW,,Wind,-34.5517015,148.7322235,100.0
+434,Yambuk Wind Farm,VIC,,Wind,-38.2991878,142.0269704,100.0
+435,Yaloak South Wind Farm,VIC,,Wind,-37.7164742,144.2419466,100.0
+436,William Hovell Hydro,VIC,,Hydro,-36.9252158,146.3894175,91.25
+437,The Drop Hydro,NSW,,Hydro,-35.7764688,145.7529468,80.9090909090909
+438,Taralga Wind Farm,NSW,,Wind,-34.4237104,149.8258649,100.0
+439,Portland Wind Farms,VIC,,Wind,-38.3644104,141.6251525,98.1081081081081
+440,Haughton Solar Farm,QLD,,Solar,-19.736582,147.0414676,100.0
+441,Echuca Solar Project,VIC,,Solar,-36.1404431,144.7511231,100.0
+442,Glenmaggie Hydro,VIC,,Hydro,-37.8758087,146.7174832,100.0
+443,Eildon Pondage Hydro,VIC,,Hydro,-37.2425444,145.906002,100.0
+444,Dromana Battery Energy Storage System,VIC,,Battery,-38.3361633,144.9740524,100.0
+445,Crowlands Wind Farm,VIC,,Wind,-37.1263843,143.1559074,98.1081081081081
+446,Codrington Wind Farm,VIC,,Wind,-38.2727138,141.9730619,77.6
+447,Clements Gap Wind Farm,SA,,Wind,-33.4809608,138.0987163,100.0
+448,Challicum Hills Wind Farm,VIC,,Wind,-37.3887311,143.0775131,100.0
+449,Boco Rock Wind Farm,NSW,,Wind,-36.5769554,149.125867,100.0
+450,Clarke Creek Wind Farm,QLD,,Wind,-22.8504461,149.4532524,100.0
+451,Crudine Ridge Wind Farm,NSW,,Wind,-32.8994051,149.6484026,100.0
+452,Murra Warra 1 Wind Farm,VIC,,Wind,-36.43748310000001,142.2256038,100.0
+453,Gunnedah Solar Farm,NSW,,Solar,-30.9618656,150.3398437,89.39393939393938
+454,Midlands Power Station,TAS,,Hydro,-42.1543445,147.4038321,56.486486486486484
+455,Snuggery Power Station,SA,,Diesel,-37.6641762,140.4157615,100.0
+456,Port Lincoln Power Station,SA,,Diesel,-34.7226381,135.8597449,100.0
+457,Mintaro Power Station,SA,,Gas,-33.9181674,138.7232044,100.0
+458,Dry Creek Power Station,SA,,Gas,-34.8474939,138.5818169,100.0
+459,Sunraysia Solar Farm,NSW,,Solar,-34.8215156,143.5087952,100.0
+460,Merredin Solar Farm,WA,,Solar,-31.5450952,118.2272246,100.0
+461,Bomen Solar Farm,NSW,,Solar,-35.0492632,147.4441281,100.0
+462,Stockyard Wind Farm,VIC,,Wind,-37.5518417,143.3142547,100.0
+463,Tarong Power Stations,QLD,,Black Coal,-26.7813053,151.9144592,98.29268292682926
+464,Stanwell Power Station,QLD,,Black Coal,-23.5091325,150.3208166,100.0
+465,Greenough River Solar Farm,WA,,Solar,-28.9038103,115.1115641,100.0
+466,Albany Windfarm,WA,,Wind,-35.0658656,117.7996621,79.6774193548387
+467,Sapphire Wind Farm,NSW,,Wind,-29.7045538,151.4240714,73.75
+468,Collector Wind Farm,NSW,,Wind,-33.839887,151.2083929,100.0
+469,Tailem Bend Solar Farm,SA,,Solar,-35.252887,139.4534849,100.0
+470,Twwf,VIC,,Wind,-36.9847807,143.3906074,41.66666666666667
+471,Origin Energy Eraring Battery,NSW,,Battery,-33.0653926,151.5196425,88.8
+472,Rye Park Wind Farm,NSW,,Wind,-34.6330637,148.9532541,100.0
+473,Waterloo Wind Farm,SA,,Wind,-34.00106030000001,138.9110041,100.0
+474,Granville Harbour Wind Farm,TAS,,Wind,-41.8078417,145.0351942,100.0
+475,Uranquinty Power Station,NSW,,Gas,-35.1793949,147.2149902,100.0
+476,Shoalhaven Scheme,NSW,,Hydro,-35.0810677,150.4892292,81.85185185185185
+477,Roma Power Station,QLD,,Gas,-26.5771878,148.8400888,100.0
+478,Quarantine Power Station,SA,,Gas,-34.7801689,138.5221239,100.0
+479,Mt Stuart Power Station,QLD,,Diesel,-19.35,146.7833333,76.66666666666666
+480,Oakey 1 Solar Farm,QLD,,Solar,-27.4441771,151.722869,100.0
+481,Mortlake Power Station,VIC,,Gas,-38.06297259999999,142.6678811,100.0
+482,Ladbroke Grove Power Station,SA,,Gas,-37.4567796,140.7829467,91.6
+483,La Trobe,VIC,,Gas,-38.255603,146.4719928,79.0
+484,Eraring Power Station,NSW,,Black Coal,-33.0653926,151.5196425,100.0
+485,Darling Downs Power Station,QLD,,Gas,-27.1164455,150.8954925,100.0
+486,Bendigo Solar Park,VIC,,Solar,-36.75961960000001,144.2785764,100.0
+487,Ballarat Solar Park,VIC,,Solar,-37.5621587,143.8502556,100.0
+488,Burrinjuck Hydro,NSW,,Hydro,-34.9814802,148.6176478,100.0
+489,Hume Hydro,NSW,,Hydro,-34.8372594,149.0145631,74.54545454545453
+490,Keepit Hydro,NSW,,Hydro,-30.8941167,150.5036412,100.0
+491,Mt Mercer Wind Farm,VIC,,Wind,-37.8318698,143.8884633,94.8780487804878
+492,Borroloola Generation,NT,,Diesel,-16.070278,136.307222,100.0
+493,Atitjere (Harts Range),NT,,Diesel,-22.985241,134.9315766,100.0
+494,Areyonga (Utju),NT,,Diesel,-24.0734509,132.2690068,52.4
+495,Aputula (Finke),NT,,Diesel,-25.5821522,134.5779806,65.0
+496,Amunturangu (Mount Liebig),NT,,Diesel,-23.2659591,131.2722316,52.10526315789474
+497,Ampilatwatja (Alparra Ammaroo),NT,,Diesel,-21.6579548,135.2265754,100.0
+498,Amanbidgi (Kildurk),NT,,Diesel,-16.1852745,129.6407049,66.0
+499,Alpurrurulam (Lake Nash),NT,,Diesel,-20.9841916,137.847666,100.0
+500,Snapper Point Power Station,SA,,Gas,-34.764415,138.507737,100.0
+501,Yurralyi Maya Power Station,WA,,Gas,-20.7637215,116.7427853,100.0
+502,West Angelas Power Station,WA,,Gas,-23.153984,118.7241516,98.62745098039215
+503,Paraburdoo Power Station,WA,,Gas,-23.223817,117.6136942,100.0
+504,Cape Lambert Power Station,WA,,Gas,-27.6728168,121.6283098,59.30232558139535
+505,Pelican Point Power Station,SA,,Gas,-34.7646862,138.5051512,100.0
+506,Mt Millar Wind Farm,SA,,Wind,-30.0002315,136.2091547,54.705882352941174
+507,Dulacca Wind Farm,QLD,,Wind,-26.6375429,149.8710871,100.0
+508,Gladstone Power Station,QLD,,Black Coal,-23.8487488,151.2183353,100.0
+509,Bulman,NT,,Diesel,-13.663028,134.3317308,100.0
+510,Wyndham Renewable Energy Facility,VIC,,Landfill Gas,-37.9119003,144.6533747,81.57894736842105
+511,Moorabool Wind Farm,VIC,,Wind,-37.7394582,144.1715885,100.0
+512,Metz Solar Farm,NSW,,Solar,-31.2532183,146.921099,53.33333333333333
+513,Wagga Wagga North Solar Farm,NSW,,Solar,-35.067067,147.4350063,100.0
+514,Junee Solar Farm,NSW,,Solar,-34.8111341,147.572842,100.0
+515,Corowa Solar Farm,NSW,,Solar,-35.9852523,146.3604583,100.0
+516,Wellington Solar Farm,NSW,,Solar,-32.5134503,148.9721397,100.0
+517,Wyong Renewable Energy Facility,NSW,,Landfill Gas,-33.2843475,151.4249427,100.0
+518,Woy Woy Renewable Energy Facility,NSW,,Landfill Gas,-33.4887953,151.3259426,100.0
+519,Kwinana Gas Fired Power Station,WA,,Gas,-32.2320792,115.7787256,79.0
+520,Swanbank Renewable Energy Facility,QLD,,Landfill Gas,-27.6646733,152.8205871,100.0
+521,Stapylton Renewable Energy Facility,QLD,,Landfill Gas,-27.7295742,153.2388459,100.0
+522,South Cardup Renewable Energy Facility,WA,,Landfill Gas,-32.2577875,115.9963935,100.0
+523,Shepparton Renewable Energy Facility,VIC,,Landfill Gas,-36.3811027,145.3993137,100.0
+524,Seaford Heights Solar Facility,SA,,Solar,-35.1932154,138.4949854,100.0
+525,Seaford Heights Renewable Energy Facility,SA,,Landfill Gas,-35.1932154,138.4949854,100.0
+526,Pap1,SA,,Solar,-30.0002315,136.2091547,37.368421052631575
+527,Moorabool South Wind Farm,VIC,,Wind,-38.0666212,144.2921636,100.0
+528,Moree Solar Farm,SA,,Solar,-29.56119339999999,149.8624335,0
+529,Moura Solar Farm Spv,QLD,,Solar,-24.5096478,150.0766799,100.0
+530,Mumbida Wind Farm,WA,,Wind,-29.0110631,114.9684225,100.0
+531,Western Downs Green Power Hub,QLD,,Solar,-22.575197,144.0847926,47.94871794871794
+532,Victorian Big Battery,VIC,,Battery,-36.9847807,143.3906074,68.62068965517241
+533,Parkes Solar Farm,NSW,,Solar,-33.1202708,148.0761678,100.0
+534,Numurkah Solar Farm,VIC,,Solar,-36.1596789,145.4738272,100.0
+535,Kaban Wind Farm,QLD,,Wind,-17.5216586,145.4123575,100.0
+536,Hwf3,SA,,Wind,-30.0002315,136.2091547,37.368421052631575
+537,Hwf2,SA,,Wind,-30.0002315,136.2091547,37.368421052631575
+538,Hwf1,SA,,Wind,-30.0002315,136.2091547,37.368421052631575
+539,Hornsdale Power Reserve,SA,,Battery,-33.085897,138.5183516,100.0
+540,Griffith Solar Farm,NSW,,Solar,-34.3134445,146.1164474,100.0
+541,Dubbo Solar Hub,NSW,,Solar,-32.2443908,148.614418,100.0
+542,Degrussa Solar Project,WA,,Solar,-30.6345323,116.9967707,83.33333333333333
+543,Coleambally Solar,NSW,,Solar,-34.8041228,145.8796545,100.0
+544,Bulgana Green Power Hub,VIC,,Wind,-37.03921589999999,142.9826272,100.0
+545,Murra Warra Ii Wind Farm,VIC,,Wind,-36.43748310000001,142.2256038,100.0
+546,Bulla Camp,NT,,Diesel,-15.7688748,130.0393456,100.0
+547,Wollert Renewable Energy Facility,VIC,,Landfill Gas,-37.6085118,145.0313459,100.0
+548,Daly Waters Generation,NT,,Diesel,-16.253333,133.369167,100.0
+549,Kings Canyon,NT,,Diesel,-24.2552941,131.5700131,100.0
+550,Chepstowe Wind Farm,ACT,,Wind,-37.5883172,143.5017139,0
+551,Visy Energy - Coolaroo Co-Gen,VIC,,Biofuel,-37.6612312,144.9370304,100.0
+552,Yulara Power Station,NT,,Gas,-25.2320231,130.9913732,100.0
+553,Weddell Power Station,NT,,Gas,-12.5772143,130.9502033,100.0
+554,Tennant Creek Power Station,NT,,Gas,-19.64591,134.1909565,100.0
+555,Ron Goodin Power Station,NT,,Gas,-19.4914108,132.5509603,60.0
+556,Owen Springs Power Station,NT,,Gas,-23.8632482,133.8253457,100.0
+557,Katherine Power Station,NT,,Gas,-14.4584827,132.244431,100.0
+558,Umbakumba,NT,,Diesel,-13.8616879,136.8117295,100.0
+559,Channel Island Power Station,NT,,Gas,-12.5550166,130.8663184,100.0
+560,Yuendumu,NT,,Diesel,-22.2539566,131.7953883,100.0
+561,Yarralin,NT,,Diesel,-16.4474276,130.8837408,100.0
+562,Wirliyatjarrayi (Willowra),NT,,Diesel,-21.2471627,132.6105377,62.94117647058824
+563,Wilora (Stirling),NT,,Diesel,-21.7404613,133.7311459,100.0
+564,Warruwi (Goulburn Is),NT,,Diesel,-11.6511842,133.3885099,100.0
+565,Walungurru (Kintore),NT,,Diesel,-23.2756448,129.3893238,66.2962962962963
+566,Diapur Wind Farm,ACT,,Wind,-35.4734679,149.0123679,52.272727272727266
+567,Ferguson Wind Farm,ACT,,Wind,-35.4734679,149.0123679,48.26086956521739
+568,Maroona Wind Farm,VIC,,Wind,-37.4187499,142.8243398,100.0
+569,Mortons Lane Wind Farm,ACT,,Wind,-35.4734679,149.0123679,55.2
+570,Msf,SA,,Solar,-30.0002315,136.2091547,37.77777777777778
+571,Elliot Generation,NT,,Gas,-17.5535633,133.5450973,70.83333333333334
+572,Yalgoo Town Power Station,WA,,Diesel,-28.3508702,116.7658255,100.0
+573,Wiluna Town Power Station,WA,,Diesel,-26.5943011,120.227356,100.0
+574,Sandstone Town Power Station,WA,,Diesel,-27.9879426,119.2979738,100.0
+575,Norseman Power Station,WA,,Diesel,-32.1976369,121.7789566,100.0
+576,Mt Magnet Town Power Station,WA,,Gas,-28.0652329,117.8487476,76.66666666666666
+577,Meekatharra Town Power Station,WA,,Diesel,-26.5956611,118.4935984,100.0
+578,Meekatharra Solar Farm,WA,,Solar,-26.5956611,118.4935984,100.0
+579,Esperance Town Power Station,WA,,Gas,-33.8613953,121.8912724,100.0
+580,Cue Town Power Station,WA,,Diesel,-27.4245191,117.8969772,100.0
+581,Cue Hub,WA,,Battery,-27.4245191,117.8969772,100.0
+582,Cardinia,VIC,,Hydro,-38.1461234,145.4246426,100.0
+583,Blue Rock,VIC,,Hydro,-40.0582001,147.953158,0
+584,Condamine Power Station,QLD,,Gas,-26.6681504,150.270009,100.0
+585,Wadeye (Port Keats),NT,,Gas,-14.250637,129.549659,58.96551724137931
+586,Nova Power Station,VIC,,Gas,-36.9847807,143.3906074,51.53846153846154
+587,Titjikala (Maryvale),NT,,Diesel,-24.674782,134.0764527,100.0
+588,Minjilang (Croker Island),NT,,Diesel,-11.1492952,132.5785263,100.0
+589,Milingimbi,NT,,Diesel,-12.1029214,134.9186015,100.0
+590,Milikapiti (Snake Bay),NT,,Diesel,-11.4227161,130.6530109,55.128205128205124
+591,Maningrida,NT,,Diesel,-12.0551674,134.2313799,100.0
+592,Laramba (Napperby),NT,,Diesel,-22.5372946,132.7712369,73.07692307692307
+593,Lajamanu (Hooker Creek),NT,,Diesel,-18.3365,130.636993,54.0
+594,Kaltukatjara (Docker River),NT,,Diesel,-24.8736576,129.082823,100.0
+595,Kalkaringi (Wave Hill),NT,,Diesel,-17.4480442,130.8310031,68.18181818181819
+596,Imanpa (Mount Ebenezer),NT,,Diesel,-25.1019444,132.5716667,71.62162162162161
+597,Imangara (Murray Downs),NT,,Diesel,-21.2735001,134.9491643,65.0
+598,Ikuntji (Haasts Bluff),NT,,Diesel,-23.4471526,131.8822091,58.82352941176471
+599,Gunbalanya (Oenpelli),NT,,Diesel,-12.3320023,133.0417802,100.0
+600,Engawala (Alcoota),NT,,Diesel,-22.8036906,134.4554661,100.0
+601,Gapuwiyak (Lake Evella),NT,,Diesel,-12.5125,135.8025,67.05882352941177
+602,Eva Valley,NT,,Diesel,-13.1298444,131.0142497,100.0
+603,Timber Creek,NT,,Diesel,-15.6458527,130.4668349,100.0
+604,Milyakburra (Bickerton Island),NT,,Diesel,-13.7832463,136.1961739,100.0
+605,Galiwinku (Elcho Island),NT,,Diesel,-12.0277682,135.5650377,100.0
+606,Minyerri (Hodgson Downs),NT,,Diesel,-15.2254373,134.0797815,62.558139534883715
+607,Peppimenarti,NT,,Diesel,-14.1501858,130.0762599,100.0
+608,Ti Tree Generation,NT,,Diesel,-22.1291783,133.4161598,100.0
+609,Nauiyu Nambiyu (Daly River),NT,,Diesel,-13.7503914,130.6895874,100.0
+610,Tara (Neutral Junction),NT,,Diesel,-21.5114312,133.950626,73.07692307692307
+611,Robinson River,NT,,Diesel,-16.7579406,136.9838656,100.0
+612,Ramingining,NT,,Diesel,-12.3285681,134.9280587,100.0
+613,Pirlangimpi (Garden Point),NT,,Diesel,-11.4055918,130.422919,100.0
+614,Pidgeon Hole,NT,,Diesel,-16.8148579,131.2196946,96.95652173913044
+615,Epenarra (Wutunugurra),NT,,Diesel,-20.4626041,135.2512773,76.66666666666666
+616,Papunya,NT,,Diesel,-23.2053323,131.9112738,100.0
+617,Nyirripi (Waite Creek),NT,,Diesel,-22.6499244,130.5524637,100.0
+618,Ngukurr (Roper River),NT,,Diesel,-14.733834,134.7322863,100.0
+619,Numbulwar (Rose River),NT,,Diesel,-14.2770418,135.7210604,100.0
+620,Nguiu (Bathurst Island),NT,,Diesel,-11.7619224,130.6317999,54.0
+621,Palumpa,NT,,Diesel,-14.3523927,129.8822501,50.0
+622,Orwaitilla (Canteen Creek),NT,,Diesel,-20.6440035,135.587927,76.66666666666666
+623,Peg Power Station,WA,,Gas,-27.6728168,121.6283098,54.705882352941174
+624,Kidston Solar One - Solar - Qld,QLD,,Solar,-18.889097,144.138785,100.0
+625,Mica Creek Power Station,QLD,,Gas,-20.7784961,139.489875,100.0
+626,Barcaldine Remote Community Solar Farm,QLD,,Solar,-23.5559218,145.2882741,100.0
+627,Liddell Power Station,NSW,,Black Coal,-32.4115859,150.9970294,100.0
+628,Belrose Lfg Power Station,NSW,,Landfill Gas,-33.72828990000001,151.2179132,100.0
+629,Lake Argyle Power Station & Lake Argyle Distribution Network,WA,,Hydro,-16.7208378,128.4130625,100.0
+630,Moranbah Power Station,QLD,,Coal Seam Methane,-22.0060858,148.0398332,100.0
+631,Mackay Gas Turbine,QLD,,Diesel,-21.1446265,149.1589441,100.0
+632,Ypf Utilities Production And Supply,WA,,Gas,-27.6728168,121.6283098,51.53846153846154
+633,Murra Warra Wind Farm,VIC,,Wind,-36.43748310000001,142.2256038,100.0
+634,Birkdale Renewable Energy Facility,QLD,,Landfill Gas,-27.4935931,153.2137869,100.0
+635,Sims Gillman Solar Facility,SA,,Solar,-34.84037,138.5274611,100.0
+636,Mount,NSW,,Gas,-31.2532183,146.921099,51.0
+637,Exhibition Street,VIC,,Gas,-37.8116895,144.9704421,100.0
+638,Ferguson Wind Farm,VIC,,Wind,-38.6109313,143.1793518,100.0
+639,Esperance Power Station,WA,,Gas,-33.8613953,121.8912724,100.0
+640,Tods Corner Hydro Power Station,TAS,,Hydro,-41.9695227,146.796318,100.0
+641,Kwinana Cogeneration Plant,WA,,Gas,-31.9505048,115.8604867,100.0
+642,Iberdola Australia Sagt,SA,,Gas,-30.0002315,136.2091547,82.5
+643,Wilmot Hydro Power Station,TAS,,Hydro,-41.388836,146.1772087,100.0
+644,Wayatinah Hydro Power Station,TAS,,Hydro,-42.3886455,146.4997426,100.0
+645,Tungatinah Hydro Power Station,TAS,,Hydro,-42.2967833,146.4566074,100.0
+646,Tribute Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322,46.0
+647,Catagunya Hydro Power Station,TAS,,Hydro,-42.4523344,146.5978522,100.0
+648,Gordon Hydro Power Station,TAS,,Hydro,-43.26312830000001,147.2389971,100.0
+649,Flinders Island Power Station,TAS,,Wind,-40.1163649,148.0288719,100.0
+650,Fisher Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322,42.35294117647058
+651,Devils Gate Hydro Power Station,TAS,,Hydro,-41.3429983,146.2686841,87.03703703703704
+652,Cluny Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322,42.727272727272734
+653,Cethana Hydro Power Station,TAS,,Hydro,-41.4798866,146.147545,100.0
+654,Butlers Gorge Hydro Power Station,TAS,,Hydro,-42.28059469999999,146.3151456,100.0
+655,Trevallyn Hydro Power Station,TAS,,Hydro,-41.43540950000001,147.1197143,100.0
+656,Bastyan Hydro Power Station,TAS,,Hydro,-41.7360047,145.5318835,100.0
+657,John Butters Hydro Power Station,TAS,,Hydro,-42.1548711,145.5345778,92.75862068965517
+658,King Island Power Station,TAS,,Wind,-39.87534770000001,143.9370758,81.33333333333333
+659,Lake Echo Hydro Power Station,TAS,,Hydro,-42.1581419,146.6456158,100.0
+660,Lake Margaret Lower Hydro Power Station,TAS,,Hydro,-42.004734,145.5437696,100.0
+661,Lake Margaret Upper Hydro Power Station,TAS,,Hydro,-42.0039252,145.5442864,100.0
+662,Lemonthyme Hydro Power Station,TAS,,Hydro,-41.5198249,146.0996551,72.71186440677965
+663,Liapootah Hydro Power Station,TAS,,Hydro,-42.3182578,146.4726908,87.27272727272727
+664,Mackintosh Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322,44.73684210526316
+665,Meadowbank Hydro Power Station,TAS,,Hydro,-42.6362629,146.8488872,100.0
+666,Paloona Hydro Power Station,TAS,,Hydro,-41.2581401,146.2699943,100.0
+667,Parangana Hydro Power Station,TAS,,Hydro,-41.630016,146.2200452,100.0
+668,Poatina Hydro Power Station,TAS,,Hydro,-41.7958243,146.9610493,100.0
+669,Reece Hydro Power Station,TAS,,Hydro,-41.725106,145.1349868,100.0
+670,Repulse Hydro Power Station,TAS,,Hydro,-42.528477,146.5060043,81.57894736842105
+671,Rowallan Hydro Power Station,TAS,,Hydro,-42.0409059,146.8087322,45.55555555555556
+672,Tamar Valley Power Station,TAS,,Gas,-41.1399392,146.9056309,100.0
+673,Tarraleah Hydro Power Station,TAS,,Hydro,-42.301225,146.4503471,100.0
+674,Esperance Wind Farm,WA,,Wind,-33.8613953,121.8912724,100.0
+675,Daandine Power Station,QLD,,Coal Seam Methane,-27.0862544,150.9425973,100.0
+676,Hamilton Solar Farm,QLD,,Solar,-20.5166818,147.685613,100.0
+677,Whitsunday Solar Farm Pty,QLD,,Solar,-20.4948646,147.7481529,100.0
+678,Gascoyne Facility,WA,,Diesel,-24.5453479,115.2837585,100.0
+679,Laverton Facility,WA,,Diesel,-28.6257407,122.4018661,100.0
+680,Menzies Facility,WA,,Diesel,-29.6935942,121.0289555,100.0
+681,Fpc Green Energy,QLD,,Bagasse,-27.7353228,153.3278212,74.8
+682,Glenorchy Landfill,TAS,,Landfill Gas,-42.833056,147.275833,100.0
+683,Woy Woy Landfill,NSW,,Landfill Gas,-33.4887953,151.3259426,100.0
+684,Rockingham Landfill,WA,,Landfill Gas,-32.2780969,115.7351399,100.0
+685,Kincumber Landfill,NSW,,Landfill Gas,-33.4689844,151.3898882,100.0
+686,Hobart Landfill,TAS,,Landfill Gas,-42.8826055,147.3257196,100.0
+687,Coopers Cogeneration,SA,,Gas,-30.0002315,136.2091547,50.0
+688,Moree Solar Farm,NSW,,Solar,-29.56119339999999,149.8624335,100.0
+689,St Vincents Hospital Cogeneration Plant,VIC,,Gas,-37.8080931,144.97254,54.888888888888886
+690,Mortons Lane Windfarm,VIC,,Wind,-37.83531900000001,142.4662279,85.34883720930233
+691,Moree Solar Farm From 15 June 2022,NSW,,Solar,-33.8956547,151.2495903,100.0
+692,Royal Melbourne Hospital Cogeneration Plant,VIC,,Gas,-37.7986657,144.955973,94.61538461538461
+693,Geelong Hospital Cogeneration Plant,VIC,,Gas,-38.1521039,144.3654034,53.33333333333333
+694,Dandenong Hospital Cogeneration Plant,VIC,,Gas,-37.9770059,145.2185119,100.0
+695,Alfred Hospital Cogeneration Plant,VIC,,Gas,-37.8457479,144.9818979,82.5
+696,Longreach Solar Farm,QLD,,Solar,-23.4471611,144.359354,90.0
+697,Bond,NSW,,Gas,-31.2532183,146.921099,37.368421052631575
+698,Chifley Square,NSW,,Gas,-33.8661092,151.2109354,100.0
+699,University Of Nsw,NSW,,Gas,-33.917347,151.2312675,54.99999999999999
+700,Kent Street,NSW,,Gas,-33.8668273,151.2043526,100.0
+701,Drapac,VIC,,Gas,-37.8097085,144.9579359,100.0
+702,Cue Town Powerstation,WA,,Diesel,-27.4245191,117.8969772,100.0
+703,Esperance Town Powerstation,WA,,Gas,-33.8613953,121.8912724,100.0
+704,Yalgoo Town Powerstation,WA,,Diesel,-28.3508702,116.7658255,100.0
+705,Norseman Gold Power Station,WA,,Diesel,-32.1976369,121.7789566,100.0
+706,Wiluna Town Powerstation,WA,,Diesel,-26.5943011,120.227356,100.0
+707,Mt Magnet Town Powerstation,WA,,Gas,-28.0652329,117.8487476,76.66666666666666
+708,Meekatharra Town Powerstation,WA,,Diesel,-26.5956611,118.4935984,100.0
+709,Sandstone Town Powerstation,WA,,Diesel,-27.9879426,119.2979738,100.0
+710,Denham Wind Farm,WA,,Wind,-25.9282531,113.5398582,100.0
+711,Karratha Solar Power No 1,WA,,Solar,-20.7336955,116.8447057,100.0
+712,Hunter Valley Gas Turbines,NSW,,Gas,-32.1932173,151.700565,74.21052631578948
+713,Mugga Lane Lfg Power Station,ACT,,Landfill Gas,-35.3739879,149.1324352,100.0
+714,Kemps Creek Landfill,NSW,,Landfill Gas,-33.8805637,150.7927925,100.0
+715,Werribee Biogas,VIC,,Sludge Biogas,-37.89971970000001,144.6642029,100.0
+716,Warwick Solar Farm,QLD,,Solar,-28.1828975,152.0671539,100.0
+717,Longreach Sf,QLD,,Solar,-23.4403125,144.2506199,100.0
+718,Fs Nsw Project No 1 At As Trustee For Fs Nsw Project No 1 Asset Trust,NSW,,Solar,-31.2532183,146.921099,47.5
+719,Manildra Prop As Trustee For Manildra Asset Trust,NSW,,Solar,-33.1854769,148.689159,100.0
+720,Stockland Headquarters,NSW,,Gas,-31.2532183,146.921099,48.91891891891892
+721,Swf 1 Operations Holdings,NSW,,Wind,-31.2532183,146.921099,51.0
+722,Australand,NSW,,Gas,-31.2532183,146.921099,52.4
+723,Blackmores,NSW,,Gas,-31.2532183,146.921099,46.8
+724,Mirvac,NSW,,Gas,-33.86255,151.207935,100.0
+725,Albany Wind Farm,WA,,Wind,-35.0658656,117.7996621,100.0
+726,Rockingham Landfill Generation,WA,,Landfill Gas,-32.2780969,115.7351399,100.0
+727,Werribee Biogas Generator,VIC,,Sludge Biogas,-37.89971970000001,144.6642029,100.0
+728,Wilpena Pound Solar Generation,SA,,Solar,-31.5606299,138.57523,100.0
+729,Woy Woy Landfill Generation,NSW,,Landfill Gas,-33.4887953,151.3259426,100.0
+730,Glenorchy Landfill Generation,TAS,,Landfill Gas,-42.833056,147.275833,100.0
+731,Hobart Landfill Generation,TAS,,Landfill Gas,-42.8826055,147.3257196,100.0
+732,Kemps Creek Landfill Generation,NSW,,Landfill Gas,-33.8805637,150.7927925,100.0
+733,Kincumber Landfill Generation,NSW,,Landfill Gas,-33.4689844,151.3898882,100.0
+734,Enwave Central Park,NSW,,Gas,-31.2532183,146.921099,54.705882352941174
+735,Roghan Road Lfg Power Station,QLD,,Landfill Gas,-27.3408691,153.0398998,100.0
+736,West Belconnen Lfg Power Station,ACT,,Landfill Gas,-35.2400016,149.0672995,100.0
+737,Enwave Mascot,NSW,,Gas,-33.9285775,151.1871697,100.0
+738,Visy Power Generation - Smithfield Energy Facility,NSW,,Gas,-33.8535722,150.9406861,100.0
+739,Capital East Solar Farm,NSW,,Solar,-31.2532183,146.921099,52.10526315789474
+740,Atlas Renewable Energy Facility,WA,,Landfill Gas,-27.6728168,121.6283098,56.25
+741,Shoalhaven Landfill Generation,NSW,,Landfill Gas,-35.0810677,150.4892292,72.42424242424242
+742,Smithfield Power Partnership,NSW,,Gas,-33.8535722,150.9406861,100.0
+743,Onslow Power Station Horizon Power Back-Up & Onslow Distribtion Network,WA,,Gas,-21.7765045,115.0831642,80.0
+744,Onslow Power Station,WA,,Gas,-21.6671744,115.105188,100.0
+745,Dandenong,VIC,,Gas,-37.9847811,145.2139907,100.0
+746,Tahmoor Power Station,NSW,,Waste Coal Mine Gas,-34.2473218,150.5772402,100.0
+747,Tamala Park Power Station,WA,,Landfill Gas,-31.704321,115.7349162,100.0
+748,Warmun Remote Power Station,WA,,Liquid Fuel,-17.029704,128.2108177,100.0
+749,Essential Energy Generation Facilities,NSW,,Solar,-31.431512,152.9034073,100.0
+750,Burrinjuck Power Station,NSW,,Hydro,-35.0012722,148.5828538,100.0
+751,Hume Power Station,NSW,,Hydro,-34.8372594,149.0145631,65.0
+752,Keepit Power Station,NSW,,Hydro,-30.8813898,150.4909994,100.0
+753,Red Hill Power Station,WA,,Landfill Gas,-31.8548072,116.0538776,100.0
+754,Oaky Creek Ii Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365,100.0
+755,Oaky Creek I Power Station,QLD,,Waste Coal Mine Gas,-28.1913043,152.9375365,100.0
+756,Alinta Wagerup Generation Facility,WA,,Gas,-32.9266817,115.9020851,100.0
+757,Djarindjin Remote Power Station,WA,,Liquid Fuel,-16.514329,122.895699,100.0
+758,Gascoyne Junction Remote Power Station,WA,,Liquid Fuel,-25.0497212,115.2097733,100.0
+759,Glennies Creek Power Station,NSW,,Waste Coal Mine Gas,-32.4612156,151.1069328,100.0
+760,Grosvenor I Wcmg Power Station,QLD,,Waste Coal Mine Gas,-25.4280672,151.1771816,100.0
+761,Laverton Remote Power Station,WA,,Liquid Fuel,-28.6257407,122.4018661,100.0
+762,Leonora Remote Power Station,WA,,Gas,-28.8815658,121.3308768,100.0
+763,Looma Power Station,WA,,Diesel,-18.0398016,124.1493803,100.0
+764,Menzies Remote Power Station,WA,,Liquid Fuel,-29.6935942,121.0289555,100.0
+765,Coober Pedy Remote Power Station,SA,,Diesel,-29.013516,134.7544219,100.0
+766,Ardyaloon Remote Power Station,WA,,Liquid Fuel,-16.4469782,123.0597129,100.0
+767,Beagle Bay Remote Power Station,WA,,Liquid Fuel,-16.9830116,122.6651831,76.66666666666666
+768,Bidyadanga Remote Power Station,WA,,Liquid Fuel,-18.6847951,121.7798344,76.66666666666666
+769,South Hedland Temporary Generation Power Station,WA,,Gas,-20.4072579,118.5965289,100.0
+770,Utilities Production And Supply,WA,,Gas,-27.6728168,121.6283098,53.33333333333333
+771,Hazelwood Power Station,VIC,,Brown Coal,-38.272468,146.3919257,100.0
+772,Cullerin Wind Farm,NSW,,Wind,-34.7580548,149.3251101,100.0
+773,Merredin Energy Power Station,WA,,Gas,-31.4843818,118.2755299,100.0
+774,Karumba Power Station,QLD,,Diesel,-17.4855733,140.8461782,100.0
+775,Oaky Creek Power Station,QLD,,Coal Seam Methane,-28.1913043,152.9375365,100.0
+776,Pedler Creek Lfg Power Station,SA,,Landfill Gas,-35.20716240575924,138.5012301905941,100.0
+777,Highbury Lfg Power Station,SA,,Landfill Gas,-34.8525528,138.7023795,100.0
+778,Tea Tree Gully Lfg Power Station,SA,,Landfill Gas,-34.825415,138.7269016,100.0
+779,Bidyadanga Remote Power Staiton,WA,,Liquid Fuel,-18.6847951,121.7798344,76.66666666666666
+780,Century Power Station,QLD,,Diesel,-22.575197,144.0847926,52.58064516129033
+781,Djarandjin Remote Power Station,WA,,Liquid Fuel,-16.514329,122.895699,60.73170731707317
+782,Energy Impact - Generation,QLD,,Liquid Fuel,-22.575197,144.0847926,49.44444444444444
+783,Que River (Temp Diesel),TAS,,Diesel,-41.6105017763475,145.5443053814421,100.0
+784,George Town (Temp Diesel),TAS,,Diesel,-41.1057764,146.8264353,100.0
+785,Port Latta (Temp Diesel),TAS,,Diesel,-40.8541918,145.3808967,100.0
+786,Bell Bay Thermal Power Station,TAS,,Gas,-41.1306121,146.8674313,100.0
+787,Brewer Power Station,NT,,Gas,-19.4914108,132.5509603,59.473684210526315
+788,Blayney Wind Farm,NSW,,Wind,-33.619909,149.1888872,100.0
+789,Crookwell Wind Farm,NSW,,Wind,-34.5411791,149.5954639,100.0
+790,Energy Impact - Bromelton Peak Generation Plant,QLD,,Liquid Fuel,-27.981644,152.9673844,100.0
+791,South West Cogeneration Joint Venture,WA,,Gas,-34.0556829,116.0413889,100.0
+792,Anglesea Power Station,VIC,,Brown Coal,-38.3879685,144.1815487,100.0
+793,Augusta Power Stations,SA,,Brown Coal,-33.2459478,138.1264315,74.54545454545453
+794,Brown Mountain Power Station,NSW,,Hydro,-36.6098991,149.4800741,100.0
+795,Biep - Cogen,QLD,,Gas,-13.945214,143.198799,65.0
+796,Gx Energy,NSW,,Gas,-31.2532183,146.921099,47.5
+797,Fmg Cloud Break Mine Site Power Station,WA,,Diesel,-22.3270529,119.3968821,52.85714285714285
+798,Timber Creek Generation,NT,,Diesel,-15.6458527,130.4668349,100.0
+799,Epenarra,NT,,Diesel,-20.446159,135.258804,100.0
+800,Carnarvon Power Station,WA,,Gas,-24.8838363,113.6570584,100.0
+801,Horizon Power Aggregated Minor Power Stations,WA,,Diesel,-27.6728168,121.6283098,54.99999999999999
+802,Suntown Renewable Energy Facility,QLD,,Landfill Gas,-22.575197,144.0847926,46.279069767441854
+803,Tweed Shire Renewable Energy Facility,NSW,,Landfill Gas,-28.3541283,153.3446649,81.33333333333333
+804,Amunturangu,NT,,Diesel,-19.4914108,132.5509603,49.310344827586206
+805,Cue Remote Power Station,WA,,Liquid Fuel,-27.4245191,117.8969772,100.0
+806,Edl Lfg (Vic),VIC,,Landfill Gas,-36.9847807,143.3906074,50.0
+807,Highbury And Tea Tree Gully Power Stations,SA,,Landfill Gas,-34.825415,138.7269016,100.0
+808,Kalbarri Photovoltaic,WA,,Solar,-27.7112189,114.1661361,100.0
+809,Belrose And Grange Avenue Lfg Power Stations,NSW,,Landfill Gas,-33.72828990000001,151.2179132,100.0
+810,Meekatharra Remote Power Station,WA,,Liquid Fuel,-26.5956611,118.4935984,100.0
+811,Energy Brix Australia Corporation,VIC,,Brown Coal,-36.9847807,143.3906074,47.073170731707314
+812,Geraldton Gas Turbine Station,WA,,Gas,-28.7761346,114.611295,100.0
+813,Yalgoo Remote Power Station,WA,,Liquid Fuel,-28.3508702,116.7658255,100.0
+814,Mt Magnet Remote Power Station,WA,,Gas,-28.0652329,117.8487476,76.66666666666666
+815,Sandstone Remote Power Station,WA,,Liquid Fuel,-27.9879426,119.2979738,100.0
+816,Teralba Power Station,NSW,,Coal Seam Methane,-32.963111,151.6014534,100.0
+817,Wiluna Remote Power Station,WA,,Liquid Fuel,-26.5943011,120.227356,100.0
+818,Hopetoun Wind Diesel System,WA,,Wind/Diesel,-33.9216173,120.1350156,100.0
+819,Suncoast Biomass Generation Plant,QLD,,Macadamia Nut Shells,-26.6527751,153.0895855,56.808510638297875
+820,Colongra Ps,NSW,,Gas,-33.2075171,151.5402519,100.0
+821,Bremer Bay Wind Diesel System,WA,,Wind/Diesel,-34.3928168,119.378766,100.0
+822,Coral Bay Wind Diesel System,WA,,Wind/Diesel,-23.1422976,113.7723112,100.0
+823,Callide A Power Station,QLD,,Black Coal,-24.2927187,150.4933758,100.0
+824,Lgp Belmont Administration & Kalamunda Facility,WA,,Liquid Fuel,-31.9497631,115.9297417,100.0
+825,Lgp Canning Vale Facility,WA,,Landfill Gas,-32.0887424,115.9177846,100.0
+826,Lgp Red Hill Facility,WA,,Landfill Gas,-31.8548072,116.0538776,100.0
+827,Lgp Tamala Park Facility,WA,,Landfill Gas,-31.704321,115.7349162,100.0
+828,Yarnima Power Station Iop,WA,,Gas,-23.3435575,119.7109647,100.0
+829,Brookfield District Energy (Gx),NSW,,Gas,-32.5210974,151.7601388,100.0
+830,Katherine Region,NT,,Multiple sources,-14.4519683,132.2698623,100.0
+831,Northern (Darwin) Region,NT,,Multiple sources,-12.4637333,130.8444446,58.0
+832,Remote Centres Generation,NT,,Multiple sources,-19.4914108,132.5509603,59.30232558139535
+833,Southern Region,NT,,Multiple sources,-8.5190434,149.1041758,66.66666666666666
+834,Cocos Keeling Islands Generation,WA,,Liquid Fuel,-27.6728168,121.6283098,55.714285714285715
+835,"Laura Johnson Home, Townview",QLD,4825,Solar,-20.7342326,139.5034862,92.0
+836,Leppington,NSW,2179,Solar,-33.9773022,150.7834354,100.0
+837,Quakers Hillside Care Community,NSW,2763,Solar,-33.719511,150.891607,100.0
+838,Rest Nominees,VIC,3008,Solar,-37.8170652,144.9419122,50.0
+839,Retail First Mt Ommaney,QLD,4074,Solar,-27.5452429,152.9319813,79.0
+840,Woolworths HCFDC Heathwood,QLD,4110,Solar,-27.6348312,152.9917087,100.0
+841,Woolworths Kings Meadow 7210,TAS,7249,Solar,-41.464775,147.1601562,94.23076923076923
+842,CLAYTON CHURCH HOMES INC- ELIZABETH PARK,SA,5113,Solar,-34.7160917,138.6842769,88.46153846153845
+843,Dalwood Children's Home,NSW,2092,Solar,-33.7921295,151.2400665,76.22950819672131
+844,Haighs Proprietary Limited - Salisbury South,SA,5106,Solar,-34.77772849999999,138.6377423,67.3913043478261
+845,Lindt & Sprungli (Australia) Pty Ltd,NSW,2765,Solar,-33.6496795,150.8725666,50.0
+846,Midfield Trading,SA,5010,Solar,-34.8551209,138.5695031,100.0
+847,Wilandra Farms Clydebank,VIC,3851,Solar,-38.0413887,147.1644309,100.0
+848,Balickera WPS,NSW,2324,Solar,-32.660033,151.7971305,100.0
+849,The Creeks Pipeline Company Ltd,SA,5259,Solar,-35.2964192,139.0414808,0
+850,Lai Industries,SA,5010,Solar,-34.8741899,138.5656277,76.66666666666667
+851,CLAYTON CHURCH HOMES INC- Prospect,SA,5082,Solar,-34.8852572,138.6026189,96.03174603174602
+852,Kerang Solar Plant,VIC,3579,Solar,-35.773884,143.9367801,91.37931034482759
+853,Red Valley Farms,QLD,4871,Solar,-15.8501908,144.8558809,100.0
+854,Region Group Warnbro Central,WA,6169,Solar,-32.3352786,115.759399,100.0
+855,Southern Steel-Dandenong South,VIC,3175,Solar,-38.0316959,145.2120596,83.33333333333333
+856,Southern Steel-Pooraka,SA,5095,Solar,-34.8243145,138.6278705,74.13793103448276
+857,CLAYTON CHURCH HOMES INC- Magill,SA,5072,Solar,-34.9130409,138.6760638,100.0
+858,AU186 Oakdale West 5B,NSW,2178,Solar,-33.8256531,150.8134823,85.0
+859,Carosue,WA,6440,Solar,-27.7662558,123.7964613,50.0
+860,Linfox Regency Park,SA,5010,Solar,-34.8556017,138.574467,100.0
+861,PWR Hybrid Cataby,WA,6507,Solar,-30.7358429,115.5402388,100.0
+862,Blacktown Warehouse 1,NSW,2148,Solar,-33.7890311,150.9054605,100.0
+863,Blacktown Warehouse 2,NSW,2148,Solar,-33.7660982,150.9126927,100.0
+864,HCS,QLD,4014,Solar,-27.3743379,153.0912986,50.0
+865,Intertek Townsville,QLD,4818,Solar,-19.2508005,146.7366226,100.0
+866,ISLHD-Bulli Hospital,NSW,2516,Solar,-34.3358137,150.9083036,78.57142857142857
+867,Region Group Treendale,WA,6233,Solar,-33.2767614,115.7249058,65.625
+868,Woolworths DC Moorebank RDC 7950,NSW,2170,Solar,-33.9343989,150.9347027,100.0
+869,Bunnings Padstow,NSW,2211,Solar,-33.942003,151.035989,100.0
+870,Five Star Seafoods,SA,5291,Solar,-38.0521157,140.7014793,100.0
+871,Morgan Sawmill,SA,5491,Solar,-33.2022303,138.5729349,100.0
+872,Northpoint Shopping Centre,QLD,4350,Solar,-27.5409914,151.9534338,100.0
+873,Ormeau,QLD,4208,Solar,-27.7861892,153.2591207,100.0
+874,Symbion,NSW,2178,Solar,-33.82294,150.92228,0
+875,AFS Cadell Balranald,NSW,2715,Solar,-34.72095760000001,143.4989926,79.26829268292683
+876,AU544 Interlink Estate,NSW,2759,Solar,-33.8060826,150.7853574,53.84615384615385
+877,BAE Williamtown,NSW,2318,Solar,-32.805961,151.837434,0
+878,Bunnings Greenacre,NSW,2190,Solar,-33.90131909999999,151.0664275,100.0
+879,Caloundra NMI 31173199012,QLD,4551,Solar,-26.8043999,153.1254643,100.0
+880,HMC Capital Marsden Park,NSW,2765,Solar,-33.7121004,150.841952,100.0
+881,HMC Glenmore Park Shopping Centre,NSW,2745,Solar,-33.7890704,150.668613,94.44444444444444
+882,Lambert Estate Wines Pty Ltd,SA,5353,Solar,-34.5140317,139.0357497,100.0
+883,Martin Brower Dandenong,VIC,3175,Solar,-38.0052446,145.2457329,100.0
+884,Mt Annan Christian College,NSW,2567,Solar,-34.0487556,150.7760467,97.27272727272728
+885,Scalabrini Chipping Norton,NSW,2170,Solar,-33.9222641,150.9515568,100.0
+886,Woolworths Darra 2695,QLD,4076,Solar,-27.5613337,152.9568256,100.0
+887,Woolworths Ingham 2723,QLD,4850,Solar,-18.6510538,146.1568444,100.0
+888,Woolworths Seaford 5646,SA,5169,Solar,-35.1870338,138.4801681,100.0
+889,MNCLHD Coffs Harbour Health Campus,NSW,2450,Solar,-30.3179835,153.0940034,75.35211267605634
+890,Tip Top Chullora,NSW,2190,Solar,-33.8939895,151.0449829,80.43478260869566
+891,OZLEMFOODSWA,QLD,4207,Solar,-27.7319516,153.2061661,50.0
+892,Somerville Gardens Care Community,VIC,3912,Solar,-38.224962,145.1669677,100.0
+893,Big W Mildura 560,VIC,3500,Solar,-34.2084827,142.1421312,100.0
+894,Bunnings Maitland,NSW,2320,Solar,-32.725282,151.54119,100.0
+895,Clean Peak Energy - Goulburn Marketplace,NSW,2580,Solar,-34.75734509999999,149.718299,100.0
+896,Covenant Christian School,NSW,2085,Solar,-33.7141672,151.21495,100.0
+897,EWH Food Services Kingsgrove,NSW,2208,Solar,-33.944212,151.0928129,100.0
+898,Frasers Woolworths Liquor Warehouse,QLD,4207,Solar,-27.755605,153.2151759,90.9090909090909
+899,Scalabrini 'The Village' Drummoyne,NSW,2047,Solar,-33.8577411,151.1472001,87.28813559322035
+900,Woolworths Katoomba 1787,NSW,2780,Solar,-33.7124469,150.3117701,100.0
+901,Agile Energy - BWY,QLD,4208,Solar,-27.7674471,153.2857165,50.0
+902,Aussie Pride Produce,VIC,3634,Solar,-36.2712003,145.432345,100.0
+903,Campari,VIC,3026,Solar,-37.8294185,144.7796581,50.0
+904,Chep Pallets,SA,5110,Solar,-34.7221335,138.6074967,100.0
+905,"Heidke St, Avoca",QLD,4670,Solar,-24.886416,152.3194594,81.57894736842105
+906,HNELHD Tamworth,NSW,2340,Solar,-31.09003839999999,150.9293323,100.0
+907,ISLHD Shoalhaven Hospital,NSW,2541,Solar,-34.8772295,150.5936766,50.0
+908,Kingspan Insulated Panels Pty Limited,NSW,2760,Solar,-33.7417031,150.7677957,100.0
+909,Ornatas Tasmanian Lobster Hatchery,QLD,4816,Solar,-21.1851758,145.1375834,50.0
+910,Goyder South Wind Farm 1B,SA,5417,Wind,-33.6511494,139.1221414,63.090909090909086
+911,Agile Energy - ECB,NSW,2250,Solar,-33.3502247,151.1869325,50.0
+912,ATCO Gas Australia Jandakot Microgrid,WA,6164,Solar,-32.1144409,115.8585662,100.0
+913,Caloundra NMI 3117361486,QLD,4551,Solar,-26.8043999,153.1254643,100.0
+914,City of Stirling (Administration Centre),WA,6021,Solar,-31.8759953,115.8107681,50.0
+915,Concord Hospital,NSW,2138,Solar,-33.8371192,151.0941647,0
+916,CQFMS,QLD,4740,Solar,-21.1499948,149.1271385,50.0
+917,Mirvac Switchyards Building 2,NSW,2144,Solar,-33.86255,151.207935,0
+918,Seaford Central,SA,5169,Solar,-35.1892961,138.4791679,100.0
+919,Stockland Rockhampton Shopping Centre,QLD,4701,Solar,-23.3544543,150.5224655,100.0
+920,The Good Shepherd Home,QLD,4814,Solar,-19.3099296,146.7633243,95.0
+921,Waverley Valley Care Community,VIC,3150,Solar,-37.869459,145.1589778,100.0
+922,B&J Greenacre,NSW,2190,Solar,-33.9041635,151.072249,60.526315789473685
+923,Bunnings Eastgardens,NSW,2036,Solar,-33.9491679,151.2247949,100.0
+924,CH3059 Midwest Logistics Hub (INGH1),VIC,3029,Solar,-37.822881,144.7534421,100.0
+925,"Macaulay Rd, Kensington",VIC,3031,Solar,-37.794511,144.9307387,88.0952380952381
+926,MF Logistics Bvd,WA,6107,Solar,-32.0093962,115.9786633,87.14285714285714
+927,Mirvac Switchyards Building 6,NSW,2144,Solar,-33.8485157,151.0296696,50.0
+928,Oxley Grove Care Community,QLD,4077,Solar,-27.5782642,152.983536,100.0
+929,Stubbo,NSW,2852,Solar,-32.2970664,149.5332444,100.0
+930,123 Sippy Downs,QLD,4556,Solar,-26.7139704,153.0617915,100.0
+931,Agile Energy - RetireVerge 152kW,QLD,4220,Solar,-28.0963527,153.4331163,52.77777777777778
+932,Baked Provisions Sydney,NSW,2170,Solar,-33.9365718,150.8856378,100.0
+933,Chadstone Freshfood,VIC,3145,Solar,-37.88784649999999,145.082586,84.0909090909091
+934,Mcdonald College,NSW,2137,Solar,-33.8584442,151.0866883,100.0
+935,Moe Newborough,VIC,3825,Solar,-38.1774738,146.2594033,100.0
+936,Nepean Hospital - Kingswood,NSW,2747,Solar,-33.7592973,150.7137103,100.0
+937,PFI Darra,QLD,4076,Solar,-27.5757932,152.9560492,61.627906976744185
+938,REMONDIS-Tomago,NSW,2322,Solar,-32.8266118,151.728715,74.56140350877193
+939,Story Fresh Produce,QLD,4358,Solar,-27.7134338,151.8781146,100.0
+940,TIP TOP Carrara,QLD,4211,Solar,-28.0354868,153.3564211,84.48275862068965
+941,Truganina,VIC,3029,Solar,-37.8282806,144.7082568,50.0
+942,UPS SCS Australia,NSW,2175,Solar,-33.848126,150.8493059,50.0
+943,Petstock DC Avalon,VIC,3212,Solar,-38.0190235,144.4834572,80.76923076923077
+944,REMONDIS-Wingfield,SA,5013,Solar,-34.8413141,138.5570341,76.98412698412699
+945,BAE Systems Edinburgh Parks,SA,5111,Solar,-34.7332678,138.6362515,100.0
+946,Latrobe Leisure Morwell,VIC,3840,Solar,-38.2332555,146.4051695,100.0
+947,Acacia Ridge,QLD,4110,Solar,-27.5873761,153.0270551,100.0
+948,GPE_LYKA WELLNESS,VIC,3175,Solar,-38.0191689,145.2148736,50.0
+949,Greenlink 7,VIC,3977,Solar,-38.0915685,145.240645,100.0
+950,IBIS Care,NSW,2223,Solar,-33.9635689,151.079085,82.14285714285714
+951,Agile Energy - T&P 361kW,NSW,2015,Solar,-33.8666739,151.2096645,0
+952,Cairns Colonial Club,QLD,4870,Solar,-16.9115466,145.7480236,100.0
+953,CALABRIA FAMILY WINES PTY LTD,NSW,2680,Solar,-34.2769501,146.0286805,100.0
+954,Pikes Wines Pty Ltd,SA,5453,Solar,-33.8873634,138.674942,100.0
+955,Region Group Currambine,WA,6028,Solar,-31.7350917,115.7451643,100.0
+956,Cubbie,QLD,4486,Solar,-28.6115386,148.0320659,100.0
+957,DHL Skyline,NSW,2171,Solar,-33.9484786,150.8335723,72.22222222222223
+958,Hendys Road Numurkah,VIC,3636,Solar,-36.0667307,145.4784347,100.0
+959,Woolworths Golden Grove (The Stables) 5632,SA,5125,Solar,-34.7904698,138.6975102,100.0
+960,Gregory Hills Hotel,NSW,2557,Solar,-34.0225391,150.7655018,100.0
+961,Moyhall,SA,5271,Solar,-37.0326147,140.6661117,100.0
+962,AU371 -Lytton Industry U3 & U4,QLD,4178,Solar,-27.4252559,153.1530995,53.33333333333333
+963,Kerarbury Station Almond Orchard,NSW,2706,Solar,-34.5682529,145.9987084,86.0
+964,Steel Building Systems,SA,5113,Solar,-34.7049853,138.673985,50.0
+965,Temperzone,NSW,2148,Solar,-33.752502,150.9029776,100.0
+966,Cowboys HQ,QLD,4810,Solar,-19.2593462,146.8174326,100.0
+967,DUX MANUFACTURING LIMITED,NSW,2577,Solar,-34.524662,150.3752746,73.6842105263158
+968,GPT Highpoint DJ,VIC,3032,Solar,-37.77376539999999,144.8896643,100.0
+969,Mercy Place Cairns,QLD,4870,Solar,-16.929982,145.7492566,100.0
+970,Mirani Water Recycling Facility,QLD,4754,Solar,-21.1586195,148.8623419,100.0
+971,OPAL Bankstown Terrace Care Community,NSW,2200,Solar,-33.9329353,151.02629,100.0
+972,OPAL Berkeley Care Community,NSW,2261,Solar,-33.339143,151.4185046,88.0952380952381
+973,UCS Pakenham,VIC,3810,Solar,-38.0947162,145.470796,100.0
+974,Armadale Shopping Centre 576kW,WA,6112,Solar,-32.1515645,116.0140386,100.0
+975,Armadale Shopping Centre 700kW,WA,6112,Solar,-32.1515645,116.0140386,100.0
+976,AU876 Rosehill Industrial Estate - Buildings C & D,NSW,2142,Solar,-33.828907,151.0292358,100.0
+977,Mayfield Aged Care,NSW,2304,Solar,-32.8950287,151.7406396,100.0
+978,Westrac Tomago,NSW,2322,Solar,-32.8216733,151.753303,83.33333333333333
+979,Wollar Solar Farm,NSW,2850,Solar,-32.407631,149.9407365,100.0
+980,NEUMANN STEEL 1,QLD,4223,Solar,-28.1480302,153.4690662,100.0
+981,St Gregory's College Hall,NSW,2557,Solar,-34.0396755,150.7871124,94.44444444444444
+982,St Marys Sewage Treatment - Cogeneration Plant,NSW,2760,Sewage Gas and Biomass-Based Components of Sewage,-33.7520107,150.7737333,50.0
+983,Wentworthville Leagues Club Ltd,NSW,2145,Solar,-33.811363,150.963181,92.64705882352942
+984,Wentworthville Leagues Club Ltd System 2,NSW,2145,Solar,-33.811363,150.963181,91.55844155844156
+985,Westpork (Moora) - Agricultural Waste,WA,6507,Agricultural Waste,-30.4974591,115.8798905,86.36363636363636
+986,Across The Waves Sports Club Bundaberg,QLD,4670,Solar,-24.890253,152.3469848,100.0
+987,HomeCo Toowoomba,QLD,4350,Solar,-27.5979538,151.9504709,100.0
+988,HomeCo Upper Coomera,QLD,4209,Solar,-27.8508866,153.2985409,100.0
+989,PLASTIC SOLUTIONS,VIC,3179,Solar,-37.9042587,145.220397,50.0
+990,Big Dog Pet Foods,QLD,4504,Solar,-27.1955182,152.9994427,100.0
+991,Doomadgee Solar Farm Stage 2,QLD,4830,Solar,-17.9399667,138.8292283,100.0
+992,MOKOAN SOLAR FARM,VIC,3673,Solar,-36.4875195,146.1226338,100.0
+993,Plainland,QLD,4341,Solar,-27.5679729,152.4220619,100.0
+994,Homeco Tingalpa,QLD,4173,Solar,-27.4772349,153.1397085,100.0
+995,Palmerston Golf & Country Club,NT,0830,Solar,-12.4803879,130.9758522,100.0
+996,Tip Top Dry Creek,SA,5094,Solar,-34.840884,138.5914251,80.43478260869566
+997,Woolworths Kingston 7003,TAS,7050,Solar,-42.9757956,147.3078991,100.0
+998,Americold Hemmant 2,QLD,4174,Solar,-27.4445601,153.1170123,97.22222222222223
+999,Brisbane Lions,QLD,4300,Solar,-27.6453606,152.908824,50.0
+1000,Cairns Aquarium,QLD,4870,Solar,-16.9184171,145.7738313,100.0
+1001,Clean Peak Energy - Coles Dubbo Square,NSW,2830,Solar,-32.2501593,148.6001589,100.0
+1002,CSIRO,ACT,2620,Solar,-35.631888,149.0123679,50.0
+1003,HomeCo Keysborough,VIC,3173,Solar,-37.99228340000001,145.1467055,98.64864864864865
+1004,STM Smeaton Grange,NSW,2567,Solar,-34.0321106,150.7522053,100.0
+1005,The Big Banana Coffs Harbour,NSW,2450,Solar,-30.2748938,153.1337285,87.83783783783784
+1006,Uniting Farmborough,NSW,2526,Solar,-34.4563713,150.8296356,100.0
+1007,Synnex Australia,NSW,2141,Solar,-33.8719405,151.0413133,50.0
+1008,Associated Grains Dalby,QLD,4405,Solar,-27.1836391,151.2309802,91.02564102564102
+1009,Clean Peak Energy - Moama,NSW,2731,Solar,-36.1069329,144.7559834,100.0
+1010,Kootingal Solar Farm,NSW,2352,Solar,-31.057358,151.0541094,100.0
+1011,IBIS,QLD,4876,Solar,-10.8500975,142.369048,50.0
+1012,Puopolo Smallgoods,VIC,3026,Solar,-37.8252276,144.7866402,78.0
+1013,Alsco Salisbury,QLD,4107,Solar,-27.5480816,153.0265229,100.0
+1014,Bunnings Penrith,NSW,2750,Solar,-33.7698099,150.6685482,100.0
+1015,Cherry Lane,VIC,3026,Solar,-37.8372157,144.7964256,100.0
+1016,Coolaroo,VIC,3048,Solar,-37.6612312,144.9370304,100.0
+1017,"CVAS, Clarenza",NSW,2460,Solar,-29.717931,152.9659068,72.22222222222223
+1018,DMK - 27 Alacrity Place,WA,6166,Solar,-32.1667873,115.7795253,94.0
+1019,Macathur Square,NSW,2560,Solar,-34.0748527,150.7979477,98.38709677419355
+1020,Powerhouse Museum,NSW,2154,Solar,-33.878518,151.1995418,0
+1021,Region Group Kwinana 1,WA,6167,Solar,-32.2320792,115.7787256,85.0
+1022,Riverwood CCP,NSW,2210,Solar,-33.94538,151.0534022,100.0
+1023,Sydney City Toyota Waterloo,NSW,2017,Solar,-33.8998657,151.2108116,100.0
+1024,Timberjack 10 International Square,VIC,3043,Solar,-37.6950384,144.8696538,100.0
+1025,Timberjack 11 International Square,VIC,3043,Solar,-37.6950519,144.8706294,100.0
+1026,Timberjack Bliss Court Derrimut,VIC,3026,Solar,-37.8022288,144.7811265,100.0
+1027,Uppal Produce,VIC,3616,Solar,-36.4459892,145.2917087,100.0
+1028,Koorelah Farms,QLD,4805,Solar,-19.9871737,148.2173483,100.0
+1029,Woolworths Norwest Circa 1422,NSW,2153,Solar,-33.746369,150.952183,100.0
+1030,Ashburton Aboriginal Corporation,WA,6751,Solar,-22.6902864,117.7856109,100.0
+1031,Bunnings Nunawading,VIC,3131,Solar,-37.8192782,145.1668845,100.0
+1032,Eastern Creek - LFG,NSW,2766,Landfill Gas,-33.8102184,150.85064,100.0
+1033,Gunnedah 2A Solar Farm,NSW,2380,Solar,-30.97943189999999,150.2565037,100.0
+1034,Hemmant 1+3 Lineage Logistics,QLD,4174,Solar,-27.4437099,153.1192178,100.0
+1035,Raymond Terrace,NSW,2324,Solar,-32.7573408,151.748173,100.0
+1036,Scalabrini Griffith,NSW,2680,Solar,-34.3007412,146.0772835,100.0
+1037,Wambo Wind Farm Stage 1,QLD,4410,Wind,-26.6361785,151.2697887,89.47368421052632
+1038,Woolworths Merimbula 1250,NSW,2548,Solar,-36.8864025,149.9094561,100.0
+1039,SH LEASEHOLD PTY LTD,SA,5096,Solar,-34.8160175,138.6603691,78.0
+1040,GPE_DB Santasalo,NSW,2516,Solar,-34.3369407,150.9150085,86.0
+1041,Kwinana WTE,WA,6167,Biomass-Based Components of Municipal Solid Waste,-32.2320792,115.7787256,88.88888888888889
+1042,Murrumbidgee,NSW,2716,Solar,-35.1438001,145.7133909,50.0
+1043,PCCS,NSW,2486,Solar,-28.2187657,153.4744054,50.0
+1044,Region Group Kwinana 2,WA,6167,Solar,-32.2180395,115.84854,72.85714285714286
+1045,Bunnings Mentone,VIC,3194,Solar,-37.976882,145.069535,100.0
+1046,Equinex SY9,NSW,2142,Solar,-33.8229149,151.0350015,93.47826086956522
+1047,HomeCo Braybrook,VIC,3019,Solar,-37.7781337,144.8509028,100.0
+1048,HomeCo Bundall,QLD,4217,Solar,-28.0053912,153.412885,100.0
+1049,Bunnings Lawnton,QLD,4501,Solar,-27.288078,152.9853359,100.0
+1050,Omya Bajool,QLD,4699,Solar,-23.8102576,150.6475451,76.66666666666667
+1051,Bunnings Alexandria,NSW,2015,Solar,-33.9057744,151.1936904,100.0
+1052,"Chisholm Rd, Auburn",NSW,2144,Solar,-33.8637456,151.0185357,88.0952380952381
+1053,Hillwood Berries,QLD,4670,Solar,-24.745633,152.158959,100.0
+1054,Bunnings Hoppers Crossing,VIC,3029,Solar,-37.875053,144.7132612,100.0
+1055,Energy Bay - Leppington BP - WH2,NSW,2179,Solar,-33.970587,150.8129851,64.28571428571428
+1056,GPE SURYA ENTERPRISES GOLD COAST,VIC,3925,Solar,-36.9847807,143.3906074,47.5
+1057,Greentech 7 Solar Farm & BESS,VIC,3380,Solar,-37.05177690000001,142.7777088,50.0
+1058,Minter Magic Packing Shed Iraak,VIC,3494,Solar,-34.4119394,142.3077203,100.0
+1059,Seventh-Day Adventist Aged Care Greater Sydney Ltd,NSW,2147,Solar,-33.742272,150.918751,86.53846153846155
+1060,Treeby Parklands Care Community,WA,6164,Solar,-32.1217002,115.8786468,100.0
+1061,Western Port Bay Care Community,VIC,3913,Solar,-38.263925,145.193554,100.0
+1062,Bunnings Ballarat,VIC,3350,Solar,-37.5515143,143.8526854,100.0
+1063,Goodman AU702 Axle West,NSW,2766,Solar,-33.8072744,150.8493059,53.7037037037037
+1064,Pillow Talk Darra,QLD,4076,Solar,-27.5644875,152.9621083,89.28571428571428
+1065,SOC Osborne Park,WA,6017,Solar,-31.9078253,115.8107681,50.0
+1066,Temora 1C Solar Farm,NSW,2666,Solar,-34.4468114,147.533896,100.0
+1067,Harvey Norman Maroochydore Homemaker,QLD,4558,Solar,-26.6604162,153.0839286,100.0
+1068,Spreyton,TAS,7310,Solar,-41.2175876,146.3450276,100.0
+1069,AU254 M7 BH,NSW,2766,Solar,-33.7922894,150.8555178,100.0
+1070,House Power North Maroochydore Homemaker,QLD,4558,Solar,-26.6602963,153.0837537,93.13725490196079
+1071,House Power South Maroochydore Homemaker,QLD,4558,Solar,-26.6602963,153.0837537,93.13725490196079
+1072,Culcairn Solar Farm,NSW,2660,Solar,-35.7095923,146.9817606,100.0
+1073,Domayne Maroochydore Homemaker,QLD,4558,Solar,-26.6602963,153.0837537,100.0
+1074,GRAC,VIC,3844,Solar,-38.1949119,146.5324249,58.108108108108105
+1075,Greenlink 6,VIC,3977,Solar,-38.0915685,145.240645,100.0
+1076,HomeCo Hawthorn East,VIC,3123,Solar,-37.8456763,145.0418097,98.78048780487805
+1077,Joyce Mayne Maroochydore Homemaker,QLD,4558,Solar,-26.6602963,153.0837537,100.0
+1078,Morgan Sawmill Dublin,SA,5501,Solar,-34.4756096,138.391561,100.0
+1079,Nhill Renewable Energy Facility,VIC,3418,Solar,-36.33278,141.6503408,100.0
+1080,Woolworths Eagle Vale 1091,NSW,2558,Solar,-34.0386678,150.8131919,100.0
+1081,Greenacres Joint Venture,SA,5086,Solar,-34.8695296,138.6278607,100.0
+1082,Moorebank,NSW,2170,Solar,-33.9343989,150.9347027,100.0
+1083,Redmud Green Energy 197 Pty Ltd,NSW,2386,Solar,-31.2532183,146.921099,48.26086956521739
+1084,Stanhope Leisure Centre,NSW,2768,Solar,-33.7195019,150.9213557,100.0
+1085,UA Mornington,TAS,7018,Solar,-42.85833299999999,147.403889,100.0
+1086,Harvey Norman Warragul,VIC,3820,Solar,-38.1673098,145.9510755,100.0
+1087,Goodman AU079 Greystanes Laminex,NSW,2145,Solar,-33.8126925,150.9215177,0
+1088,DW Coomera,QLD,4209,Solar,-27.852293,153.2992885,50.0
+1089,Mackay Christian College Senior Campus,QLD,4740,Solar,-21.1141091,149.1827693,100.0
+1090,Team Medical Supplies,NSW,2147,Solar,-33.7632936,150.9365521,50.0
+1091,Americold Hemmant 3,QLD,4174,Solar,-27.4445601,153.1170123,97.22222222222223
+1092,Brothers Sports Club,QLD,4670,Solar,-24.89116,152.3189313,100.0
+1093,Dungog WTP,NSW,2420,Solar,-32.4087375,151.7419586,87.5
+1094,Wollongong WRRF,NSW,2505,Solar,-34.4744767,150.8900145,50.0
+1095,Canally Microgrid,NSW,2715,Solar,-34.734699,143.352402,100.0
+1096,Coffs Harbour Grange Care Community,NSW,2450,Solar,-30.3063396,153.0924204,100.0
+1097,Munno Para Foodland,SA,5114,Solar,-34.68780539999999,138.687965,100.0
+1098,Tronox,NSW,2715,Solar,-33.7309634,143.2180495,50.0
+1099,Elements of Byron,NSW,2481,Solar,-28.6258964,153.5869699,100.0
+1100,FABCOT Chermside,QLD,4032,Solar,-27.3847107,153.023588,50.0
+1101,Altona Inlet Pump Station,VIC,3018,Solar,-37.8676956,144.8420273,83.33333333333333
+1102,Bunnings Keysborough,VIC,3173,Solar,-37.9898832,145.1469757,100.0
+1103,Ignatius Park College,QLD,4814,Solar,-19.3001636,146.7589341,100.0
+1104,Ambassador Industrial Pty Ltd,VIC,3803,Solar,-38.0150051,145.2622939,100.0
+1105,Dexus Dulux Dandenong,VIC,3175,Solar,-38.0110455,145.1974048,91.66666666666666
+1106,Harbourside Townsville,QLD,4810,Solar,-19.2687693,146.8333644,100.0
+1107,KQF Newheath Dr,QLD,4214,Solar,-27.9459382,153.3427432,87.93103448275862
+1108,Liuzzi 25 Eton St,VIC,3072,Solar,-37.7451184,145.0243861,100.0
+1109,Liuzzi 71 Gower St,VIC,3072,Solar,-37.743696,145.0246844,100.0
+1110,Mercy Community,QLD,4014,Solar,-27.3643436,153.0946502,100.0
+1111,Norther Airfield,VIC,3045,Solar,-37.6496134,144.8409386,86.66666666666666
+1112,Rose Farms,WA,6220,Solar,-33.0016541,116.0886704,50.0
+1113,Suprima Bakeries Pty Ltd,NSW,2566,Solar,-34.0408771,150.8397467,100.0
+1114,East Rockingham Resource Recovery Facility,WA,,Biomass,-32.2546773,115.7653973,100.0
+1115,Mangalore Renewable Energy Project,VIC,,Solar,-36.8978497,145.1619235,100.0
+1116,Orange Community Renewable Energy Park,NSW,,Solar,-33.24778149999999,149.0549392,100.0
+1117,Moorebank Logistics Park,NSW,,Solar,-33.9507233,150.9231708,100.0
+1118,Wangaratta Solar Farm,VIC,,Solar,-36.3266146,146.3699862,100.0
+1119,Kidston Pumped Hydro Storage Project,QLD,,Hydro,-18.889097,144.138785,100.0
+1120,New England Solar Farm - Stage 2,NSW,,Solar,-30.7936196,151.3158896,81.33333333333333
+1121,Bellevue Gold Hybrid Power Station (Wind),WA,,Wind,-31.9503843,115.8391976,100.0
+1122,Glenellen solar project,NSW,,Solar,-35.9272732,146.9091901,90.0
+1123,Forest Glen Solar Farm,NSW,,Solar,-33.5431875,151.0267589,100.0
+1124,Uungula Wind Farm,NSW,,Wind,-32.4919581,149.0942087,100.0
+1125,Munna Creek Solar Farm,QLD,,Solar,-27.4659968,153.0306249,100.0
+1126,St Ives Gold Solar Farm,WA,,Wind,-31.383931,121.817241,70.0
+1127,Gunsynd Solar Farm,QLD,,Solar,-28.4024326,150.3648798,100.0
+1128,Aldoga Solar Farm,QLD,,Solar,-23.8413848,151.2551924,100.0
+1129,Arnotts Huntingwood Solar Project,NSW,,Solar,-33.79690739999999,150.8735036,53.90243902439024
+1130,Quorn Park Solar Hybrid,NSW,,Solar,-31.2532183,146.921099,48.421052631578945
+1131,Golden Plains Wind Farm - Stage 2,VIC,,Wind,-37.9084396,143.664887,90.34482758620689
+1132,Lotus Creek Wind Farm,QLD,,Wind,-22.4651317,149.1650414,100.0
+1133,Goorambat Solar Farm,VIC,,Solar,-37.8103098,144.9676801,100.0
+1134,Hay Solar Farm,NSW,,Solar,-34.512799,144.8664339,100.0
+1135,Broadsound Solar Farm,QLD,,Solar,-21.240253,149.1486825,100.0
+1136,Boulder Creek Wind Farm,QLD,,Wind,-23.6767552,150.3513992,100.0
+1137,Horsham Solar Farm,VIC,,Solar,-36.7217049,142.2491668,100.0
+1138,Carwarp Energy Park,VIC,,Solar,-34.5417166,142.2110746,100.0
+1139,Goulburn River Solar Farm,NSW,,Solar,-32.2847231,150.0712952,100.0
+1140,Wambo Wind Farm Stage 2,QLD,,Wind,-26.6361785,151.2697887,85.26315789473684
+1141,Warradarge Wind Farm Stage 2,WA,,Wind,-30.0578671,115.3296682,100.0
+1142,Bungama Solar Farm (stage 3),SA,,Solar,-33.1965843,138.0682053,100.0
+1143,Fulham Solar Farm,VIC,,Solar,-38.1212824,146.9731313,100.0
+1144,Cloudbreak Solar Farm,WA,,Solar,-22.3270529,119.3968821,100.0
+1145,Port Latta Wind Farm,TAS,,Wind,-40.8541918,145.3808967,100.0
+1146,Wandoan South Solar Farm (Stage 2),QLD,,Solar,-26.2629642,149.772688,87.93103448275862
+1147,Lancaster Solar Farm,VIC,,Solar,-36.2983221,145.1396899,100.0
+1148,Mulwala Solar Farm,NSW,,Solar,-35.9864644,146.0043042,100.0
+1149,Barnawartha Solar Farm,VIC,,Solar,-36.0959962,146.6965122,100.0
+1150,Barwon solar farm,VIC,,Solar,-36.9847807,143.3906074,46.8
+1151,Boddington Giga Energy,WA,,Solar,-32.8055466,116.4724334,100.0
+1152,Bulli Creek Solar project Stage 1,QLD,,Solar,-28.0220901,150.8962921,100.0
+1153,Bullyard Solar Farm,QLD,,Solar,-24.9509441,152.0610284,100.0
+1154,Bungaban Wind Farm,QLD,,Wind,-25.8843272,150.1855352,100.0
+1155,Byford Solar Project,WA,,Solar,-32.221722,116.0073374,100.0
+1156,Campbells Forest Solar Farm,VIC,,Solar,-36.6129509,144.1404184,100.0
+1157,Coppabella Wind Farm,NSW,,Wind,-34.7397648,148.5073926,94.8780487804878
+1158,Derby Solar Farm & Battery,VIC,,Solar,-36.9847807,143.3906074,42.35294117647058
+1159,Elaine Solar Farm,VIC,,Solar,-37.7776253,144.0284933,100.0
+1160,Eurimbula Solar Farm,QLD,,Solar,-24.1606594,151.7601202,100.0
+1161,Frasers Solar Farm,VIC,,Solar,-38.0827672,146.5962113,100.0
+1162,Ganymirra Solar Power Station,QLD,,Solar,-22.575197,144.0847926,47.94871794871794
+1163,Glanmire Solar Farm,NSW,,Solar,-33.4183397,149.7058388,100.0
+1164,Goyder North Wind Farm Stage 1,SA,,Wind,-33.6511494,139.1221414,62.666666666666664
+1165,Hopeland Solar Farm,QLD,,Solar,-26.9277686,150.7111728,100.0
+1166,Junction Rivers Wind Farm,NSW,,Wind,-31.2532183,146.921099,51.0
+1167,Kalbarri Microgrid Project,WA,,Solar,-27.7112189,114.1661361,100.0
+1168,Kentbruck Green Power Hub,VIC,,Wind,-38.15,141.28,100.0
+1169,Kiamal Solar Farm - Stage 2,VIC,,Solar,-35.0181236,142.3029207,100.0
+1170,Kidston Stage 3 Wind Project,QLD,,Wind,-18.889097,144.138785,100.0
+1171,Lake Wells high renewable energy fraction microgrid -Solar,WA,,Solar,-27.184601,123.4477664,100.0
+1172,Lake Wells high renewable energy fraction microgrid -Wind,WA,,Wind,-27.184601,123.4477664,100.0
+1173,Lakeland Wind Farm,QLD,,Wind,-15.858871,144.857159,100.0
+1174,Majors Creek Solar Farm,QLD,,Solar,-19.61177,146.9435763,100.0
+1175,Manilla Community Solar,NSW,,Solar,-30.746533,150.7240407,100.0
+1176,Mount Hopeful Wind Farm,QLD,,Wind,-23.7333333,150.5333333,100.0
+1177,Northern Midlands Solar Farm,TAS,,Solar,-41.7743261,147.4229874,86.66666666666666
+1178,Palmer Wind Farm,SA,,Wind,-34.8517377,139.1593299,100.0
+1179,Planet Ark Power - Schneider Electricity PV and Battery Project,SA,,Solar,-30.0002315,136.2091547,47.94871794871794
+1180,Port Augusta Energy Park Stage 2,SA,,Solar,-32.5565655,137.8642145,90.0
+1181,Sandy Creek Solar Farm,NSW,,Solar,-31.9155912,145.4584664,100.0
+1182,Sapphire Solar Farm,NSW,,Solar,-31.2532183,146.921099,50.58823529411764
+1183,Silverleaf Solar Farm,NSW,,Solar,-31.2532183,146.921099,49.44444444444444
+1184,Smoky Creek and Guthrie's Gap Solar Farm,QLD,,Solar,-24.113871392095,150.5059587305891,100.0
+1185,Snowtown North Solar Farm,SA,,Solar,-33.7809175,138.2149099,100.0
+1186,Spicers Creek Wind Farm,NSW,,Wind,-32.3876753,149.1599339,100.0
+1187,Theodore Wind Farm,QLD,,Wind,-24.9474548,150.0755894,100.0
+1188,Thunderbolt Wind Farm stage 1,NSW,,Wind,-30.7454926,151.2775848,100.0
+1189,Upper Calliope Solar Farm,QLD,,Solar,-24.0062017,151.2011287,100.0
+1190,Vales Point Solar Farm,NSW,,Solar,-33.1437815,151.5373285,100.0
+1191,Valley of the Winds,NSW,,Wind,-31.2532183,146.921099,62.94117647058824
+1192,Vast Solar Facility - VS1,SA,,Solar,-32.3207707,137.6267813,100.0
+1193,Walgett Solar Farm,NSW,,Solar,-30.0215209,148.1167617,100.0
+1194,Waroona Solar Fam,WA,,Solar,-32.8429333,115.9214559,100.0
+1195,West Mokoan Solar Farm,VIC,,Solar,-36.38,146.03,100.0
+1196,Winton North Solar Farm,VIC,,Solar,-36.4997641,146.1142323,100.0
+1197,Woolsthorpe Wind Farm,VIC,,Wind,-38.1600531,142.3765783,100.0

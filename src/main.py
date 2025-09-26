@@ -53,6 +53,7 @@ def run_pipeline():
                                                 "fuel_source": ["fuel_source_s", "fuel_source", "primary_fuel"]},
                                 unique = ["facility", "state"])
         facilities = geocode_facilities(facilities)
+        facilities.to_csv("src/facilities.txt", index=False)
 
     # Option 2: Using pre-geocoded facilities data (no API calls)
     elif enable_google_api_key.upper() == "FALSE":
