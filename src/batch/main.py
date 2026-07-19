@@ -14,6 +14,15 @@ Pipeline Steps:
 """
 
 import os
+import sys
+from pathlib import Path
+
+# Make `src/` importable (for the shared `common` package) and run relative
+# data paths from the repository root, regardless of the caller's CWD.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+os.chdir(Path(__file__).resolve().parents[2])
+
+from common.config import ENABLE_GOOGLE_MAPS_API
 from acquisition import fetch_all
 from cleaning import clean_datasets
 from transformation import transform_nger, transform_renewables, transform_abs
@@ -40,8 +49,8 @@ def run_pipeline():
     # 3. Unioning facilities table and geocoding for all unique facilities
     # [Note: This step requires a Google Maps API key set in the environment variable `GOOGLE_API_KEY`]
     
-    # Check if the API key is provided
-    enable_google_api_key = os.getenv("ENABLE_GOOGLE_MAPS_API")
+    # Check if the API key is provided (defaults to "FALSE" via shared config)
+    enable_google_api_key = ENABLE_GOOGLE_MAPS_API
 
     # Option 1: Using live geocoding (may hit API limits)
     if enable_google_api_key.upper() == "TRUE":
@@ -53,12 +62,12 @@ def run_pipeline():
                                                 "fuel_source": ["fuel_source_s", "fuel_source", "primary_fuel"]},
                                 unique = ["facility", "state"])
         facilities = geocode_facilities(facilities)
-        facilities.to_csv("src/facilities.txt", index=False)
+        facilities.to_csv("src/batch/facilities.txt", index=False)
 
     # Option 2: Using pre-geocoded facilities data (no API calls)
     elif enable_google_api_key.upper() == "FALSE":
         print("Warning: GOOGLE_API_KEY not set. Using pre-geocoded facilities data.")
-        facilities = pd.read_csv("src/facilities.txt")
+        facilities = pd.read_csv("src/batch/facilities.txt")
 
     # 4. Transform datasets to match the database schema
     entities, nger, facilities = transform_nger(nger, facilities)

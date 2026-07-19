@@ -1,0 +1,43 @@
+[project]
+name = "au-energy-geostream"
+version = "1.0.0"
+description = "Australian electricity: batch ETL (PostGIS) + real-time MQTT streaming with a live geospatial Dash dashboard."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    # --- Core data / DB (both stages) ---
+    "pandas==2.2.2",
+    "numpy==1.26.4",
+    "sqlalchemy==2.0.34",
+    "psycopg2-binary==2.9.9",
+    "python-dotenv==1.0.1",
+    # --- Geospatial (batch + dashboard map) ---
+    "geopandas==0.14.4",
+    "shapely==2.0.5",
+    "geoalchemy2",
+    "contextily",
+    # --- Stage 1: batch ETL (acquisition, cleaning, geocoding, viz) ---
+    "requests==2.32.3",
+    "beautifulsoup4==4.12.3",
+    "html5lib==1.1",
+    "openpyxl",
+    "rapidfuzz==3.14.1",
+    "matplotlib==3.9.2",
+    "seaborn==0.13.2",
+    # --- Stage 2: streaming (MQTT + Dash dashboard) ---
+    "paho-mqtt>=1.6,<2.0",
+    "dash>=2.14,<3.0",
+    "dash-leaflet",
+    "dash-bootstrap-components",
+    "plotly>=5.18",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter==1.1.1",
+]
+
+# This project is run as scripts (uv run python src/<stage>/<script>.py),
+# not built/installed as a package — so uv only manages the environment.
+[tool.uv]
+package = false

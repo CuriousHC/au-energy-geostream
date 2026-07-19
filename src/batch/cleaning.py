@@ -117,21 +117,21 @@ def combine_nger_csvs():
     pd.DataFrame
     """
 
-    with open("data/raw/nger/nger_api_id.json") as f:
+    with open("data/batch/raw/nger/nger_api_id.json") as f:
         id_map = json.load(f)
     id_to_year = {item["id"]: (item["start_year"], item["end_year"]) for item in id_map}
 
     files = [
-    "data/raw/nger/nger_emissions_generation_2015_ID0075.csv",
-    "data/raw/nger/nger_emissions_generation_2016_ID0076.csv",
-    "data/raw/nger/nger_emissions_generation_2017_ID0077.csv",
-    "data/raw/nger/nger_emissions_generation_2018_ID0078.csv",
-    "data/raw/nger/nger_emissions_generation_2019_ID0079.csv",
-    "data/raw/nger/nger_emissions_generation_2020_ID0080.csv",
-    "data/raw/nger/nger_emissions_generation_2021_ID0081.csv",
-    "data/raw/nger/nger_emissions_generation_2022_ID0082.csv",
-    "data/raw/nger/nger_emissions_generation_2023_ID0083.csv",
-    "data/raw/nger/nger_emissions_generation_2024_ID0243.csv"
+    "data/batch/raw/nger/nger_emissions_generation_2015_ID0075.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2016_ID0076.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2017_ID0077.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2018_ID0078.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2019_ID0079.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2020_ID0080.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2021_ID0081.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2022_ID0082.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2023_ID0083.csv",
+    "data/batch/raw/nger/nger_emissions_generation_2024_ID0243.csv"
     ]
 
     col_mapping = {
@@ -238,7 +238,7 @@ def combine_nger_csvs():
         # Append to the combined DataFrame
         combined_df = pd.concat([combined_df, df], ignore_index=True)
 
-        combined_df.to_csv("data/integrated/nger/nger_emissions_generation_all.csv", index=False)
+        combined_df.to_csv("data/batch/integrated/nger/nger_emissions_generation_all.csv", index=False)
         # print(f"Combined {id_to_year[file_id][1]} NGER data saved to 'data/integrated/nger/nger_emissions_generation_all.csv'")
 
     return combined_df
@@ -670,7 +670,7 @@ def clean_datasets():
     tuple (pd.DataFrames): Cleaned ABS, NGER, and renewable datasets.
 """
     # Ensure cleaned directories exist
-    os.makedirs("data/integrated/nger", exist_ok=True)
+    os.makedirs("data/batch/integrated/nger", exist_ok=True)
 
     print("Cleaning datasets...")
     abs = to_pd('data/raw/abs/abs_data.xlsx', file_type='excel')

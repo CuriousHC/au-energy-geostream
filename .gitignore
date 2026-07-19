@@ -206,10 +206,16 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
-# Data
-data/cleaned/
-data/raw/
+# Data: kept local, EXCEPT the small cached CSVs the streaming demo needs
+data/*
+!data/streaming/
+data/streaming/*
+!data/streaming/integrated/
+data/streaming/integrated/*
+!data/streaming/integrated/facilities_operating_final.csv
+!data/streaming/integrated/facility_integrated.csv
+!data/streaming/integrated/network_market_data.csv
 .DS_Store
-data/.DS_Store
-data/
 geocode_log.json
+# Local-only: assignment reports & writeups (README images live in assets/)
+docs/

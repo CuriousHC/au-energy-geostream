@@ -39,8 +39,8 @@ def electricity_generation_per_state_trend(years=range(2014, 2025)):
     plt.tight_layout()
 
     # Save the plot to data/visualisations with high resolution
-    os.makedirs("data/visualisations", exist_ok=True)
-    plt.savefig("data/visualisations/electricity_generation_per_capita_per_state_trend.png", bbox_inches='tight', dpi=300)
+    os.makedirs("data/batch/visualisations", exist_ok=True)
+    plt.savefig("data/batch/visualisations/electricity_generation_per_capita_per_state_trend.png", bbox_inches='tight', dpi=300)
     print("Plot saved to data/visualisations/electricity_generation_per_capita_per_state_trend.png")
 def emission_generation_per_state_trend(years=range(2014, 2025)):
     """
@@ -75,8 +75,8 @@ def emission_generation_per_state_trend(years=range(2014, 2025)):
     plt.tight_layout()
 
     # Save the plot to data/visualisations with high resolution
-    os.makedirs("data/visualisations", exist_ok=True)
-    plt.savefig("data/visualisations/emissions_per_capita_per_state_trend.png", bbox_inches='tight', dpi=300)
+    os.makedirs("data/batch/visualisations", exist_ok=True)
+    plt.savefig("data/batch/visualisations/emissions_per_capita_per_state_trend.png", bbox_inches='tight', dpi=300)
     print("Plot saved to data/visualisations/emissions_per_capita_per_state_trend.png")
 
 def geospatial_distribution_fuel_type():
@@ -121,8 +121,8 @@ def geospatial_distribution_fuel_type():
     ax.set_title("Facilities by Fuel Source", fontweight='bold')
 
     # Save the plot to data/visualisations with high resolution
-    os.makedirs("data/visualisations", exist_ok=True)
-    plt.savefig("data/visualisations/facilities_by_fuel_source.png", bbox_inches='tight', dpi=300)
+    os.makedirs("data/batch/visualisations", exist_ok=True)
+    plt.savefig("data/batch/visualisations/facilities_by_fuel_source.png", bbox_inches='tight', dpi=300)
     print("Plot saved to data/visualisations/facilities_by_fuel_source.png")
 
 

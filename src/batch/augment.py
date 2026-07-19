@@ -18,13 +18,11 @@ import requests
 import os
 import time
 import pandas as pd
-from dotenv import load_dotenv
 import geopandas as gpd
 from rapidfuzz import fuzz
 import json
 
-# Load environment variables
-load_dotenv()
+from common.config import GOOGLE_MAPS_API_KEY
 
 def geocode_facilities(table):
     """
@@ -45,8 +43,8 @@ def geocode_facilities(table):
 
     data = table.copy()
 
-    # Get API key from environment variable
-    api_key = os.getenv("GOOGLE_MAPS_API_KEY")  # Set this in your .env or environment
+    # Get API key from shared config (reads GOOGLE_MAPS_API_KEY from .env)
+    api_key = GOOGLE_MAPS_API_KEY
     base_url = "https://maps.googleapis.com/maps/api/geocode/json"
 
     data["lat"] = None
@@ -145,7 +143,7 @@ def geocode_facilities(table):
         time.sleep(0.1)
 
     # Save logs to JSON file
-    with open("data/geocode_log.json", "w") as f:
+    with open("data/batch/geocode_log.json", "w") as f:
         json.dump(logs, f, indent=2)
     
     print("Geocoding completed.")   
@@ -155,7 +153,7 @@ def get_place_details(place_id):
     """
     Fetch place details from Google Places API using a place ID.
     """
-    API_KEY = os.getenv("GOOGLE_MAPS_API_KEY")
+    API_KEY = GOOGLE_MAPS_API_KEY
     url = (
         "https://maps.googleapis.com/maps/api/place/details/json"
         f"?place_id={place_id}"

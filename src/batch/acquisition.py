@@ -35,8 +35,8 @@ def fetch_nger():
     """
 
     # Define the output folder and file path
-    nger_data_folder = "data/raw/nger"
-    api_id_file = "data/raw/nger/nger_api_id.json"
+    nger_data_folder = "data/batch/raw/nger"
+    api_id_file = "data/batch/raw/nger/nger_api_id.json"
 
     # If the JSON file doesn't exist, fetch and create it
     if not os.path.exists(api_id_file):
@@ -84,7 +84,7 @@ def fetch_nger_api_id():
     Arguments: None 
     Returns: None
     """
-    output_file = "data/raw/nger/nger_api_id.json"
+    output_file = "data/batch/raw/nger/nger_api_id.json"
 
     # Base URL
     base_url = "https://api.cer.gov.au/datahub-public/v1/api/Schemes"
@@ -187,7 +187,7 @@ def fetch_renewables():
     """
 
     # Direct CSV downloads for committed, approved, and probable power stations
-    renewables_data_folder= "data/raw/renewables"
+    renewables_data_folder= "data/batch/raw/renewables"
 
     # Fetch all relevant document links
     absolute_urls = fetch_renewables_urls_webscrape(
@@ -284,9 +284,9 @@ def fetch_all():
     Returns: None
     """
     # Ensure raw directories exist
-    os.makedirs("data/raw/abs", exist_ok=True)
-    os.makedirs("data/raw/nger", exist_ok=True)
-    os.makedirs("data/raw/renewables", exist_ok=True)
+    os.makedirs("data/batch/raw/abs", exist_ok=True)
+    os.makedirs("data/batch/raw/nger", exist_ok=True)
+    os.makedirs("data/batch/raw/renewables", exist_ok=True)
 
     print("Fetching all datasets...")
     fetch_nger()
